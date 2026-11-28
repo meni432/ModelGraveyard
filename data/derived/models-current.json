@@ -160,7 +160,7 @@
       "provider": "~moonshotai",
       "pricing": {
         "prompt": "0.0000001453",
-        "completion": "0.0000106722",
+        "completion": "0.0000122894",
         "image": null,
         "request": null
       },
@@ -1332,13 +1332,13 @@
       "name": "DeepSeek: R1 0528",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000571",
-        "completion": "0.000002286",
+        "prompt": "0.0000005",
+        "completion": "0.00000218",
         "image": null,
         "request": null
       },
       "context_length": 163840,
-      "max_completion_tokens": 32000,
+      "max_completion_tokens": 147456,
       "expiration_date": null,
       "created": 1748455170,
       "first_seen": "2026-05-27",
@@ -1418,7 +1418,7 @@
       "provider": "deepseek",
       "pricing": {
         "prompt": "0.0000000456",
-        "completion": "0.0000003",
+        "completion": "0.00000027",
         "image": null,
         "request": null
       },
@@ -1468,8 +1468,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000028913",
-        "completion": "0.0000015358",
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
         "image": null,
         "request": null
       },
@@ -3066,8 +3066,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -6874,13 +6874,13 @@
       "name": "Reflection: Beam 1.0 501B A23B",
       "provider": "reflection",
       "pricing": {
-        "prompt": "0.00000025",
+        "prompt": "0.0000003",
         "completion": "0.000001",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1792160499,
       "first_seen": "2026-10-16",
@@ -7197,8 +7197,8 @@
       "name": "Tencent: Hy3",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
         "image": null,
         "request": null
       },
@@ -7248,8 +7248,8 @@
       "name": "Tencent: Hy4 preview",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
         "image": null,
         "request": null
       },
@@ -7928,8 +7928,8 @@
       "name": "Z.ai: GLM 5.2",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
+        "prompt": "0.000000007",
+        "completion": "0.0000068",
         "image": null,
         "request": null
       },

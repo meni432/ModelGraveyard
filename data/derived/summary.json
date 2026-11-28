@@ -6,6 +6,168 @@
   "recent_events": [
     {
       "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-r1-0528",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000571",
+          "next": "0.0000005",
+          "pct_change": -12.43
+        },
+        {
+          "field": "completion",
+          "prev": "0.000002286",
+          "next": "0.00000218",
+          "pct_change": -4.64
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000028913",
+          "next": "0.00000089",
+          "pct_change": 207.82
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015358",
+          "next": "0.0000015069",
+          "pct_change": -1.88
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "~moonshotai/kimi-latest",
+      "provider": "~moonshotai",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.0000106722",
+          "next": "0.0000122894",
+          "pct_change": 15.15
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.2",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000062",
+          "next": "0.000000007",
+          "pct_change": -98.87
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000242",
+          "next": "0.0000068",
+          "pct_change": 180.99
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "tencent/hy3",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000132",
+          "next": "0.0000000825",
+          "pct_change": -37.5
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000528",
+          "next": "0.00000033",
+          "pct_change": -37.5
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.00000027",
+          "pct_change": -10
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "tencent/hy4-preview",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000834",
+          "next": "0.0000007506",
+          "pct_change": -10
+        },
+        {
+          "field": "completion",
+          "prev": "0.000002501",
+          "next": "0.0000022509",
+          "pct_change": -10
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "reflection/beam-1.0-501b-a23b",
+      "provider": "reflection",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000025",
+          "next": "0.0000003",
+          "pct_change": 20
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-28",
       "type": "model_removed",
       "id": "qwen/qwen3-235b-a22b-thinking-2507",
       "provider": "qwen",
@@ -206,171 +368,6 @@
           "prev": "0.0000003",
           "next": "0.0000006",
           "pct_change": 100
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "model_removed",
-      "id": "inclusionai/ling-3.2-flash:free",
-      "provider": "inclusionai",
-      "snapshot": {
-        "id": "inclusionai/ling-3.2-flash:free",
-        "name": "inclusionAI: Ling 3.2 Flash (free)",
-        "provider": "inclusionai",
-        "pricing": {
-          "prompt": "0",
-          "completion": "0",
-          "image": null,
-          "request": null
-        },
-        "context_length": 1048576,
-        "max_completion_tokens": 262144,
-        "expiration_date": null,
-        "created": 1794591958,
-        "first_seen": "2026-11-13",
-        "last_seen": "2026-11-27"
-      }
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "google/gemma-4-26b-a4b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000009",
-          "next": "0.0000000675",
-          "pct_change": -25
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.000000225",
-          "pct_change": -25
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-pro",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000888188",
-          "next": "0.00000062375",
-          "pct_change": -29.77
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000015082",
-          "next": "0.0000015016",
-          "pct_change": -0.44
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "tencent/hy3",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000132",
-          "next": "0.0000000825",
-          "pct_change": -37.5
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000528",
-          "next": "0.00000033",
-          "pct_change": -37.5
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000047",
-          "next": "0.0000000456",
-          "pct_change": -2.98
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "provider": "~deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000047",
-          "next": "0.00000004532",
-          "pct_change": -3.57
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.00000013596",
-          "pct_change": -54.68
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "context_changed",
-      "id": "qwen/qwen3.8-2.4t-a95b",
-      "provider": "qwen",
-      "prev_context": 1048576,
-      "next_context": 1000000
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "tencent/hy4-preview",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000834",
-          "next": "0.0000007506",
-          "pct_change": -10
-        },
-        {
-          "field": "completion",
-          "prev": "0.000002501",
-          "next": "0.0000022509",
-          "pct_change": -10
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4.1-flash",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000014",
-          "next": "0.000000051",
-          "pct_change": -63.57
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000042",
-          "next": "0.000000567",
-          "pct_change": 35
         }
       ]
     }
