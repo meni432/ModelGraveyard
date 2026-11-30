@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "nvidia/nemotron-3.5-content-safety",
+      "name": "NVIDIA: Nemotron 3.5 Content Safety",
+      "provider": "nvidia",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000002",
+        "completion": "0.0000002",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 131072,
+      "first_seen": "2026-09-04",
+      "last_seen": "2026-11-29",
+      "buried_at": "2026-11-30",
+      "suggested_replacement": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+    },
+    {
       "id": "qwen/qwen3-235b-a22b-thinking-2507",
       "name": "Qwen: Qwen3 235B A22B Thinking 2507",
       "provider": "qwen",

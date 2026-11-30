@@ -1,9 +1,246 @@
 {
-  "generated_at": "2026-11-29",
-  "active_count": 475,
-  "dead_count": 291,
-  "last_event_ts": "2026-11-29",
+  "generated_at": "2026-11-30",
+  "active_count": 474,
+  "dead_count": 292,
+  "last_event_ts": "2026-11-30",
   "recent_events": [
+    {
+      "ts": "2026-11-30",
+      "type": "model_removed",
+      "id": "nvidia/nemotron-3.5-content-safety",
+      "provider": "nvidia",
+      "snapshot": {
+        "id": "nvidia/nemotron-3.5-content-safety",
+        "name": "NVIDIA: Nemotron 3.5 Content Safety",
+        "provider": "nvidia",
+        "pricing": {
+          "prompt": "0.0000002",
+          "completion": "0.0000002",
+          "image": null,
+          "request": null
+        },
+        "context_length": 131072,
+        "max_completion_tokens": 117964,
+        "expiration_date": "2026-11-30",
+        "created": 1780581864,
+        "first_seen": "2026-09-04",
+        "last_seen": "2026-11-29"
+      }
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "z-ai/glm-4.7",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000006",
+          "next": "0.0000004",
+          "pct_change": -33.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000022",
+          "next": "0.00000175",
+          "pct_change": -20.45
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-9b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000078",
+          "next": "0.000000085",
+          "pct_change": 8.97
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000114",
+          "next": "0.000000125",
+          "pct_change": 9.65
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000675",
+          "next": "0.00000009",
+          "pct_change": 33.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000225",
+          "next": "0.0000003",
+          "pct_change": 33.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000089",
+          "next": "0.000000888188",
+          "pct_change": -0.2
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "tencent/hy3",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000825",
+          "next": "0.000000132",
+          "pct_change": 60
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000033",
+          "next": "0.000000528",
+          "pct_change": 60
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000004532",
+          "next": "0.0000000456",
+          "pct_change": 0.62
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000013596",
+          "next": "0.00000027",
+          "pct_change": 98.59
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "~z-ai/glm-latest",
+      "provider": "~z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000699",
+          "next": "0.0000000698",
+          "pct_change": -0.14
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000014",
+          "next": "0.00000132",
+          "pct_change": -5.71
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.3-flash",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000105",
+          "pct_change": -30
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000005",
+          "next": "0.00000034",
+          "pct_change": -32
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "tencent/hy4-preview",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000007506",
+          "next": "0.000000834",
+          "pct_change": 11.11
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000022509",
+          "next": "0.000002501",
+          "pct_change": 11.11
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.0000003",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000012",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-11-30",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
     {
       "ts": "2026-11-29",
       "type": "price_changed",
@@ -160,236 +397,9 @@
           "pct_change": -12
         }
       ]
-    },
-    {
-      "ts": "2026-11-29",
-      "type": "price_changed",
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "provider": "nvidia",
-      "changes": [
-        {
-          "field": "completion",
-          "prev": "0.0000022",
-          "next": "0.00000215",
-          "pct_change": -2.27
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-29",
-      "type": "price_changed",
-      "id": "tencent/hy3",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000000825",
-          "next": "0.000000132",
-          "pct_change": 60
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000033",
-          "next": "0.000000528",
-          "pct_change": 60
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-29",
-      "type": "price_changed",
-      "id": "tencent/hy4-preview",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000007506",
-          "next": "0.000000834",
-          "pct_change": 11.11
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000022509",
-          "next": "0.000002501",
-          "pct_change": 11.11
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-29",
-      "type": "price_changed",
-      "id": "minimax/minimax-m3.1-flash",
-      "provider": "minimax",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000075",
-          "next": "0.00000015",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.0000006",
-          "pct_change": 100
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-29",
-      "type": "price_changed",
-      "id": "moonshotai/kimi-k3.1-pro",
-      "provider": "moonshotai",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000002403",
-          "next": "0.000000253",
-          "pct_change": 5.29
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000084023",
-          "next": "0.0000088",
-          "pct_change": 4.73
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-r1-0528",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000571",
-          "next": "0.0000005",
-          "pct_change": -12.43
-        },
-        {
-          "field": "completion",
-          "prev": "0.000002286",
-          "next": "0.00000218",
-          "pct_change": -4.64
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-pro",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000028913",
-          "next": "0.00000089",
-          "pct_change": 207.82
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000015358",
-          "next": "0.0000015069",
-          "pct_change": -1.88
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "~moonshotai/kimi-latest",
-      "provider": "~moonshotai",
-      "changes": [
-        {
-          "field": "completion",
-          "prev": "0.0000106722",
-          "next": "0.0000122894",
-          "pct_change": 15.15
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "z-ai/glm-5.2",
-      "provider": "z-ai",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000062",
-          "next": "0.000000007",
-          "pct_change": -98.87
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000242",
-          "next": "0.0000068",
-          "pct_change": 180.99
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "tencent/hy3",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000132",
-          "next": "0.0000000825",
-          "pct_change": -37.5
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000528",
-          "next": "0.00000033",
-          "pct_change": -37.5
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.00000027",
-          "pct_change": -10
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-28",
-      "type": "price_changed",
-      "id": "tencent/hy4-preview",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000834",
-          "next": "0.0000007506",
-          "pct_change": -10
-        },
-        {
-          "field": "completion",
-          "prev": "0.000002501",
-          "next": "0.0000022509",
-          "pct_change": -10
-        }
-      ]
     }
   ],
   "scheduled_funerals": [
-    {
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "provider": "nvidia",
-      "expiration_date": "2026-11-30"
-    },
     {
       "id": "google/gemini-2.5-flash",
       "provider": "google",

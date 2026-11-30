@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/nvidia.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/nvidia.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-11-30:model_removed:nvidia%2Fnemotron-3.5-content-safety</id>
+    <title>Removed: nvidia/nemotron-3.5-content-safety</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3.5-content-safety"/>
+    <category term="model_removed"/>
+    <category term="provider:nvidia"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.2000/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-11-29:price_changed:nvidia%2Fnemotron-3-ultra-550b-a55b</id>
     <title>Price changed: nvidia/nemotron-3-ultra-550b-a55b</title>
@@ -895,14 +904,5 @@
     <category term="context_changed"/>
     <category term="provider:nvidia"/>
     <summary>1000000 → 262144 tokens</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-07-19:price_changed:nvidia%2Fnemotron-3-super-120b-a12b</id>
-    <title>Price changed: nvidia/nemotron-3-super-120b-a12b</title>
-    <updated>2026-07-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3-super-120b-a12b"/>
-    <category term="price_changed"/>
-    <category term="provider:nvidia"/>
-    <summary>prompt: $0.2100/Mtok → $0.0850/Mtok (-59.52%); completion: $0.4550/Mtok → $0.4000/Mtok (-12.09%)</summary>
   </entry>
 </feed>
