@@ -4,7 +4,61 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_added.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_added.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-11-27T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:~google%2Fgemini-hydrogen-latest</id>
+    <title>Added: ~google/gemini-hydrogen-latest</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~google%2Fgemini-hydrogen-latest"/>
+    <category term="model_added"/>
+    <category term="provider:~google"/>
+    <summary>New model on OpenRouter. Initial prompt price: $1.5000/Mtok, context: 1048576.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:~google%2Fgemini-carbon-latest</id>
+    <title>Added: ~google/gemini-carbon-latest</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~google%2Fgemini-carbon-latest"/>
+    <category term="model_added"/>
+    <category term="provider:~google"/>
+    <summary>New model on OpenRouter. Initial prompt price: $2.0000/Mtok, context: 1048576.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:~google%2Fgemini-neon-latest</id>
+    <title>Added: ~google/gemini-neon-latest</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~google%2Fgemini-neon-latest"/>
+    <category term="model_added"/>
+    <category term="provider:~google"/>
+    <summary>New model on OpenRouter. Initial prompt price: $3.0000/Mtok, context: 1048576.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:~moonshotai%2Fkimi-pro-latest</id>
+    <title>Added: ~moonshotai/kimi-pro-latest</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-pro-latest"/>
+    <category term="model_added"/>
+    <category term="provider:~moonshotai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.2403/Mtok, context: 1048576.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:stepfun%2Fstep-5</id>
+    <title>Added: stepfun/step-5</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/stepfun%2Fstep-5"/>
+    <category term="model_added"/>
+    <category term="provider:stepfun"/>
+    <summary>New model on OpenRouter. Initial prompt price: $1.0000/Mtok, context: 1000000.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:inclusionai%2Fling-3.2-air</id>
+    <title>Added: inclusionai/ling-3.2-air</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/inclusionai%2Fling-3.2-air"/>
+    <category term="model_added"/>
+    <category term="provider:inclusionai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.5000/Mtok, context: 262144.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-11-27:model_added:inclusionai%2Fling-3.2-flash</id>
     <title>Added: inclusionai/ling-3.2-flash</title>
@@ -850,59 +904,5 @@
     <category term="model_added"/>
     <category term="provider:nvidia"/>
     <summary>New model on OpenRouter. Initial prompt price: $0.1500/Mtok, context: 1048576.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-15:model_added:nvidia%2Fnemotron-3.5-super-vl%3Afree</id>
-    <title>Added: nvidia/nemotron-3.5-super-vl:free</title>
-    <updated>2026-10-15T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3.5-super-vl%3Afree"/>
-    <category term="model_added"/>
-    <category term="provider:nvidia"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.0000/Mtok, context: 1000000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-15:model_added:meta%2Fmuse-spark-open</id>
-    <title>Added: meta/muse-spark-open</title>
-    <updated>2026-10-15T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/meta%2Fmuse-spark-open"/>
-    <category term="model_added"/>
-    <category term="provider:meta"/>
-    <summary>New model on OpenRouter. Initial prompt price: $1.2500/Mtok, context: 1048576.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-14:model_added:~unbiased%2Fpareto-latest</id>
-    <title>Added: ~unbiased/pareto-latest</title>
-    <updated>2026-10-14T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~unbiased%2Fpareto-latest"/>
-    <category term="model_added"/>
-    <category term="provider:~unbiased"/>
-    <summary>New model on OpenRouter. Initial prompt price: $2.5000/Mtok, context: 262144.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-14:model_added:unbiased%2Fpareto-26.9</id>
-    <title>Added: unbiased/pareto-26.9</title>
-    <updated>2026-10-14T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/unbiased%2Fpareto-26.9"/>
-    <category term="model_added"/>
-    <category term="provider:unbiased"/>
-    <summary>New model on OpenRouter. Initial prompt price: $2.5000/Mtok, context: 262144.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-13:model_added:meta%2Fmuse-wonder</id>
-    <title>Added: meta/muse-wonder</title>
-    <updated>2026-10-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/meta%2Fmuse-wonder"/>
-    <category term="model_added"/>
-    <category term="provider:meta"/>
-    <summary>New model on OpenRouter. Initial prompt price: $4.0000/Mtok, context: 1048576.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-13:model_added:scaledown%2Fsummarize</id>
-    <title>Added: scaledown/summarize</title>
-    <updated>2026-10-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/scaledown%2Fsummarize"/>
-    <category term="model_added"/>
-    <category term="provider:scaledown"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.0400/Mtok, context: 1000000.</summary>
   </entry>
 </feed>

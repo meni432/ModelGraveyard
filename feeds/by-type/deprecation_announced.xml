@@ -4,7 +4,34 @@
   <id>https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:deprecation_announced:upstage%2Fsolar-mini4</id>
+    <title>Deprecation announced: upstage/solar-mini4 (sunset 2026-12-03)</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/upstage%2Fsolar-mini4"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:upstage"/>
+    <summary>Provider announced retirement on 2026-12-03.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:deprecation_announced:sao10k%2Fl3.1-euryale-70b</id>
+    <title>Deprecation announced: sao10k/l3.1-euryale-70b (sunset 2026-12-01)</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/sao10k%2Fl3.1-euryale-70b"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:sao10k"/>
+    <summary>Provider announced retirement on 2026-12-01.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:deprecation_announced:sao10k%2Fl3-lunaris-8b</id>
+    <title>Deprecation announced: sao10k/l3-lunaris-8b (sunset 2026-12-01)</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/sao10k%2Fl3-lunaris-8b"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:sao10k"/>
+    <summary>Provider announced retirement on 2026-12-01.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-11-25:deprecation_announced:google%2Fgemini-2.5-flash</id>
     <title>Deprecation announced: google/gemini-2.5-flash (sunset 2026-12-01)</title>
@@ -877,32 +904,5 @@
     <category term="deprecation_announced"/>
     <category term="provider:google"/>
     <summary>Provider announced retirement on 2027-03-15.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-09-18:deprecation_announced:google%2Fgemini-2.5-flash-lite</id>
-    <title>Deprecation announced: google/gemini-2.5-flash-lite (sunset 2026-10-20)</title>
-    <updated>2026-09-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash-lite"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:google"/>
-    <summary>Provider announced retirement on 2026-10-20.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-09-18:deprecation_announced:google%2Fgemini-2.5-flash</id>
-    <title>Deprecation announced: google/gemini-2.5-flash (sunset 2026-10-20)</title>
-    <updated>2026-09-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:google"/>
-    <summary>Provider announced retirement on 2026-10-20.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-09-18:deprecation_announced:google%2Fgemini-2.5-flash%3Abatch</id>
-    <title>Deprecation announced: google/gemini-2.5-flash:batch (sunset 2026-10-20)</title>
-    <updated>2026-09-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash%3Abatch"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:google"/>
-    <summary>Provider announced retirement on 2026-10-20.</summary>
   </entry>
 </feed>

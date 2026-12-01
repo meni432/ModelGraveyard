@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-provider/stepfun.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/stepfun.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-11-24T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:model_added:stepfun%2Fstep-5</id>
+    <title>Added: stepfun/step-5</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/stepfun%2Fstep-5"/>
+    <category term="model_added"/>
+    <category term="provider:stepfun"/>
+    <summary>New model on OpenRouter. Initial prompt price: $1.0000/Mtok, context: 1000000.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-01:context_changed:stepfun%2Fstep-5-preview</id>
+    <title>Context window changed: stepfun/step-5-preview</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/stepfun%2Fstep-5-preview"/>
+    <category term="context_changed"/>
+    <category term="provider:stepfun"/>
+    <summary>1000000 → 262144 tokens</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-11-24:context_changed:stepfun%2Fstep-3.7-flash</id>
     <title>Context window changed: stepfun/step-3.7-flash</title>

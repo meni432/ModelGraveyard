@@ -1,6 +1,74 @@
 {
   "buried": [
     {
+      "id": "inclusionai/ling-3.0-tiny",
+      "name": "inclusionAI: Ling 3.0 Tiny",
+      "provider": "inclusionai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000000015",
+        "completion": "0.000000045",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 262144,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-11-30",
+      "buried_at": "2026-12-01",
+      "suggested_replacement": "inclusionai/ling-3.2-air"
+    },
+    {
+      "id": "moondream/moondream3-preview",
+      "name": "Moondream: Moondream 3 Preview",
+      "provider": "moondream",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000025",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 32000,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-11-30",
+      "buried_at": "2026-12-01",
+      "suggested_replacement": null
+    },
+    {
+      "id": "moondream/moondream3.1-9b-a2b",
+      "name": "Moondream: Moondream 3.1",
+      "provider": "moondream",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000025",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 32000,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-11-30",
+      "buried_at": "2026-12-01",
+      "suggested_replacement": null
+    },
+    {
+      "id": "nex-agi/nex-n2.6",
+      "name": "Nex AGI: Nex-N2.6",
+      "provider": "nex-agi",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00000012",
+        "completion": "0.0000004",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 262144,
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-30",
+      "buried_at": "2026-12-01",
+      "suggested_replacement": null
+    },
+    {
       "id": "nvidia/nemotron-3.5-content-safety",
       "name": "NVIDIA: Nemotron 3.5 Content Safety",
       "provider": "nvidia",
