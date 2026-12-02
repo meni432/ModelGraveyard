@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_added.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_added.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-02:model_added:amazon%2Fergo-1.0</id>
+    <title>Added: amazon/ergo-1.0</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/amazon%2Fergo-1.0"/>
+    <category term="model_added"/>
+    <category term="provider:amazon"/>
+    <summary>New model on OpenRouter. Initial prompt price: $1.0000/Mtok, context: 1048576.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-02:model_added:scaledown%2Ftoolcall%3Afree</id>
+    <title>Added: scaledown/toolcall:free</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/scaledown%2Ftoolcall%3Afree"/>
+    <category term="model_added"/>
+    <category term="provider:scaledown"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.0000/Mtok, context: 1000000.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-01:model_added:~google%2Fgemini-hydrogen-latest</id>
     <title>Added: ~google/gemini-hydrogen-latest</title>
@@ -886,23 +904,5 @@
     <category term="model_added"/>
     <category term="provider:reflection"/>
     <summary>New model on OpenRouter. Initial prompt price: $0.2500/Mtok, context: 1048576.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-16:model_added:xingchen-agi%2Fxing4.0-29b-a4b%3Afree</id>
-    <title>Added: xingchen-agi/xing4.0-29b-a4b:free</title>
-    <updated>2026-10-16T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/xingchen-agi%2Fxing4.0-29b-a4b%3Afree"/>
-    <category term="model_added"/>
-    <category term="provider:xingchen-agi"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.0000/Mtok, context: 262144.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-15:model_added:nvidia%2Fnemotron-3.5-super-vl</id>
-    <title>Added: nvidia/nemotron-3.5-super-vl</title>
-    <updated>2026-10-15T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3.5-super-vl"/>
-    <category term="model_added"/>
-    <category term="provider:nvidia"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.1500/Mtok, context: 1048576.</summary>
   </entry>
 </feed>

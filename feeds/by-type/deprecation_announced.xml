@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-02:deprecation_announced:moonshotai%2Fkimi-k2-0905</id>
+    <title>Deprecation announced: moonshotai/kimi-k2-0905 (sunset 2026-12-31)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/moonshotai%2Fkimi-k2-0905"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:moonshotai"/>
+    <summary>Provider announced retirement on 2026-12-31.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-02:deprecation_announced:microsoft%2Fphi-4</id>
+    <title>Deprecation announced: microsoft/phi-4 (sunset 2026-12-31)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/microsoft%2Fphi-4"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:microsoft"/>
+    <summary>Provider announced retirement on 2026-12-31.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-01:deprecation_announced:upstage%2Fsolar-mini4</id>
     <title>Deprecation announced: upstage/solar-mini4 (sunset 2026-12-03)</title>
@@ -886,23 +904,5 @@
     <category term="deprecation_announced"/>
     <category term="provider:baidu"/>
     <summary>Provider announced retirement on 2026-10-08.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-09-20:deprecation_announced:deepseek%2Fdeepseek-r1-distill-llama-70b</id>
-    <title>Deprecation announced: deepseek/deepseek-r1-distill-llama-70b (sunset 2026-09-28)</title>
-    <updated>2026-09-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-r1-distill-llama-70b"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:deepseek"/>
-    <summary>Provider announced retirement on 2026-09-28.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-09-18:deprecation_announced:google%2Fgemini-2.5-flash-image</id>
-    <title>Deprecation announced: google/gemini-2.5-flash-image (sunset 2027-03-15)</title>
-    <updated>2026-09-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash-image"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:google"/>
-    <summary>Provider announced retirement on 2027-03-15.</summary>
   </entry>
 </feed>

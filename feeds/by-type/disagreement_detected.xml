@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/disagreement_detected.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/disagreement_detected.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-11-08T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-02:disagreement_detected:google%2Fgemini-2.5-flash</id>
+    <title>Catalog disagreement: google/gemini-2.5-flash</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:google"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as gemini/gemini-2.5-flash.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-11-08:disagreement_detected:inception%2Fmercury-2</id>
     <title>Catalog disagreement: inception/mercury-2</title>

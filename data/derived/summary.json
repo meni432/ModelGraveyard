@@ -1,406 +1,408 @@
 {
-  "generated_at": "2026-12-01",
-  "active_count": 472,
-  "dead_count": 296,
-  "last_event_ts": "2026-12-01",
+  "generated_at": "2026-12-02",
+  "active_count": 469,
+  "dead_count": 301,
+  "last_event_ts": "2026-12-02",
   "recent_events": [
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "model_removed",
-      "id": "z-ai/glm-5.2:batch",
-      "provider": "z-ai",
+      "id": "sao10k/l3.1-euryale-70b",
+      "provider": "sao10k",
       "snapshot": {
-        "id": "z-ai/glm-5.2:batch",
-        "name": "Z.ai: GLM 5.2 (batch)",
-        "provider": "z-ai",
+        "id": "sao10k/l3.1-euryale-70b",
+        "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
+        "provider": "sao10k",
         "pricing": {
-          "prompt": "0.000000322",
-          "completion": "0.000000989",
+          "prompt": "0.00000085",
+          "completion": "0.00000085",
+          "image": null,
+          "request": null
+        },
+        "context_length": 131072,
+        "max_completion_tokens": 16384,
+        "expiration_date": "2026-12-01",
+        "created": 1724803200,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-02",
+      "type": "model_removed",
+      "id": "particle-ai/particle-1:free",
+      "provider": "particle-ai",
+      "snapshot": {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "provider": "particle-ai",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0",
           "image": null,
           "request": null
         },
         "context_length": 1048576,
         "max_completion_tokens": 943718,
         "expiration_date": null,
-        "created": 1781631930,
-        "first_seen": "2026-11-17",
-        "last_seen": "2026-11-30"
+        "created": 1793207893,
+        "first_seen": "2026-11-12",
+        "last_seen": "2026-12-01"
       }
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "model_removed",
-      "id": "nex-agi/nex-n2.6",
-      "provider": "nex-agi",
+      "id": "openai/gpt-5-image-mini",
+      "provider": "openai",
       "snapshot": {
-        "id": "nex-agi/nex-n2.6",
-        "name": "Nex AGI: Nex-N2.6",
-        "provider": "nex-agi",
+        "id": "openai/gpt-5-image-mini",
+        "name": "OpenAI: GPT-5 Image Mini",
+        "provider": "openai",
         "pricing": {
-          "prompt": "0.00000012",
-          "completion": "0.0000004",
+          "prompt": "0.0000025",
+          "completion": "0.000002",
           "image": null,
           "request": null
         },
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "expiration_date": null,
-        "created": 1794282379,
-        "first_seen": "2026-11-10",
-        "last_seen": "2026-11-30"
+        "context_length": 400000,
+        "max_completion_tokens": 128000,
+        "expiration_date": "2026-12-01",
+        "created": 1760624583,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-01"
       }
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "model_removed",
-      "id": "nex-agi/nex-n2.5-pro",
-      "provider": "nex-agi",
+      "id": "google/gemini-2.5-pro",
+      "provider": "google",
       "snapshot": {
-        "id": "nex-agi/nex-n2.5-pro",
-        "name": "Nex AGI: Nex-N2.5-Pro",
-        "provider": "nex-agi",
+        "id": "google/gemini-2.5-pro",
+        "name": "Google: Gemini 2.5 Pro",
+        "provider": "google",
         "pricing": {
-          "prompt": "0.000000075",
-          "completion": "0.00000025",
-          "image": null,
+          "prompt": "0.00000125",
+          "completion": "0.00001",
+          "image": "0.00000125",
           "request": null
         },
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "expiration_date": null,
-        "created": 1788890050,
-        "first_seen": "2026-09-28",
-        "last_seen": "2026-11-30"
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "expiration_date": "2026-12-01",
+        "created": 1750169544,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-01"
       }
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "model_removed",
-      "id": "nex-agi/nex-n2.5-mini",
-      "provider": "nex-agi",
+      "id": "google/gemini-2.5-flash",
+      "provider": "google",
       "snapshot": {
-        "id": "nex-agi/nex-n2.5-mini",
-        "name": "Nex AGI: Nex-N2.5-Mini",
-        "provider": "nex-agi",
-        "pricing": {
-          "prompt": "0.000000025",
-          "completion": "0.0000001",
-          "image": null,
-          "request": null
-        },
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "expiration_date": null,
-        "created": 1788890061,
-        "first_seen": "2026-09-28",
-        "last_seen": "2026-11-30"
-      }
-    },
-    {
-      "ts": "2026-12-01",
-      "type": "model_removed",
-      "id": "moondream/moondream3.1-9b-a2b",
-      "provider": "moondream",
-      "snapshot": {
-        "id": "moondream/moondream3.1-9b-a2b",
-        "name": "Moondream: Moondream 3.1",
-        "provider": "moondream",
+        "id": "google/gemini-2.5-flash",
+        "name": "Google: Gemini 2.5 Flash",
+        "provider": "google",
         "pricing": {
           "prompt": "0.0000003",
           "completion": "0.0000025",
-          "image": null,
+          "image": "0.0000003",
           "request": null
         },
-        "context_length": 32000,
-        "max_completion_tokens": 4096,
-        "expiration_date": null,
-        "created": 1792102373,
-        "first_seen": "2026-10-16",
-        "last_seen": "2026-11-30"
+        "context_length": 1048576,
+        "max_completion_tokens": 65535,
+        "expiration_date": "2026-12-01",
+        "created": 1750172488,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-01"
       }
     },
     {
-      "ts": "2026-12-01",
-      "type": "model_removed",
-      "id": "moondream/moondream3-preview",
-      "provider": "moondream",
-      "snapshot": {
-        "id": "moondream/moondream3-preview",
-        "name": "Moondream: Moondream 3 Preview",
-        "provider": "moondream",
-        "pricing": {
-          "prompt": "0.0000003",
-          "completion": "0.0000025",
-          "image": null,
-          "request": null
-        },
-        "context_length": 32000,
-        "max_completion_tokens": 4096,
-        "expiration_date": null,
-        "created": 1792102385,
-        "first_seen": "2026-10-16",
-        "last_seen": "2026-11-30"
-      }
-    },
-    {
-      "ts": "2026-12-01",
-      "type": "model_removed",
-      "id": "inclusionai/ling-3.0-tiny",
-      "provider": "inclusionai",
-      "snapshot": {
-        "id": "inclusionai/ling-3.0-tiny",
-        "name": "inclusionAI: Ling 3.0 Tiny",
-        "provider": "inclusionai",
-        "pricing": {
-          "prompt": "0.000000015",
-          "completion": "0.000000045",
-          "image": null,
-          "request": null
-        },
-        "context_length": 262144,
-        "max_completion_tokens": 250000,
-        "expiration_date": null,
-        "created": 1786034890,
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-30"
-      }
-    },
-    {
-      "ts": "2026-12-01",
-      "type": "model_removed",
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "provider": "anthropic",
-      "snapshot": {
-        "id": "anthropic/claude-sonnet-4.5:batch",
-        "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-        "provider": "anthropic",
-        "pricing": {
-          "prompt": "0.0000015",
-          "completion": "0.0000075",
-          "image": null,
-          "request": null
-        },
-        "context_length": 1000000,
-        "max_completion_tokens": 64000,
-        "expiration_date": null,
-        "created": 1759161676,
-        "first_seen": "2026-08-06",
-        "last_seen": "2026-11-30"
-      }
-    },
-    {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "deprecation_announced",
-      "id": "sao10k/l3-lunaris-8b",
-      "provider": "sao10k",
+      "id": "microsoft/phi-4",
+      "provider": "microsoft",
       "prev_expiration": null,
-      "next_expiration": "2026-12-01"
+      "next_expiration": "2026-12-31"
     },
     {
-      "ts": "2026-12-01",
-      "type": "deprecation_announced",
-      "id": "sao10k/l3.1-euryale-70b",
-      "provider": "sao10k",
-      "prev_expiration": null,
-      "next_expiration": "2026-12-01"
-    },
-    {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "price_changed",
-      "id": "google/gemma-3-27b-it",
+      "id": "google/gemma-3-4b-it",
       "provider": "google",
       "changes": [
         {
+          "field": "prompt",
+          "prev": "0.00000004",
+          "next": "0.00000005",
+          "pct_change": 25
+        },
+        {
           "field": "completion",
-          "prev": "0.00000016",
-          "next": "0.00000045",
-          "pct_change": 181.25
+          "prev": "0.00000005",
+          "next": "0.0000001",
+          "pct_change": 100
         }
       ]
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
+      "type": "price_changed",
+      "id": "openai/gpt-oss-20b",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000017",
+          "pct_change": 126.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.00000036",
+          "pct_change": 20
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02",
+      "type": "price_changed",
+      "id": "openai/gpt-oss-120b",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000003",
+          "pct_change": -40
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000025",
+          "next": "0.000000187",
+          "pct_change": -25.2
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02",
+      "type": "deprecation_announced",
+      "id": "moonshotai/kimi-k2-0905",
+      "provider": "moonshotai",
+      "prev_expiration": null,
+      "next_expiration": "2026-12-31"
+    },
+    {
+      "ts": "2026-12-02",
+      "type": "price_changed",
+      "id": "openai/gpt-oss-safeguard-20b",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000017",
+          "pct_change": 126.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.00000036",
+          "pct_change": 20
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02",
       "type": "price_changed",
       "id": "qwen/qwen3.5-9b",
       "provider": "qwen",
       "changes": [
         {
           "field": "prompt",
-          "prev": "0.000000085",
-          "next": "0.000000082",
-          "pct_change": -3.53
+          "prev": "0.000000082",
+          "next": "0.000000085",
+          "pct_change": 3.66
         },
         {
           "field": "completion",
-          "prev": "0.000000125",
-          "next": "0.000000121",
-          "pct_change": -3.2
+          "prev": "0.000000121",
+          "next": "0.000000125",
+          "pct_change": 3.31
         }
       ]
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "price_changed",
-      "id": "google/gemma-4-26b-a4b-it",
-      "provider": "google",
+      "id": "deepseek/deepseek-v4-flash",
+      "provider": "deepseek",
       "changes": [
         {
           "field": "prompt",
           "prev": "0.00000009",
-          "next": "0.0000000765",
-          "pct_change": -15
+          "next": "0.00000012",
+          "pct_change": 33.33
         },
         {
           "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.000000255",
-          "pct_change": -15
+          "prev": "0.00000018",
+          "next": "0.00000017",
+          "pct_change": -5.56
         }
       ]
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "price_changed",
       "id": "deepseek/deepseek-v4-pro",
       "provider": "deepseek",
       "changes": [
         {
-          "field": "completion",
-          "prev": "0.0000015069",
-          "next": "0.0000015082",
-          "pct_change": 0.09
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-01",
-      "type": "price_changed",
-      "id": "moonshotai/kimi-k2.7-code",
-      "provider": "moonshotai",
-      "changes": [
-        {
           "field": "prompt",
-          "prev": "0.0000006",
-          "next": "0.00000063",
-          "pct_change": 5
+          "prev": "0.000000888188",
+          "next": "0.00000075386",
+          "pct_change": -15.12
         },
         {
           "field": "completion",
-          "prev": "0.000003",
-          "next": "0.0000035",
-          "pct_change": 16.67
+          "prev": "0.0000015082",
+          "next": "0.0000015099",
+          "pct_change": 0.11
         }
       ]
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "price_changed",
-      "id": "z-ai/glm-5.2",
-      "provider": "z-ai",
-      "changes": [
-        {
-          "field": "completion",
-          "prev": "0.0000068",
-          "next": "0.0000058",
-          "pct_change": -14.71
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-01",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "provider": "deepseek",
+      "id": "qwen/qwen3.6-27b",
+      "provider": "qwen",
       "changes": [
         {
           "field": "prompt",
-          "prev": "0.0000000999",
-          "next": "0.000000111",
-          "pct_change": 11.11
+          "prev": "0.00000032",
+          "next": "0.00000025",
+          "pct_change": -21.88
         },
         {
           "field": "completion",
-          "prev": "0.000005",
-          "next": "0.0000043",
-          "pct_change": -14
+          "prev": "0.0000032",
+          "next": "0.000002",
+          "pct_change": -37.5
         }
       ]
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "price_changed",
-      "id": "z-ai/glm-5.3-flash",
-      "provider": "z-ai",
+      "id": "~google/gemini-pro-latest",
+      "provider": "~google",
       "changes": [
         {
           "field": "prompt",
-          "prev": "0.000000105",
-          "next": "0.0000000356",
-          "pct_change": -66.1
+          "prev": "0.000002",
+          "next": "0.000004",
+          "pct_change": 100
         },
         {
           "field": "completion",
-          "prev": "0.00000034",
-          "next": "0.0000000815",
-          "pct_change": -76.03
+          "prev": "0.00001",
+          "next": "0.00002",
+          "pct_change": 100
+        },
+        {
+          "field": "image",
+          "prev": "0.000002",
+          "next": "0.000004",
+          "pct_change": 100
         }
       ]
     },
     {
-      "ts": "2026-12-01",
+      "ts": "2026-12-02",
       "type": "price_changed",
-      "id": "~deepseek/deepseek-flash-latest",
-      "provider": "~deepseek",
+      "id": "openai/gpt-5.6-sol:batch",
+      "provider": "openai",
       "changes": [
         {
           "field": "prompt",
-          "prev": "0.000000036",
-          "next": "0.00000002",
-          "pct_change": -44.44
+          "prev": "0.000002",
+          "next": "0.0000025",
+          "pct_change": 25
         },
         {
           "field": "completion",
-          "prev": "0.0000005",
-          "next": "0.0000002",
-          "pct_change": -60
+          "prev": "0.00001",
+          "next": "0.000015",
+          "pct_change": 50
         }
       ]
     },
     {
-      "ts": "2026-12-01",
-      "type": "deprecation_announced",
-      "id": "upstage/solar-mini4",
-      "provider": "upstage",
-      "prev_expiration": null,
-      "next_expiration": "2026-12-03"
+      "ts": "2026-12-02",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000004",
+          "next": "0.000005",
+          "pct_change": 25
+        },
+        {
+          "field": "completion",
+          "prev": "0.00002",
+          "next": "0.00003",
+          "pct_change": 50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol-pro:batch",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000002",
+          "next": "0.0000025",
+          "pct_change": 25
+        },
+        {
+          "field": "completion",
+          "prev": "0.00001",
+          "next": "0.000015",
+          "pct_change": 50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol-pro",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000004",
+          "next": "0.000005",
+          "pct_change": 25
+        },
+        {
+          "field": "completion",
+          "prev": "0.00002",
+          "next": "0.00003",
+          "pct_change": 50
+        }
+      ]
     }
   ],
   "scheduled_funerals": [
-    {
-      "id": "google/gemini-2.5-flash",
-      "provider": "google",
-      "expiration_date": "2026-12-01"
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "provider": "google",
-      "expiration_date": "2026-12-01"
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "provider": "openai",
-      "expiration_date": "2026-12-01"
-    },
-    {
-      "id": "sao10k/l3-lunaris-8b",
-      "provider": "sao10k",
-      "expiration_date": "2026-12-01"
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "provider": "sao10k",
-      "expiration_date": "2026-12-01"
-    },
     {
       "id": "upstage/solar-mini4",
       "provider": "upstage",
@@ -465,6 +467,16 @@
       "id": "openai/o3:batch",
       "provider": "openai",
       "expiration_date": "2026-12-11"
+    },
+    {
+      "id": "microsoft/phi-4",
+      "provider": "microsoft",
+      "expiration_date": "2026-12-31"
+    },
+    {
+      "id": "moonshotai/kimi-k2-0905",
+      "provider": "moonshotai",
+      "expiration_date": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.5",

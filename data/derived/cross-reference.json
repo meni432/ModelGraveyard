@@ -1,9 +1,9 @@
 {
   "generated_at": "2026-12-02",
-  "openrouter_catalog_size": 460,
+  "openrouter_catalog_size": 458,
   "litellm_catalog_size": 4631,
-  "shared_count": 101,
-  "openrouter_only_count": 359,
+  "shared_count": 100,
+  "openrouter_only_count": 358,
   "litellm_only_count": 4507,
   "disagreements": [
     {
@@ -38,6 +38,17 @@
       "litellm_deprecation_date": null,
       "severity": "high",
       "noted_at": "2026-10-19"
+    },
+    {
+      "slug": "google:gemini-2-5-flash",
+      "openrouter_status": "removed",
+      "openrouter_id": "google/gemini-2.5-flash",
+      "openrouter_removed_at": "2026-12-02",
+      "litellm_status": "active",
+      "litellm_id": "gemini/gemini-2.5-flash",
+      "litellm_deprecation_date": "2026-12-01",
+      "severity": "medium",
+      "noted_at": "2026-12-02"
     },
     {
       "slug": "inception:mercury-2",
@@ -360,11 +371,6 @@
       "slug": "deepseek:deepseek-v4-pro",
       "openrouter_id": "deepseek/deepseek-v4-pro",
       "litellm_id": "deepseek-v4-pro"
-    },
-    {
-      "slug": "google:gemini-2-5-flash",
-      "openrouter_id": "google/gemini-2.5-flash",
-      "litellm_id": "gemini/gemini-2.5-flash"
     },
     {
       "slug": "google:gemini-2-5-flash-lite",
