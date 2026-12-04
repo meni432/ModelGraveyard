@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_removed.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_removed.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-04:model_removed:tngtech%2Fdeepseek-r1t2-chimera</id>
+    <title>Removed: tngtech/deepseek-r1t2-chimera</title>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/tngtech%2Fdeepseek-r1t2-chimera"/>
+    <category term="model_removed"/>
+    <category term="provider:tngtech"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.0000/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-03:model_removed:inclusionai%2Fling-3.2-flash</id>
     <title>Removed: inclusionai/ling-3.2-flash</title>
@@ -895,14 +904,5 @@
     <category term="model_removed"/>
     <category term="provider:minimax"/>
     <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-20:model_removed:google%2Fgemini-2.5-flash%3Abatch</id>
-    <title>Removed: google/gemini-2.5-flash:batch</title>
-    <updated>2026-10-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash%3Abatch"/>
-    <category term="model_removed"/>
-    <category term="provider:google"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.1500/Mtok.</summary>
   </entry>
 </feed>

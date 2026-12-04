@@ -94507,6 +94507,294 @@
         "first_seen": "2026-09-23",
         "last_seen": "2026-12-02"
       }
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "model_added",
+      "id": "minimax/minimax-m4",
+      "provider": "minimax",
+      "snapshot": {
+        "id": "minimax/minimax-m4",
+        "name": "MiniMax: MiniMax M4",
+        "provider": "minimax",
+        "pricing": {
+          "prompt": "0.0000008",
+          "completion": "0.0000031",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1000000,
+        "max_completion_tokens": 524288,
+        "expiration_date": null,
+        "created": 1796311489,
+        "first_seen": "2026-12-04",
+        "last_seen": "2026-12-04"
+      }
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "context_changed",
+      "id": "stepfun/step-5",
+      "provider": "stepfun",
+      "prev_context": 1000000,
+      "next_context": 1048576
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "ricursiveai/ripple-65b-preview",
+      "provider": "ricursiveai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000001",
+          "next": "0.0000002",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "context_changed",
+      "id": "ricursiveai/ripple-65b-preview",
+      "provider": "ricursiveai",
+      "prev_context": 1048576,
+      "next_context": 131072
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "reflection/beam-1.0-501b-a23b",
+      "provider": "reflection",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000025",
+          "next": "0.0000003",
+          "pct_change": 20
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "inclusionai/ling-3.1-flash",
+      "provider": "inclusionai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.0000003",
+          "pct_change": 300
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000225",
+          "next": "0.0000009",
+          "pct_change": 300
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-pro-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002475",
+          "next": "0.0000002893",
+          "pct_change": 16.89
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000051",
+          "next": "0.0000000505",
+          "pct_change": -0.98
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002475",
+          "next": "0.0000002893",
+          "pct_change": 16.89
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "nvidia/nemotron-3.5-lightning",
+      "provider": "nvidia",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000006",
+          "pct_change": 20
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "context_changed",
+      "id": "nvidia/nemotron-3.5-lightning",
+      "provider": "nvidia",
+      "prev_context": 1048576,
+      "next_context": 262144
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "sakana/sakana-namazu",
+      "provider": "sakana",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000095",
+          "next": "0.0000019",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.000004",
+          "next": "0.000006",
+          "pct_change": 50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "meta/muse-glimmer-30b",
+      "provider": "meta",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000025",
+          "next": "0.0000003",
+          "pct_change": 20
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000011",
+          "next": "0.0000012",
+          "pct_change": 9.09
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000013",
+          "next": "0.0000000458",
+          "pct_change": -64.77
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000023",
+          "next": "0.00000027",
+          "pct_change": 17.39
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "deprecation_announced",
+      "id": "mistralai/mistral-medium-3-5:batch",
+      "provider": "mistralai",
+      "prev_expiration": null,
+      "next_expiration": "2027-01-31"
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000117",
+          "next": "0.00000012",
+          "pct_change": 2.56
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000878",
+          "next": "0.0000009",
+          "pct_change": 2.51
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000888188",
+          "next": "0.00000089",
+          "pct_change": 0.2
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015082",
+          "next": "0.0000015069",
+          "pct_change": -0.09
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-04",
+      "type": "model_removed",
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "provider": "tngtech",
+      "snapshot": {
+        "id": "tngtech/deepseek-r1t2-chimera",
+        "name": "TNG: DeepSeek R1T2 Chimera",
+        "provider": "tngtech",
+        "pricing": {
+          "prompt": "0.000001",
+          "completion": "0.000002625",
+          "image": null,
+          "request": null
+        },
+        "context_length": 131072,
+        "max_completion_tokens": 32768,
+        "expiration_date": null,
+        "created": 1751986985,
+        "first_seen": "2026-11-25",
+        "last_seen": "2026-12-03"
+      }
     }
   ]
 }

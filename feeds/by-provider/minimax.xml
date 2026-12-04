@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/minimax.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/minimax.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-04:model_added:minimax%2Fminimax-m4</id>
+    <title>Added: minimax/minimax-m4</title>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m4"/>
+    <category term="model_added"/>
+    <category term="provider:minimax"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.8000/Mtok, context: 1000000.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-11-30:price_changed:minimax%2Fminimax-m3.1-flash</id>
     <title>Price changed: minimax/minimax-m3.1-flash</title>
@@ -895,14 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:minimax"/>
     <summary>prompt: $0.2700/Mtok → $0.3000/Mtok (+11.11%); completion: $1.0800/Mtok → $1.2000/Mtok (+11.11%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-09-12:price_changed:minimax%2Fminimax-m2.5</id>
-    <title>Price changed: minimax/minimax-m2.5</title>
-    <updated>2026-09-12T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m2.5"/>
-    <category term="price_changed"/>
-    <category term="provider:minimax"/>
-    <summary>prompt: $0.3000/Mtok → $0.2700/Mtok (-10%); completion: $1.2000/Mtok → $1.0800/Mtok (-10%)</summary>
   </entry>
 </feed>

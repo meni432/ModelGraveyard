@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_added.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_added.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-04:model_added:minimax%2Fminimax-m4</id>
+    <title>Added: minimax/minimax-m4</title>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m4"/>
+    <category term="model_added"/>
+    <category term="provider:minimax"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.8000/Mtok, context: 1000000.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-03:model_added:~recursive%2Fflint-latest%3Afree</id>
     <title>Added: ~recursive/flint-latest:free</title>
@@ -895,14 +904,5 @@
     <category term="model_added"/>
     <category term="provider:recursive"/>
     <summary>New model on OpenRouter. Initial prompt price: $0.0000/Mtok, context: 262144.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-19:model_added:minimax%2Fminimax-m3.1-flash%3Afree</id>
-    <title>Added: minimax/minimax-m3.1-flash:free</title>
-    <updated>2026-10-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m3.1-flash%3Afree"/>
-    <category term="model_added"/>
-    <category term="provider:minimax"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.0000/Mtok, context: 1000000.</summary>
   </entry>
 </feed>
