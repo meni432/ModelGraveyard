@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/openai.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/openai.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-05:price_changed:openai%2Fgpt-oss-120b</id>
+    <title>Price changed: openai/gpt-oss-120b</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-oss-120b"/>
+    <category term="price_changed"/>
+    <category term="provider:openai"/>
+    <summary>prompt: $0.0300/Mtok → $0.0900/Mtok (+200%); completion: $0.1870/Mtok → $0.3600/Mtok (+92.51%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-04:model_added:openai%2Fgpt-5.6-cyber</id>
     <title>Added: openai/gpt-5.6-cyber</title>
@@ -895,14 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:openai"/>
     <summary>prompt: $1.0000/Mtok → $2.0000/Mtok (+100%); completion: $5.0000/Mtok → $10.0000/Mtok (+100%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-13:price_changed:openai%2Fgpt-oss-120b</id>
-    <title>Price changed: openai/gpt-oss-120b</title>
-    <updated>2026-10-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-oss-120b"/>
-    <category term="price_changed"/>
-    <category term="provider:openai"/>
-    <summary>prompt: $0.0370/Mtok → $0.1500/Mtok (+305.41%); completion: $0.1700/Mtok → $0.6000/Mtok (+252.94%)</summary>
   </entry>
 </feed>

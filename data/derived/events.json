@@ -95143,6 +95143,306 @@
         "first_seen": "2026-12-04",
         "last_seen": "2026-12-04"
       }
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "model_added",
+      "id": "stealth/tinsel-alpha",
+      "provider": "stealth",
+      "snapshot": {
+        "id": "stealth/tinsel-alpha",
+        "name": "Tinsel Alpha",
+        "provider": "stealth",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "expiration_date": null,
+        "created": 1796352012,
+        "first_seen": "2026-12-05",
+        "last_seen": "2026-12-05"
+      }
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "tencent/hy4",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000417",
+          "next": "0.000000834",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000012505",
+          "next": "0.000002501",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "tencent/hy4-preview",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000007506",
+          "next": "0.000000834",
+          "pct_change": 11.11
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000022509",
+          "next": "0.000002501",
+          "pct_change": 11.11
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "tencent/hy3",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000825",
+          "next": "0.000000132",
+          "pct_change": 60
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000033",
+          "next": "0.000000528",
+          "pct_change": 60
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000117",
+          "next": "0.000000114",
+          "pct_change": -2.56
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000875",
+          "next": "0.000000856",
+          "pct_change": -2.17
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000070656",
+          "next": "0.00000042264",
+          "pct_change": -40.18
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015428",
+          "next": "0.0000015568",
+          "pct_change": 0.91
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "moonshotai/kimi-k2.6",
+      "provider": "moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000065",
+          "next": "0.00000095",
+          "pct_change": 46.15
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000341",
+          "next": "0.000004",
+          "pct_change": 17.3
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v3.2",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000026",
+          "next": "0.000000259",
+          "pct_change": -0.38
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000038",
+          "next": "0.0000008",
+          "pct_change": 110.53
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "openai/gpt-oss-120b",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000003",
+          "next": "0.00000009",
+          "pct_change": 200
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000187",
+          "next": "0.00000036",
+          "pct_change": 92.51
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "price_changed",
+      "id": "gryphe/mythomax-l2-13b",
+      "provider": "gryphe",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000003",
+          "next": "0.00000008",
+          "pct_change": -73.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000005",
+          "next": "0.00000011",
+          "pct_change": -78
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "context_changed",
+      "id": "gryphe/mythomax-l2-13b",
+      "provider": "gryphe",
+      "prev_context": 8192,
+      "next_context": 4096
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "model_removed",
+      "id": "anthracite-org/magnum-v4-72b",
+      "provider": "anthracite-org",
+      "snapshot": {
+        "id": "anthracite-org/magnum-v4-72b",
+        "name": "Magnum v4 72B",
+        "provider": "anthracite-org",
+        "pricing": {
+          "prompt": "0.0000025",
+          "completion": "0.000005",
+          "image": null,
+          "request": null
+        },
+        "context_length": 32768,
+        "max_completion_tokens": 4096,
+        "expiration_date": null,
+        "created": 1729555200,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-04"
+      }
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "model_removed",
+      "id": "mancer/weaver",
+      "provider": "mancer",
+      "snapshot": {
+        "id": "mancer/weaver",
+        "name": "Mancer: Weaver (alpha)",
+        "provider": "mancer",
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000005",
+          "image": null,
+          "request": null
+        },
+        "context_length": 8000,
+        "max_completion_tokens": 6000,
+        "expiration_date": null,
+        "created": 1690934400,
+        "first_seen": "2026-08-21",
+        "last_seen": "2026-12-04"
+      }
+    },
+    {
+      "ts": "2026-12-05",
+      "type": "model_removed",
+      "id": "undi95/remm-slerp-l2-13b",
+      "provider": "undi95",
+      "snapshot": {
+        "id": "undi95/remm-slerp-l2-13b",
+        "name": "ReMM SLERP 13B",
+        "provider": "undi95",
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000005",
+          "image": null,
+          "request": null
+        },
+        "context_length": 6144,
+        "max_completion_tokens": 5529,
+        "expiration_date": null,
+        "created": 1689984000,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-04"
+      }
     }
   ]
 }

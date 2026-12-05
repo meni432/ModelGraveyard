@@ -1,6 +1,40 @@
 {
   "buried": [
     {
+      "id": "anthracite-org/magnum-v4-72b",
+      "name": "Magnum v4 72B",
+      "provider": "anthracite-org",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000025",
+        "completion": "0.000005",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 32768,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-04",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": null
+    },
+    {
+      "id": "undi95/remm-slerp-l2-13b",
+      "name": "ReMM SLERP 13B",
+      "provider": "undi95",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000005",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 6144,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-04",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": null
+    },
+    {
       "id": "tngtech/deepseek-r1t2-chimera",
       "name": "TNG: DeepSeek R1T2 Chimera",
       "provider": "tngtech",
