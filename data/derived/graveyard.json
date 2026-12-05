@@ -18,6 +18,125 @@
       "suggested_replacement": null
     },
     {
+      "id": "mistralai/mistral-large",
+      "name": "Mistral Large",
+      "provider": "mistralai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000002",
+        "completion": "0.000006",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 128000,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "mistralai/pixtral-large-2502"
+    },
+    {
+      "id": "mistralai/mistral-large-2407",
+      "name": "Mistral Large 2407",
+      "provider": "mistralai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000002",
+        "completion": "0.000006",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 131072,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "mistralai/ministral-3b-2512"
+    },
+    {
+      "id": "mistralai/mistral-saba",
+      "name": "Mistral: Saba",
+      "provider": "mistralai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000002",
+        "completion": "0.0000006",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 32768,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "mistralai/voxtral-small-24b-2507"
+    },
+    {
+      "id": "mistralai/mixtral-8x22b-instruct",
+      "name": "Mistral: Mixtral 8x22B Instruct",
+      "provider": "mistralai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000002",
+        "completion": "0.000006",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 65536,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "mistralai/voxtral-small-24b-2507"
+    },
+    {
+      "id": "openai/gpt-3.5-turbo-0613",
+      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+      "provider": "openai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000002",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 4095,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "openai/gpt-audio"
+    },
+    {
+      "id": "openai/gpt-3.5-turbo-16k",
+      "name": "OpenAI: GPT-3.5 Turbo 16k",
+      "provider": "openai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000004",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 16385,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "openai/gpt-audio"
+    },
+    {
+      "id": "openai/gpt-4",
+      "name": "OpenAI: GPT-4",
+      "provider": "openai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00003",
+        "completion": "0.00006",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 8191,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-05",
+      "buried_at": "2026-12-05",
+      "suggested_replacement": "openai/gpt-audio"
+    },
+    {
       "id": "undi95/remm-slerp-l2-13b",
       "name": "ReMM SLERP 13B",
       "provider": "undi95",

@@ -1,9 +1,9 @@
 {
   "generated_at": "2026-12-05",
-  "openrouter_catalog_size": 462,
+  "openrouter_catalog_size": 454,
   "litellm_catalog_size": 4655,
-  "shared_count": 104,
-  "openrouter_only_count": 358,
+  "shared_count": 102,
+  "openrouter_only_count": 352,
   "litellm_only_count": 4527,
   "disagreements": [
     {
@@ -104,6 +104,28 @@
       "litellm_deprecation_date": "2026-10-23",
       "severity": "medium",
       "noted_at": "2026-10-24"
+    },
+    {
+      "slug": "openai:gpt-3-5-turbo-16k",
+      "openrouter_status": "removed",
+      "openrouter_id": "openai/gpt-3.5-turbo-16k",
+      "openrouter_removed_at": "2026-12-05",
+      "litellm_status": "active",
+      "litellm_id": "gpt-3.5-turbo-16k",
+      "litellm_deprecation_date": "2026-10-23",
+      "severity": "medium",
+      "noted_at": "2026-12-05"
+    },
+    {
+      "slug": "openai:gpt-4",
+      "openrouter_status": "removed",
+      "openrouter_id": "openai/gpt-4",
+      "openrouter_removed_at": "2026-12-05",
+      "litellm_status": "active",
+      "litellm_id": "gpt-4",
+      "litellm_deprecation_date": "2026-10-23",
+      "severity": "medium",
+      "noted_at": "2026-12-05"
     },
     {
       "slug": "openai:gpt-4-1106",
@@ -546,16 +568,6 @@
       "slug": "morph:morph-v3-large",
       "openrouter_id": "morph/morph-v3-large",
       "litellm_id": "morph/morph-v3-large"
-    },
-    {
-      "slug": "openai:gpt-3-5-turbo-16k",
-      "openrouter_id": "openai/gpt-3.5-turbo-16k",
-      "litellm_id": "gpt-3.5-turbo-16k"
-    },
-    {
-      "slug": "openai:gpt-4",
-      "openrouter_id": "openai/gpt-4",
-      "litellm_id": "gpt-4"
     },
     {
       "slug": "openai:gpt-4-1",

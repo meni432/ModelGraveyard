@@ -1519,13 +1519,13 @@
       "name": "DeepSeek: DeepSeek V3.2",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000259",
-        "completion": "0.0000008",
+        "prompt": "0.00000028",
+        "completion": "0.00000042",
         "image": null,
         "request": null
       },
       "context_length": 163840,
-      "max_completion_tokens": 147456,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1764594642,
       "first_seen": "2026-05-27",
@@ -1621,8 +1621,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000042264",
-        "completion": "0.0000015568",
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
         "image": null,
         "request": null
       },
@@ -3168,8 +3168,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -3229,23 +3229,6 @@
       "expiration_date": null,
       "created": 1754079630,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.000002",
-        "image": null,
-        "request": null
-      },
-      "context_length": 262144,
-      "max_completion_tokens": 209715,
-      "expiration_date": null,
-      "created": 1765285419,
-      "first_seen": "2026-09-25",
       "last_seen": "2026-12-05"
     },
     {
@@ -3314,40 +3297,6 @@
       "expiration_date": null,
       "created": 1764681654,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "image": null,
-        "request": null
-      },
-      "context_length": 128000,
-      "max_completion_tokens": 102400,
-      "expiration_date": null,
-      "created": 1708905600,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "image": null,
-        "request": null
-      },
-      "context_length": 131072,
-      "max_completion_tokens": 104857,
-      "expiration_date": null,
-      "created": 1731978415,
-      "first_seen": "2026-05-27",
       "last_seen": "2026-12-05"
     },
     {
@@ -3453,23 +3402,6 @@
       "last_seen": "2026-12-05"
     },
     {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000006",
-        "image": null,
-        "request": null
-      },
-      "context_length": 32768,
-      "max_completion_tokens": 26214,
-      "expiration_date": null,
-      "created": 1739803239,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "provider": "mistralai",
@@ -3551,23 +3483,6 @@
       "max_completion_tokens": 16384,
       "expiration_date": null,
       "created": 1750443016,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "image": null,
-        "request": null
-      },
-      "context_length": 65536,
-      "max_completion_tokens": 52428,
-      "expiration_date": null,
-      "created": 1713312000,
       "first_seen": "2026-05-27",
       "last_seen": "2026-12-05"
     },
@@ -3994,57 +3909,6 @@
       "expiration_date": null,
       "created": 1790025947,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "provider": "openai",
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002",
-        "image": null,
-        "request": null
-      },
-      "context_length": 4095,
-      "max_completion_tokens": 3685,
-      "expiration_date": null,
-      "created": 1706140800,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "provider": "openai",
-      "pricing": {
-        "prompt": "0.000003",
-        "completion": "0.000004",
-        "image": null,
-        "request": null
-      },
-      "context_length": 16385,
-      "max_completion_tokens": 4096,
-      "expiration_date": null,
-      "created": 1693180800,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "provider": "openai",
-      "pricing": {
-        "prompt": "0.00003",
-        "completion": "0.00006",
-        "image": null,
-        "request": null
-      },
-      "context_length": 8191,
-      "max_completion_tokens": 4096,
-      "expiration_date": null,
-      "created": 1685232000,
-      "first_seen": "2026-05-27",
       "last_seen": "2026-12-05"
     },
     {
@@ -5633,13 +5497,13 @@
       "name": "OpenAI: gpt-oss-20b",
       "provider": "openai",
       "pricing": {
-        "prompt": "0.00000017",
-        "completion": "0.00000036",
+        "prompt": "0.00000003",
+        "completion": "0.00000013",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 117964,
       "expiration_date": null,
       "created": 1754414229,
       "first_seen": "2026-05-27",
@@ -6483,8 +6347,8 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000114",
-        "completion": "0.000000856",
+        "prompt": "0.000000106",
+        "completion": "0.000000794",
         "image": null,
         "request": null
       },
@@ -7146,8 +7010,8 @@
       "name": "Tencent: Hy3",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
         "image": null,
         "request": null
       },
@@ -7197,8 +7061,8 @@
       "name": "Tencent: Hy4 preview",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
         "image": null,
         "request": null
       },
