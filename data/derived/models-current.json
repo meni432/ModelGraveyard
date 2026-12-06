@@ -1434,13 +1434,13 @@
       "name": "DeepSeek: DeepSeek V3",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000032",
-        "completion": "0.00000089",
+        "prompt": "0.0000002574",
+        "completion": "0.0000010287",
         "image": null,
         "request": null
       },
       "context_length": 163840,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 16000,
       "expiration_date": null,
       "created": 1735241320,
       "first_seen": "2026-05-27",
@@ -1519,13 +1519,13 @@
       "name": "DeepSeek: DeepSeek V3.2",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000259",
-        "completion": "0.0000008",
+        "prompt": "0.00000028",
+        "completion": "0.00000042",
         "image": null,
         "request": null
       },
       "context_length": 163840,
-      "max_completion_tokens": 147456,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1764594642,
       "first_seen": "2026-05-27",
@@ -3168,8 +3168,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -6348,7 +6348,7 @@
       "provider": "qwen",
       "pricing": {
         "prompt": "0.000000113",
-        "completion": "0.00000085",
+        "completion": "0.000000845",
         "image": null,
         "request": null
       },
@@ -7010,8 +7010,8 @@
       "name": "Tencent: Hy3",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
         "image": null,
         "request": null
       },
@@ -7061,8 +7061,8 @@
       "name": "Tencent: Hy4 preview",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
         "image": null,
         "request": null
       },
@@ -7741,13 +7741,13 @@
       "name": "Z.ai: GLM 5.3 Flash",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
+        "prompt": "0.0000000356",
+        "completion": "0.0000000815",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 131072,
       "expiration_date": null,
       "created": 1787752741,
       "first_seen": "2026-08-26",
