@@ -1,9 +1,237 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "active_count": 464,
-  "dead_count": 315,
-  "last_event_ts": "2026-12-06",
+  "dead_count": 316,
+  "last_event_ts": "2026-12-07",
   "recent_events": [
+    {
+      "ts": "2026-12-07",
+      "type": "model_removed",
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "provider": "baidu",
+      "snapshot": {
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "provider": "baidu",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1024000,
+        "max_completion_tokens": 921600,
+        "expiration_date": null,
+        "created": 1794333533,
+        "first_seen": "2026-11-11",
+        "last_seen": "2026-12-06"
+      }
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-chat",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002574",
+          "next": "0.00000032",
+          "pct_change": 24.32
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000010287",
+          "next": "0.00000089",
+          "pct_change": -13.48
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "google/gemma-3-27b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.00000045",
+          "next": "0.00000016",
+          "pct_change": -64.44
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000675",
+          "next": "0.00000009",
+          "pct_change": 33.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000225",
+          "next": "0.0000003",
+          "pct_change": 33.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000113",
+          "next": "0.00000012",
+          "pct_change": 6.19
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000845",
+          "next": "0.0000009",
+          "pct_change": 6.51
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "tencent/hy3",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000825",
+          "next": "0.000000132",
+          "pct_change": 60
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000033",
+          "next": "0.000000528",
+          "pct_change": 60
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000005",
+          "next": "0.0000055",
+          "pct_change": 10
+        },
+        {
+          "field": "completion",
+          "prev": "0.00003",
+          "next": "0.000033",
+          "pct_change": 10
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000001307",
+          "next": "0.0000003",
+          "pct_change": 129.53
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "tencent/hy4-preview",
+      "provider": "tencent",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000007506",
+          "next": "0.000000834",
+          "pct_change": 11.11
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000022509",
+          "next": "0.000002501",
+          "pct_change": 11.11
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-pro-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000001307",
+          "next": "0.0000003",
+          "pct_change": 129.53
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-07",
+      "type": "model_added",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "provider": "baidu",
+      "snapshot": {
+        "id": "baidu/ernie-5.5-flash-preview",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview",
+        "provider": "baidu",
+        "pricing": {
+          "prompt": "0.00000028",
+          "completion": "0.00000113",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1024000,
+        "max_completion_tokens": 921600,
+        "expiration_date": null,
+        "created": 1794333533,
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07"
+      }
+    },
     {
       "ts": "2026-12-06",
       "type": "price_changed",
@@ -157,233 +385,6 @@
           "pct_change": -13.48
         }
       ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v3.2",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000028",
-          "next": "0.000000259",
-          "pct_change": -7.5
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000042",
-          "next": "0.0000008",
-          "pct_change": 90.48
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "qwen/qwen3.6-35b-a3b",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000106",
-          "next": "0.000000113",
-          "pct_change": 6.6
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000794",
-          "next": "0.00000085",
-          "pct_change": 7.05
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "tencent/hy3",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000000825",
-          "next": "0.000000132",
-          "pct_change": 60
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000033",
-          "next": "0.000000528",
-          "pct_change": 60
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000000458",
-          "next": "0.00000006",
-          "pct_change": 31
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000027",
-          "next": "0.00000018",
-          "pct_change": -33.33
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "tencent/hy4-preview",
-      "provider": "tencent",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000007506",
-          "next": "0.000000834",
-          "pct_change": 11.11
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000022509",
-          "next": "0.000002501",
-          "pct_change": 11.11
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "minimax/minimax-m3.1-flash",
-      "provider": "minimax",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000075",
-          "next": "0.00000015",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.0000006",
-          "pct_change": 100
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-06",
-      "type": "price_changed",
-      "id": "moonshotai/kimi-k3.1-pro",
-      "provider": "moonshotai",
-      "changes": [
-        {
-          "field": "completion",
-          "prev": "0.0000088",
-          "next": "0.0000081",
-          "pct_change": -7.95
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-05",
-      "type": "disagreement_detected",
-      "id": "openai/gpt-4",
-      "provider": "openai",
-      "disagreement": {
-        "slug": "openai:gpt-4",
-        "openrouter_status": "removed",
-        "litellm_status": "active",
-        "litellm_id": "gpt-4"
-      }
-    },
-    {
-      "ts": "2026-12-05",
-      "type": "disagreement_detected",
-      "id": "openai/gpt-3.5-turbo-16k",
-      "provider": "openai",
-      "disagreement": {
-        "slug": "openai:gpt-3-5-turbo-16k",
-        "openrouter_status": "removed",
-        "litellm_status": "active",
-        "litellm_id": "gpt-3.5-turbo-16k"
-      }
-    },
-    {
-      "ts": "2026-12-05",
-      "type": "model_removed",
-      "id": "openai/gpt-4",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-4",
-        "name": "OpenAI: GPT-4",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.00003",
-          "completion": "0.00006",
-          "image": null,
-          "request": null
-        },
-        "context_length": 8191,
-        "max_completion_tokens": 4096,
-        "expiration_date": null,
-        "created": 1685232000,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-05"
-      }
-    },
-    {
-      "ts": "2026-12-05",
-      "type": "model_removed",
-      "id": "openai/gpt-3.5-turbo-16k",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-3.5-turbo-16k",
-        "name": "OpenAI: GPT-3.5 Turbo 16k",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000003",
-          "completion": "0.000004",
-          "image": null,
-          "request": null
-        },
-        "context_length": 16385,
-        "max_completion_tokens": 4096,
-        "expiration_date": null,
-        "created": 1693180800,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-05"
-      }
-    },
-    {
-      "ts": "2026-12-05",
-      "type": "model_removed",
-      "id": "openai/gpt-3.5-turbo-0613",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-3.5-turbo-0613",
-        "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000001",
-          "completion": "0.000002",
-          "image": null,
-          "request": null
-        },
-        "context_length": 4095,
-        "max_completion_tokens": 3685,
-        "expiration_date": null,
-        "created": 1706140800,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-05"
-      }
     }
   ],
   "scheduled_funerals": [

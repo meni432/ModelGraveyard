@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "provider": "baidu",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1024000,
+      "first_seen": "2026-11-11",
+      "last_seen": "2026-12-06",
+      "buried_at": "2026-12-07",
+      "suggested_replacement": "baidu/ernie-5.5-flash-preview"
+    },
+    {
       "id": "anthracite-org/magnum-v4-72b",
       "name": "Magnum v4 72B",
       "provider": "anthracite-org",

@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_removed.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_removed.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-07:model_removed:baidu%2Fernie-5.5-flash-preview%3Afree</id>
+    <title>Removed: baidu/ernie-5.5-flash-preview:free</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/baidu%2Fernie-5.5-flash-preview%3Afree"/>
+    <category term="model_removed"/>
+    <category term="provider:baidu"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0000/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-05:model_removed:anthracite-org%2Fmagnum-v4-72b</id>
     <title>Removed: anthracite-org/magnum-v4-72b</title>
@@ -895,14 +904,5 @@
     <category term="model_removed"/>
     <category term="provider:ibm-granite"/>
     <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0170/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-27:model_removed:nvidia%2Fnemotron-3-super-120b-a12b%3Afree</id>
-    <title>Removed: nvidia/nemotron-3-super-120b-a12b:free</title>
-    <updated>2026-10-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3-super-120b-a12b%3Afree"/>
-    <category term="model_removed"/>
-    <category term="provider:nvidia"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0000/Mtok.</summary>
   </entry>
 </feed>
