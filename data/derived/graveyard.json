@@ -1,6 +1,57 @@
 {
   "buried": [
     {
+      "id": "amazon/nova-premier-v1",
+      "name": "Amazon: Nova Premier 1.0",
+      "provider": "amazon",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000025",
+        "completion": "0.0000125",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1000000,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-08",
+      "buried_at": "2026-12-08",
+      "suggested_replacement": "amazon/nova-2-lite-v1"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "stealth",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1048576,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
+      "buried_at": "2026-12-08",
+      "suggested_replacement": null
+    },
+    {
+      "id": "z-ai/glm-5.2:tee",
+      "name": "Z.ai: GLM 5.2 (TEE)",
+      "provider": "z-ai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00000055",
+        "completion": "0.00000175",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1048576,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "buried_at": "2026-12-08",
+      "suggested_replacement": "z-ai/glm-5.4"
+    },
+    {
       "id": "baidu/ernie-5.5-flash-preview:free",
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
       "provider": "baidu",
