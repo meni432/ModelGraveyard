@@ -96307,6 +96307,358 @@
         "first_seen": "2026-11-11",
         "last_seen": "2026-12-06"
       }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "deprecation_announced",
+      "id": "stealth/tinsel-alpha",
+      "provider": "stealth",
+      "prev_expiration": null,
+      "next_expiration": "2026-12-08"
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "model_added",
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "provider": "qwen",
+      "snapshot": {
+        "id": "qwen/qwen4-35b-a3b:tee",
+        "name": "Qwen: Qwen4 35B A3B (TEE)",
+        "provider": "qwen",
+        "pricing": {
+          "prompt": "0.000000039",
+          "completion": "0.00000029",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "created": 1796350868,
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "provider": "inclusionai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006",
+          "next": "0.00000012",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000018",
+          "next": "0.00000036",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "provider": "xiaomi",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000025",
+          "next": "0.0000005",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000005",
+          "next": "0.000001",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "thinkingmachines/inkling-2-mini",
+      "provider": "thinkingmachines",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006",
+          "next": "0.00000002475",
+          "pct_change": -58.75
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000024",
+          "next": "0.000000099",
+          "pct_change": -58.75
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "model_added",
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "provider": "thinkingmachines",
+      "snapshot": {
+        "id": "thinkingmachines/inkling-2-mini:tee",
+        "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "provider": "thinkingmachines",
+        "pricing": {
+          "prompt": "0.000000025",
+          "completion": "0.0000001",
+          "image": null,
+          "request": null
+        },
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "created": 1795227585,
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "model_added",
+      "id": "inclusionai/ling-3.2-flash",
+      "provider": "inclusionai",
+      "snapshot": {
+        "id": "inclusionai/ling-3.2-flash",
+        "name": "inclusionAI: Ling 3.2 Flash",
+        "provider": "inclusionai",
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000009",
+          "image": null,
+          "request": null
+        },
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "expiration_date": null,
+        "created": 1794591958,
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "~z-ai/glm-flash-latest",
+      "provider": "~z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000356",
+          "next": "0.0000000399",
+          "pct_change": 12.08
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000000815",
+          "next": "0.0000000784",
+          "pct_change": -3.8
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.3-flash",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000356",
+          "next": "0.0000000399",
+          "pct_change": 12.08
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000000815",
+          "next": "0.0000000784",
+          "pct_change": -3.8
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "model_added",
+      "id": "z-ai/glm-5.2:tee",
+      "provider": "z-ai",
+      "snapshot": {
+        "id": "z-ai/glm-5.2:tee",
+        "name": "Z.ai: GLM 5.2 (TEE)",
+        "provider": "z-ai",
+        "pricing": {
+          "prompt": "0.00000055",
+          "completion": "0.00000175",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1048576,
+        "max_completion_tokens": 65535,
+        "expiration_date": null,
+        "created": 1781631930,
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "nvidia",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000005",
+          "next": "0.00000025",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000215",
+          "next": "0.000002",
+          "pct_change": -6.98
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-27b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.000002",
+          "next": "0.00000243",
+          "pct_change": 21.5
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "model_added",
+      "id": "z-ai/glm-5.1:tee",
+      "provider": "z-ai",
+      "snapshot": {
+        "id": "z-ai/glm-5.1:tee",
+        "name": "Z.ai: GLM 5.1 (TEE)",
+        "provider": "z-ai",
+        "pricing": {
+          "prompt": "0.00000085",
+          "completion": "0.00000275",
+          "image": null,
+          "request": null
+        },
+        "context_length": 202752,
+        "max_completion_tokens": 65535,
+        "expiration_date": null,
+        "created": 1775578025,
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000009",
+          "next": "0.00000004455",
+          "pct_change": -50.5
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.00000016335",
+          "pct_change": -45.55
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "model_added",
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "provider": "google",
+      "snapshot": {
+        "id": "google/gemma-4-26b-a4b-it:tee",
+        "name": "Google: Gemma 4 26B A4B  (TEE)",
+        "provider": "google",
+        "pricing": {
+          "prompt": "0.000000045",
+          "completion": "0.000000165",
+          "image": null,
+          "request": null
+        },
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "created": 1775227989,
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "deprecation_announced",
+      "id": "mistralai/codestral-2508",
+      "provider": "mistralai",
+      "prev_expiration": null,
+      "next_expiration": "2026-12-31"
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "deprecation_announced",
+      "id": "mistralai/codestral-2508:batch",
+      "provider": "mistralai",
+      "prev_expiration": null,
+      "next_expiration": "2026-12-31"
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "context_changed",
+      "id": "mistralai/mistral-small-3.2-24b-instruct",
+      "provider": "mistralai",
+      "prev_context": 256000,
+      "next_context": 131072
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "price_changed",
+      "id": "google/gemma-3-4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000004",
+          "pct_change": -20
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000001",
+          "next": "0.00000005",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-08",
+      "type": "deprecation_announced",
+      "id": "openai/gpt-4o-2024-05-13",
+      "provider": "openai",
+      "prev_expiration": null,
+      "next_expiration": "2027-01-13"
     }
   ]
 }
