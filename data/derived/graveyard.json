@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "tencent/hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1048576,
+      "first_seen": "2026-08-28",
+      "last_seen": "2026-12-09",
+      "buried_at": "2026-12-09",
+      "suggested_replacement": "tencent/hy4-flash"
+    },
+    {
       "id": "amazon/nova-premier-v1",
       "name": "Amazon: Nova Premier 1.0",
       "provider": "amazon",

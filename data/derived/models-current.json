@@ -108,7 +108,7 @@
       "name": "DeepSeek: DeepSeek Pro Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.0000001294",
         "completion": "0.0000044",
         "image": null,
         "request": null
@@ -1570,13 +1570,13 @@
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.0000000458",
-        "completion": "0.00000027",
+        "prompt": "0.00000006",
+        "completion": "0.00000018",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 384000,
       "expiration_date": null,
       "created": 1785478908,
       "first_seen": "2026-07-31",
@@ -1621,8 +1621,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
+        "prompt": "0.00000069642",
+        "completion": "0.0000015287",
         "image": null,
         "request": null
       },
@@ -1638,7 +1638,7 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.0000001294",
         "completion": "0.0000044",
         "image": null,
         "request": null
@@ -2522,8 +2522,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295",
+        "prompt": "0.00000004455",
+        "completion": "0.00000016335",
         "image": null,
         "request": null
       },
@@ -2556,7 +2556,7 @@
       "name": "Google: Gemma 4 26B A4B  (TEE)",
       "provider": "google",
       "pricing": {
-        "prompt": "0.0000000433",
+        "prompt": "0.0000000498",
         "completion": "0.000000159",
         "image": null,
         "request": null
@@ -2607,7 +2607,7 @@
       "name": "Google: Gemma 4 31B (TEE)",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000096",
+        "prompt": "0.0000001104",
         "completion": "0.000000296",
         "image": null,
         "request": null
@@ -3287,8 +3287,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -6109,13 +6109,13 @@
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000014",
-        "completion": "0.0000008",
+        "prompt": "0.00000009",
+        "completion": "0.00000055",
         "image": null,
         "request": null
       },
       "context_length": 262144,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "expiration_date": null,
       "created": 1753119555,
       "first_seen": "2026-05-27",
@@ -6348,7 +6348,7 @@
       "provider": "qwen",
       "pricing": {
         "prompt": "0.00000018",
-        "completion": "0.0000015",
+        "completion": "0.000001725",
         "image": null,
         "request": null
       },
@@ -6500,13 +6500,13 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000009",
+        "prompt": "0.000000118",
+        "completion": "0.000000882",
         "image": null,
         "request": null
       },
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1777260255,
       "first_seen": "2026-05-27",
@@ -6671,7 +6671,7 @@
       "provider": "qwen",
       "pricing": {
         "prompt": "0.000000034",
-        "completion": "0.00000125",
+        "completion": "0.00000144",
         "image": null,
         "request": null
       },
@@ -6772,8 +6772,8 @@
       "name": "Qwen: Qwen4 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000036",
+        "prompt": "0.000000024",
+        "completion": "0.000000144",
         "image": null,
         "request": null
       },
@@ -7180,8 +7180,8 @@
       "name": "Tencent: Hy3",
       "provider": "tencent",
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
         "image": null,
         "request": null
       },
@@ -7224,23 +7224,6 @@
       "expiration_date": null,
       "created": 1794838706,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "image": null,
-        "request": null
-      },
-      "context_length": 1048576,
-      "max_completion_tokens": 262144,
-      "expiration_date": "2026-12-09",
-      "created": 1787897375,
-      "first_seen": "2026-08-28",
       "last_seen": "2026-12-09"
     },
     {
@@ -7877,8 +7860,8 @@
       "name": "Z.ai: GLM 5.1",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.0000014",
-        "completion": "0.0000044",
+        "prompt": "0.0000009394",
+        "completion": "0.0000029524",
         "image": null,
         "request": null
       },
