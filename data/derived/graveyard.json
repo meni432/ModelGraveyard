@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "tencent/hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000000132",
+        "completion": "0.000000528",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 262144,
+      "first_seen": "2026-07-06",
+      "last_seen": "2026-12-10",
+      "buried_at": "2026-12-11",
+      "suggested_replacement": "tencent/hy-mt2-1.8b"
+    },
+    {
       "id": "tencent/hy4-preview",
       "name": "Tencent: Hy4 preview",
       "provider": "tencent",

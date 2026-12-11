@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10",
-  "openrouter_catalog_size": 465,
+  "generated_at": "2026-12-11",
+  "openrouter_catalog_size": 464,
   "litellm_catalog_size": 4751,
-  "shared_count": 104,
+  "shared_count": 103,
   "openrouter_only_count": 361,
   "litellm_only_count": 4621,
   "disagreements": [
@@ -291,6 +291,17 @@
       "litellm_deprecation_date": "2026-07-23",
       "severity": "medium",
       "noted_at": "2026-09-24"
+    },
+    {
+      "slug": "tencent:hy3",
+      "openrouter_status": "removed",
+      "openrouter_id": "tencent/hy3-preview",
+      "openrouter_removed_at": "2026-11-20",
+      "litellm_status": "active",
+      "litellm_id": "tencent/hy3",
+      "litellm_deprecation_date": null,
+      "severity": "high",
+      "noted_at": "2026-12-11"
     }
   ],
   "pairings": [
@@ -798,11 +809,6 @@
       "slug": "scaledown:summarize",
       "openrouter_id": "scaledown/summarize",
       "litellm_id": "scaledown/summarize"
-    },
-    {
-      "slug": "tencent:hy3",
-      "openrouter_id": "tencent/hy3",
-      "litellm_id": "tencent/hy3"
     },
     {
       "slug": "tencent:hy4",

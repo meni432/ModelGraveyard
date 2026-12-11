@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/disagreement_detected.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/disagreement_detected.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-11:disagreement_detected:tencent%2Fhy3-preview</id>
+    <title>Catalog disagreement: tencent/hy3-preview</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/tencent%2Fhy3-preview"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:tencent"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as tencent/hy3.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-05:disagreement_detected:openai%2Fgpt-3.5-turbo-16k</id>
     <title>Catalog disagreement: openai/gpt-3.5-turbo-16k</title>
