@@ -567,8 +567,8 @@
       "name": "Amazon Ergo (TEE)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.000000765",
-        "completion": "0.000002385",
+        "prompt": "0.0000006375",
+        "completion": "0.0000019875",
         "image": null,
         "request": null
       },
@@ -1621,8 +1621,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000280406",
-        "completion": "0.0000015579",
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
         "image": null,
         "request": null
       },
@@ -1655,8 +1655,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000048",
+        "prompt": "0.00000015",
+        "completion": "0.0000002",
         "image": null,
         "request": null
       },
@@ -3287,8 +3287,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -3695,8 +3695,8 @@
       "name": "MoonshotAI: Kimi K3",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.000000192",
-        "completion": "0.0000159",
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
         "image": null,
         "request": null
       },
@@ -4817,8 +4817,8 @@
       "name": "OpenAI: GPT-5.6 Sol",
       "provider": "openai",
       "pricing": {
-        "prompt": "0.0000055",
-        "completion": "0.000033",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "image": null,
         "request": null
       },
@@ -6364,8 +6364,8 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000116",
-        "completion": "0.000000872",
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
         "image": null,
         "request": null
       },
@@ -6500,13 +6500,13 @@
       "name": "Qwen: Qwen3.8 27B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000135",
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
         "image": null,
         "request": null
       },
       "context_length": 1024000,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "expiration_date": null,
       "created": 1786722910,
       "first_seen": "2026-08-15",
@@ -6653,8 +6653,8 @@
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000039",
-        "completion": "0.00000029",
+        "prompt": "0.000000029",
+        "completion": "0.000000175",
         "image": null,
         "request": null
       },

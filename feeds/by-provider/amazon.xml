@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/amazon.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/amazon.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:price_changed:amazon%2Fergo-1.0%3Atee</id>
+    <title>Price changed: amazon/ergo-1.0:tee</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/amazon%2Fergo-1.0%3Atee"/>
+    <category term="price_changed"/>
+    <category term="provider:amazon"/>
+    <summary>prompt: $0.7650/Mtok → $0.6375/Mtok (-16.67%); completion: $2.3850/Mtok → $1.9875/Mtok (-16.67%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-08:model_added:amazon%2Fergo-1.0%3Atee</id>
     <title>Added: amazon/ergo-1.0:tee</title>

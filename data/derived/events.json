@@ -98929,6 +98929,186 @@
         "litellm_status": "active",
         "litellm_id": "o3-pro"
       }
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000039",
+          "next": "0.000000029",
+          "pct_change": -25.64
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000029",
+          "next": "0.000000175",
+          "pct_change": -39.66
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:tee",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000765",
+          "next": "0.0000006375",
+          "pct_change": -16.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.000002385",
+          "next": "0.0000019875",
+          "pct_change": -16.67
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000015",
+          "pct_change": 200
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000048",
+          "next": "0.0000002",
+          "pct_change": -58.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "qwen/qwen3.8-27b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000004",
+          "next": "0.00000006",
+          "pct_change": 50
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000135",
+          "next": "0.00000196",
+          "pct_change": 45.19
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "moonshotai/kimi-k3",
+      "provider": "moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000192",
+          "next": "0.0000015",
+          "pct_change": 681.25
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000159",
+          "next": "0.0000075",
+          "pct_change": -52.83
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000055",
+          "next": "0.000005",
+          "pct_change": -9.09
+        },
+        {
+          "field": "completion",
+          "prev": "0.000033",
+          "next": "0.00003",
+          "pct_change": -9.09
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000116",
+          "next": "0.00000012",
+          "pct_change": 3.45
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000872",
+          "next": "0.0000009",
+          "pct_change": 3.21
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-12",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000280406",
+          "next": "0.00000089",
+          "pct_change": 217.4
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015579",
+          "next": "0.0000015069",
+          "pct_change": -3.27
+        }
+      ]
     }
   ]
 }
