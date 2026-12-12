@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11",
-  "openrouter_catalog_size": 464,
+  "generated_at": "2026-12-12",
+  "openrouter_catalog_size": 457,
   "litellm_catalog_size": 4756,
-  "shared_count": 103,
-  "openrouter_only_count": 361,
-  "litellm_only_count": 4626,
+  "shared_count": 101,
+  "openrouter_only_count": 356,
+  "litellm_only_count": 4625,
   "disagreements": [
     {
       "slug": "ai21:jamba-large-1-7",
@@ -227,6 +227,17 @@
       "noted_at": "2026-07-30"
     },
     {
+      "slug": "openai:gpt-5-pro",
+      "openrouter_status": "removed",
+      "openrouter_id": "openai/gpt-5-pro",
+      "openrouter_removed_at": "2026-12-12",
+      "litellm_status": "active",
+      "litellm_id": "gpt-5-pro",
+      "litellm_deprecation_date": "2026-12-11",
+      "severity": "medium",
+      "noted_at": "2026-12-12"
+    },
+    {
       "slug": "openai:o1",
       "openrouter_status": "removed",
       "openrouter_id": "openai/o1",
@@ -249,6 +260,17 @@
       "noted_at": "2026-10-28"
     },
     {
+      "slug": "openai:o3",
+      "openrouter_status": "removed",
+      "openrouter_id": "openai/o3",
+      "openrouter_removed_at": "2026-12-12",
+      "litellm_status": "active",
+      "litellm_id": "o3",
+      "litellm_deprecation_date": "2026-12-11",
+      "severity": "medium",
+      "noted_at": "2026-12-12"
+    },
+    {
       "slug": "openai:o3-deep-research",
       "openrouter_status": "removed",
       "openrouter_id": "openai/o3-deep-research",
@@ -269,6 +291,17 @@
       "litellm_deprecation_date": "2026-10-23",
       "severity": "medium",
       "noted_at": "2026-10-28"
+    },
+    {
+      "slug": "openai:o3-pro",
+      "openrouter_status": "removed",
+      "openrouter_id": "openai/o3-pro",
+      "openrouter_removed_at": "2026-12-12",
+      "litellm_status": "active",
+      "litellm_id": "o3-pro",
+      "litellm_deprecation_date": "2026-12-11",
+      "severity": "medium",
+      "noted_at": "2026-12-12"
     },
     {
       "slug": "openai:o4-mini",
@@ -716,11 +749,6 @@
       "litellm_id": "gpt-5-nano"
     },
     {
-      "slug": "openai:gpt-5-pro",
-      "openrouter_id": "openai/gpt-5-pro",
-      "litellm_id": "gpt-5-pro"
-    },
-    {
       "slug": "openai:gpt-6-1-sol",
       "openrouter_id": "openai/gpt-6.1-sol",
       "litellm_id": "gpt-6.1-sol"
@@ -739,6 +767,11 @@
       "slug": "openai:gpt-6-2-sol",
       "openrouter_id": "openai/gpt-6.2-sol",
       "litellm_id": "gpt-6.2-sol"
+    },
+    {
+      "slug": "openai:gpt-6-3-astra",
+      "openrouter_id": "openai/gpt-6.3-astra",
+      "litellm_id": "gpt-6.3-astra"
     },
     {
       "slug": "openai:gpt-6-astra",
@@ -769,16 +802,6 @@
       "slug": "openai:gpt-chat",
       "openrouter_id": "openai/gpt-chat-latest",
       "litellm_id": "azure/gpt-chat-latest"
-    },
-    {
-      "slug": "openai:o3",
-      "openrouter_id": "openai/o3",
-      "litellm_id": "o3"
-    },
-    {
-      "slug": "openai:o3-pro",
-      "openrouter_id": "openai/o3-pro",
-      "litellm_id": "o3-pro"
     },
     {
       "slug": "perplexity:sonar",

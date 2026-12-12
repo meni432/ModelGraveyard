@@ -4,7 +4,133 @@
   <id>https://modelgraveyard.com/feeds/by-provider/openai.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/openai.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_added:openai%2Fgpt-6.3-astra</id>
+    <title>Added: openai/gpt-6.3-astra</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.3-astra"/>
+    <category term="model_added"/>
+    <category term="provider:openai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $8.0000/Mtok, context: 1050000.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_added:openai%2Fgpt-6.3-astra%3Abatch</id>
+    <title>Added: openai/gpt-6.3-astra:batch</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.3-astra%3Abatch"/>
+    <category term="model_added"/>
+    <category term="provider:openai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $4.0000/Mtok, context: 1050000.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fgpt-5-image</id>
+    <title>Removed: openai/gpt-5-image</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5-image"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $10.0000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fgpt-5-mini%3Abatch</id>
+    <title>Removed: openai/gpt-5-mini:batch</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5-mini%3Abatch"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.1250/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fgpt-5-nano%3Abatch</id>
+    <title>Removed: openai/gpt-5-nano:batch</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5-nano%3Abatch"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0250/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fgpt-5-pro</id>
+    <title>Removed: openai/gpt-5-pro</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5-pro"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $15.0000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fgpt-5-pro%3Abatch</id>
+    <title>Removed: openai/gpt-5-pro:batch</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5-pro%3Abatch"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $7.5000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fgpt-5%3Abatch</id>
+    <title>Removed: openai/gpt-5:batch</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5%3Abatch"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.6250/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fo3</id>
+    <title>Removed: openai/o3</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $2.0000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fo3-pro</id>
+    <title>Removed: openai/o3-pro</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3-pro"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $20.0000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:model_removed:openai%2Fo3%3Abatch</id>
+    <title>Removed: openai/o3:batch</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3%3Abatch"/>
+    <category term="model_removed"/>
+    <category term="provider:openai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.0000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:disagreement_detected:openai%2Fgpt-5-pro</id>
+    <title>Catalog disagreement: openai/gpt-5-pro</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-5-pro"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:openai"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as gpt-5-pro.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:disagreement_detected:openai%2Fo3</id>
+    <title>Catalog disagreement: openai/o3</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:openai"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as o3.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-12:disagreement_detected:openai%2Fo3-pro</id>
+    <title>Catalog disagreement: openai/o3-pro</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3-pro"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:openai"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as o3-pro.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-08:deprecation_announced:openai%2Fgpt-4o-2024-05-13</id>
     <title>Deprecation announced: openai/gpt-4o-2024-05-13 (sunset 2027-01-13)</title>
@@ -778,131 +904,5 @@
     <category term="model_removed"/>
     <category term="provider:openai"/>
     <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.1000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:model_removed:openai%2Fo3-mini-high</id>
-    <title>Removed: openai/o3-mini-high</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3-mini-high"/>
-    <category term="model_removed"/>
-    <category term="provider:openai"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.1000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:model_removed:openai%2Fo4-mini</id>
-    <title>Removed: openai/o4-mini</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo4-mini"/>
-    <category term="model_removed"/>
-    <category term="provider:openai"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.1000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:model_removed:openai%2Fo4-mini-high</id>
-    <title>Removed: openai/o4-mini-high</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo4-mini-high"/>
-    <category term="model_removed"/>
-    <category term="provider:openai"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.1000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:disagreement_detected:openai%2Fgpt-4-turbo-preview</id>
-    <title>Catalog disagreement: openai/gpt-4-turbo-preview</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-4-turbo-preview"/>
-    <category term="disagreement_detected"/>
-    <category term="provider:openai"/>
-    <summary>OpenRouter says removed; LiteLLM still lists it as gpt-4-turbo.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:disagreement_detected:openai%2Fo1</id>
-    <title>Catalog disagreement: openai/o1</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo1"/>
-    <category term="disagreement_detected"/>
-    <category term="provider:openai"/>
-    <summary>OpenRouter says removed; LiteLLM still lists it as o1.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:disagreement_detected:openai%2Fo1-pro</id>
-    <title>Catalog disagreement: openai/o1-pro</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo1-pro"/>
-    <category term="disagreement_detected"/>
-    <category term="provider:openai"/>
-    <summary>OpenRouter says removed; LiteLLM still lists it as o1-pro.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:disagreement_detected:openai%2Fo3-mini</id>
-    <title>Catalog disagreement: openai/o3-mini</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo3-mini"/>
-    <category term="disagreement_detected"/>
-    <category term="provider:openai"/>
-    <summary>OpenRouter says removed; LiteLLM still lists it as o3-mini.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-28:disagreement_detected:openai%2Fo4-mini</id>
-    <title>Catalog disagreement: openai/o4-mini</title>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fo4-mini"/>
-    <category term="disagreement_detected"/>
-    <category term="provider:openai"/>
-    <summary>OpenRouter says removed; LiteLLM still lists it as o4-mini.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-27:model_added:openai%2Fgpt-6.1-terra-pro</id>
-    <title>Added: openai/gpt-6.1-terra-pro</title>
-    <updated>2026-10-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.1-terra-pro"/>
-    <category term="model_added"/>
-    <category term="provider:openai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $1.0000/Mtok, context: 1050000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-27:model_added:openai%2Fgpt-6.1-terra-pro%3Abatch</id>
-    <title>Added: openai/gpt-6.1-terra-pro:batch</title>
-    <updated>2026-10-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.1-terra-pro%3Abatch"/>
-    <category term="model_added"/>
-    <category term="provider:openai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.5000/Mtok, context: 1050000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-26:model_added:openai%2Fgpt-6.1-terra</id>
-    <title>Added: openai/gpt-6.1-terra</title>
-    <updated>2026-10-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.1-terra"/>
-    <category term="model_added"/>
-    <category term="provider:openai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $1.0000/Mtok, context: 1050000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-26:model_added:openai%2Fgpt-6.1-terra%3Abatch</id>
-    <title>Added: openai/gpt-6.1-terra:batch</title>
-    <updated>2026-10-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.1-terra%3Abatch"/>
-    <category term="model_added"/>
-    <category term="provider:openai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.5000/Mtok, context: 1050000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-24:model_removed:openai%2Fgpt-3.5-turbo</id>
-    <title>Removed: openai/gpt-3.5-turbo</title>
-    <updated>2026-10-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-3.5-turbo"/>
-    <category term="model_removed"/>
-    <category term="provider:openai"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.5000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-24:model_removed:openai%2Fgpt-3.5-turbo-instruct</id>
-    <title>Removed: openai/gpt-3.5-turbo-instruct</title>
-    <updated>2026-10-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-3.5-turbo-instruct"/>
-    <category term="model_removed"/>
-    <category term="provider:openai"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.5000/Mtok.</summary>
   </entry>
 </feed>
