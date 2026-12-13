@@ -1,9 +1,129 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "active_count": 466,
   "dead_count": 325,
-  "last_event_ts": "2026-12-12",
+  "last_event_ts": "2026-12-13",
   "recent_events": [
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000021",
+          "next": "0.0000002",
+          "pct_change": -4.76
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000019",
+          "next": "0.00000088",
+          "pct_change": -53.68
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.2",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000007",
+          "next": "0.00000062",
+          "pct_change": 8757.14
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000058",
+          "next": "0.00000242",
+          "pct_change": -58.28
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000005",
+          "next": "0.0000055",
+          "pct_change": 10
+        },
+        {
+          "field": "completion",
+          "prev": "0.00003",
+          "next": "0.000033",
+          "pct_change": 10
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.0000000498",
+          "pct_change": -66.8
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000002",
+          "next": "0.0000001992",
+          "pct_change": -0.4
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "~moonshotai/kimi-pro-latest",
+      "provider": "~moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002403",
+          "next": "0.000000253",
+          "pct_change": 5.29
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000081523",
+          "next": "0.0000081",
+          "pct_change": -0.64
+        }
+      ]
+    },
     {
       "ts": "2026-12-12",
       "type": "price_changed",
@@ -263,144 +383,6 @@
         "expiration_date": "2026-12-11",
         "created": 1749598352,
         "first_seen": "2026-05-27",
-        "last_seen": "2026-12-11"
-      }
-    },
-    {
-      "ts": "2026-12-12",
-      "type": "model_removed",
-      "id": "openai/o3",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/o3",
-        "name": "OpenAI: o3",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000002",
-          "completion": "0.000008",
-          "image": null,
-          "request": null
-        },
-        "context_length": 200000,
-        "max_completion_tokens": 100000,
-        "expiration_date": "2026-12-11",
-        "created": 1744823457,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-11"
-      }
-    },
-    {
-      "ts": "2026-12-12",
-      "type": "model_removed",
-      "id": "openai/gpt-5:batch",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-5:batch",
-        "name": "OpenAI: GPT-5 (batch)",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000000625",
-          "completion": "0.000005",
-          "image": null,
-          "request": null
-        },
-        "context_length": 400000,
-        "max_completion_tokens": 128000,
-        "expiration_date": "2026-12-11",
-        "created": 1754587413,
-        "first_seen": "2026-08-31",
-        "last_seen": "2026-12-11"
-      }
-    },
-    {
-      "ts": "2026-12-12",
-      "type": "model_removed",
-      "id": "openai/gpt-5-pro:batch",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-5-pro:batch",
-        "name": "OpenAI: GPT-5 Pro (batch)",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.0000075",
-          "completion": "0.00006",
-          "image": null,
-          "request": null
-        },
-        "context_length": 400000,
-        "max_completion_tokens": 128000,
-        "expiration_date": "2026-12-11",
-        "created": 1759776663,
-        "first_seen": "2026-08-31",
-        "last_seen": "2026-12-11"
-      }
-    },
-    {
-      "ts": "2026-12-12",
-      "type": "model_removed",
-      "id": "openai/gpt-5-pro",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-5-pro",
-        "name": "OpenAI: GPT-5 Pro",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000015",
-          "completion": "0.00012",
-          "image": null,
-          "request": null
-        },
-        "context_length": 400000,
-        "max_completion_tokens": 128000,
-        "expiration_date": "2026-12-11",
-        "created": 1759776663,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-11"
-      }
-    },
-    {
-      "ts": "2026-12-12",
-      "type": "model_removed",
-      "id": "openai/gpt-5-nano:batch",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-5-nano:batch",
-        "name": "OpenAI: GPT-5 Nano (batch)",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000000025",
-          "completion": "0.0000002",
-          "image": null,
-          "request": null
-        },
-        "context_length": 400000,
-        "max_completion_tokens": 128000,
-        "expiration_date": "2026-12-11",
-        "created": 1754587402,
-        "first_seen": "2026-08-31",
-        "last_seen": "2026-12-11"
-      }
-    },
-    {
-      "ts": "2026-12-12",
-      "type": "model_removed",
-      "id": "openai/gpt-5-mini:batch",
-      "provider": "openai",
-      "snapshot": {
-        "id": "openai/gpt-5-mini:batch",
-        "name": "OpenAI: GPT-5 Mini (batch)",
-        "provider": "openai",
-        "pricing": {
-          "prompt": "0.000000125",
-          "completion": "0.000001",
-          "image": null,
-          "request": null
-        },
-        "context_length": 400000,
-        "max_completion_tokens": 128000,
-        "expiration_date": "2026-12-11",
-        "created": 1754587407,
-        "first_seen": "2026-08-31",
         "last_seen": "2026-12-11"
       }
     }

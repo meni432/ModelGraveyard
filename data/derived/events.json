@@ -99109,6 +99109,126 @@
           "pct_change": -3.27
         }
       ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "~moonshotai/kimi-pro-latest",
+      "provider": "~moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002403",
+          "next": "0.000000253",
+          "pct_change": 5.29
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000081523",
+          "next": "0.0000081",
+          "pct_change": -0.64
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.0000000498",
+          "pct_change": -66.8
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000002",
+          "next": "0.0000001992",
+          "pct_change": -0.4
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000005",
+          "next": "0.0000055",
+          "pct_change": 10
+        },
+        {
+          "field": "completion",
+          "prev": "0.00003",
+          "next": "0.000033",
+          "pct_change": 10
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.2",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000007",
+          "next": "0.00000062",
+          "pct_change": 8757.14
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000058",
+          "next": "0.00000242",
+          "pct_change": -58.28
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-13",
+      "type": "price_changed",
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000021",
+          "next": "0.0000002",
+          "pct_change": -4.76
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000019",
+          "next": "0.00000088",
+          "pct_change": -53.68
+        }
+      ]
     }
   ]
 }
