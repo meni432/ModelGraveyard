@@ -1638,8 +1638,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000082655",
-        "completion": "0.0000015369",
+        "prompt": "0.00000064403",
+        "completion": "0.0000015804",
         "image": null,
         "request": null
       },
@@ -1689,8 +1689,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000045",
-        "completion": "0.00000025",
+        "prompt": "0.0000001",
+        "completion": "0.0000004",
         "image": null,
         "request": null
       },
@@ -1758,12 +1758,12 @@
       "provider": "deepseek",
       "pricing": {
         "prompt": "0.00000005",
-        "completion": "0.0000002",
+        "completion": "0.00000015",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 384000,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -2573,8 +2573,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000027",
+        "prompt": "0.0000000765",
+        "completion": "0.0000002295",
         "image": null,
         "request": null
       },
@@ -2879,8 +2879,8 @@
       "name": "MagicPath: Juice 1",
       "provider": "juice",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.000022",
+        "prompt": "0.0000032",
+        "completion": "0.0000176",
         "image": null,
         "request": null
       },
@@ -6568,13 +6568,13 @@
       "name": "Qwen: Qwen3.8 27B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000015",
+        "prompt": "0.00000045",
+        "completion": "0.000003",
         "image": null,
         "request": null
       },
       "context_length": 1024000,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 900000,
       "expiration_date": null,
       "created": 1786722910,
       "first_seen": "2026-08-15",
@@ -6806,7 +6806,7 @@
       "name": "Reflection: Beam 1.0 501B A23B",
       "provider": "reflection",
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.00000026",
         "completion": "0.000001",
         "image": null,
         "request": null
