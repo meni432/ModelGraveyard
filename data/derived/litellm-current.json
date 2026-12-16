@@ -23,7 +23,7 @@
       "max_output_tokens": 999990,
       "input_cost_per_token": "0.000003",
       "output_cost_per_token": "0.000005",
-      "deprecation_date": null,
+      "deprecation_date": "2026-12-24",
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-16"
     },
@@ -6294,6 +6294,19 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "azure_ai/FW-Kimi-K3.1-Pro",
+      "canonical_slug": "azure_ai:fw-kimi-k3-1-pro",
+      "provider": "azure_ai",
+      "mode": "chat",
+      "context_length": 1048576,
+      "max_output_tokens": 131072,
+      "input_cost_per_token": "0.0000025",
+      "output_cost_per_token": "0.0000125",
+      "deprecation_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "azure_ai/FW-MiniMax-M2.5",
       "canonical_slug": "azure_ai:fw-minimax-m2-5",
       "provider": "azure_ai",
@@ -6861,7 +6874,7 @@
       "max_output_tokens": 64000,
       "input_cost_per_token": "2e-7",
       "output_cost_per_token": "0.0000012",
-      "deprecation_date": "2026-12-09",
+      "deprecation_date": "2027-02-09",
       "first_seen": "2026-10-21",
       "last_seen": "2026-12-16"
     },
@@ -7238,6 +7251,19 @@
       "max_output_tokens": 262144,
       "input_cost_per_token": "3e-7",
       "output_cost_per_token": "0.0000012",
+      "deprecation_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+      "canonical_slug": "baseten:deepseek-ai-deepseek-v4-1-flash-1214-fast",
+      "provider": "baseten",
+      "mode": "chat",
+      "context_length": 1048576,
+      "max_output_tokens": 262144,
+      "input_cost_per_token": "6e-7",
+      "output_cost_per_token": "0.0000024",
       "deprecation_date": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
@@ -39099,8 +39125,8 @@
       "mode": "chat",
       "context_length": 1048576,
       "max_output_tokens": 524288,
-      "input_cost_per_token": "0",
-      "output_cost_per_token": "0",
+      "input_cost_per_token": "7e-8",
+      "output_cost_per_token": "3.5e-7",
       "deprecation_date": null,
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-16"
@@ -44995,6 +45021,19 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "azure/apac/gpt-6.3-astra",
+      "canonical_slug": "openai:apac-gpt-6-3-astra",
+      "provider": "azure",
+      "mode": "chat",
+      "context_length": 922000,
+      "max_output_tokens": 128000,
+      "input_cost_per_token": "0.0000088",
+      "output_cost_per_token": "0.000044",
+      "deprecation_date": "2027-12-11",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "chat-latest",
       "canonical_slug": "openai:chat",
       "provider": "openai",
@@ -45538,6 +45577,19 @@
       "output_cost_per_token": "0.000012",
       "deprecation_date": "2027-11-17",
       "first_seen": "2026-11-18",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "azure/eu/gpt-6.3-astra",
+      "canonical_slug": "openai:eu-gpt-6-3-astra",
+      "provider": "azure",
+      "mode": "chat",
+      "context_length": 922000,
+      "max_output_tokens": 128000,
+      "input_cost_per_token": "0.0000088",
+      "output_cost_per_token": "0.000044",
+      "deprecation_date": "2027-12-11",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
     {
@@ -47631,6 +47683,19 @@
       "output_cost_per_token": "0.000011",
       "deprecation_date": "2027-11-17",
       "first_seen": "2026-11-18",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "azure/us/gpt-6.3-astra",
+      "canonical_slug": "openai:us-gpt-6-3-astra",
+      "provider": "azure",
+      "mode": "chat",
+      "context_length": 922000,
+      "max_output_tokens": 128000,
+      "input_cost_per_token": "0.0000088",
+      "output_cost_per_token": "0.000044",
+      "deprecation_date": "2027-12-11",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
     {
@@ -55317,6 +55382,32 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "canonical_slug": "together_ai:deepseek-ai-deepseek-v4-1-flash-1214",
+      "provider": "together_ai",
+      "mode": "chat",
+      "context_length": 1048576,
+      "max_output_tokens": 1048576,
+      "input_cost_per_token": "2.4e-7",
+      "output_cost_per_token": "9.6e-7",
+      "deprecation_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+      "canonical_slug": "together_ai:deepseek-ai-deepseek-v4-1-flash-1214-spot",
+      "provider": "together_ai",
+      "mode": "chat",
+      "context_length": 1048576,
+      "max_output_tokens": 1048576,
+      "input_cost_per_token": "6e-8",
+      "output_cost_per_token": "2.4e-7",
+      "deprecation_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "together_ai/deepseek-ai/DeepSeek-V4-Flash-0731",
       "canonical_slug": "together_ai:deepseek-ai-deepseek-v4-flash-0731",
       "provider": "together_ai",
@@ -60720,7 +60811,7 @@
       "max_output_tokens": 262144,
       "input_cost_per_token": "5e-7",
       "output_cost_per_token": "0.00000215",
-      "deprecation_date": "2027-01-11",
+      "deprecation_date": "2026-12-21",
       "first_seen": "2026-08-28",
       "last_seen": "2026-12-16"
     },
