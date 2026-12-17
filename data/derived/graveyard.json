@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "qwen/qwen3.8-flash-next",
+      "name": "Qwen: Qwen3.8 Flash Next",
+      "provider": "qwen",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00000015",
+        "completion": "0.0000005",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 262144,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "buried_at": "2026-12-17",
+      "suggested_replacement": "qwen/qwen3.8-max-0902:batch"
+    },
+    {
       "id": "inclusionai/ling-3.0-flash-vl",
       "name": "inclusionAI: Ling 3.0 Flash VL",
       "provider": "inclusionai",

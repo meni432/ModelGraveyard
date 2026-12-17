@@ -244,7 +244,7 @@
       "name": "MoonshotAI: Kimi Pro Latest",
       "provider": "~moonshotai",
       "pricing": {
-        "prompt": "0.00000021",
+        "prompt": "0.000000207",
         "completion": "0.0000081",
         "image": null,
         "request": null
@@ -1536,13 +1536,13 @@
       "name": "DeepSeek: DeepSeek V3.2",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000028",
-        "completion": "0.00000042",
+        "prompt": "0.00000026",
+        "completion": "0.00000038",
         "image": null,
         "request": null
       },
       "context_length": 163840,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 147456,
       "expiration_date": null,
       "created": 1764594642,
       "first_seen": "2026-05-27",
@@ -2573,8 +2573,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295",
+        "prompt": "0.00000009",
+        "completion": "0.00000027",
         "image": null,
         "request": null
       },
@@ -3797,7 +3797,7 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.00000021",
+        "prompt": "0.000000207",
         "completion": "0.0000081",
         "image": null,
         "request": null
@@ -6330,8 +6330,8 @@
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
+        "prompt": "0.000000074",
+        "completion": "0.000000108",
         "image": null,
         "request": null
       },
@@ -6632,23 +6632,6 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "qwen/qwen3.8-flash-next",
-      "name": "Qwen: Qwen3.8 Flash Next",
-      "provider": "qwen",
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
-        "image": null,
-        "request": null
-      },
-      "context_length": 262144,
-      "max_completion_tokens": 32768,
-      "expiration_date": null,
-      "created": 1797366751,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
-    },
-    {
       "id": "qwen/qwen3.8-max-0902",
       "name": "Qwen: Qwen3.8 Max (0902)",
       "provider": "qwen",
@@ -6721,8 +6704,8 @@
       "name": "Qwen: Qwen4 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000024",
-        "completion": "0.000000144",
+        "prompt": "0.00000002",
+        "completion": "0.00000015",
         "image": null,
         "request": null
       },
@@ -6806,13 +6789,13 @@
       "name": "Reflection: Beam 1.0 501B A23B",
       "provider": "reflection",
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.000001",
+        "prompt": "0.000000125",
+        "completion": "0.0000004",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 131072,
       "expiration_date": null,
       "created": 1792160499,
       "first_seen": "2026-10-16",
