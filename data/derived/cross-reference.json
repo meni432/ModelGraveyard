@@ -1,10 +1,10 @@
 {
   "generated_at": "2026-12-17",
   "openrouter_catalog_size": 464,
-  "litellm_catalog_size": 4790,
+  "litellm_catalog_size": 4815,
   "shared_count": 103,
   "openrouter_only_count": 361,
-  "litellm_only_count": 4657,
+  "litellm_only_count": 4682,
   "disagreements": [
     {
       "slug": "ai21:jamba-large-1-7",
@@ -167,8 +167,8 @@
       "openrouter_removed_at": "2026-07-27",
       "litellm_status": "active",
       "litellm_id": "gpt-4o-mini-search-preview",
-      "litellm_deprecation_date": null,
-      "severity": "high",
+      "litellm_deprecation_date": "2026-07-23",
+      "severity": "medium",
       "noted_at": "2026-07-27"
     },
     {
@@ -178,8 +178,8 @@
       "openrouter_removed_at": "2026-07-27",
       "litellm_status": "active",
       "litellm_id": "gpt-4o-search-preview",
-      "litellm_deprecation_date": null,
-      "severity": "high",
+      "litellm_deprecation_date": "2026-07-23",
+      "severity": "medium",
       "noted_at": "2026-07-27"
     },
     {
