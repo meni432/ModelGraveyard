@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/context_changed.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/context_changed.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-17:context_changed:minimax%2Fminimax-m4</id>
+    <title>Context window changed: minimax/minimax-m4</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m4"/>
+    <category term="context_changed"/>
+    <category term="provider:minimax"/>
+    <summary>1000000 → 1048576 tokens</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-12:context_changed:inclusionai%2Fling-3.2-flash</id>
     <title>Context window changed: inclusionai/ling-3.2-flash</title>
@@ -895,14 +904,5 @@
     <category term="context_changed"/>
     <category term="provider:nvidia"/>
     <summary>1000000 → 262144 tokens</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-08-17:context_changed:~deepseek%2Fdeepseek-v4-flash-latest</id>
-    <title>Context window changed: ~deepseek/deepseek-v4-flash-latest</title>
-    <updated>2026-08-17T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~deepseek%2Fdeepseek-v4-flash-latest"/>
-    <category term="context_changed"/>
-    <category term="provider:~deepseek"/>
-    <summary>1048576 → 1310720 tokens</summary>
   </entry>
 </feed>

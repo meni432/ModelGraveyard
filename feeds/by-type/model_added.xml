@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_added.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_added.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-17:model_added:mistralai%2Fmistral-5-flash</id>
+    <title>Added: mistralai/mistral-5-flash</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/mistralai%2Fmistral-5-flash"/>
+    <category term="model_added"/>
+    <category term="provider:mistralai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.1050/Mtok, context: 1048576.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-17:model_added:mistralai%2Fmistral-5-nano</id>
+    <title>Added: mistralai/mistral-5-nano</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/mistralai%2Fmistral-5-nano"/>
+    <category term="model_added"/>
+    <category term="provider:mistralai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.0525/Mtok, context: 1048576.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-16:model_added:google%2Flyria-4</id>
     <title>Added: google/lyria-4</title>
@@ -886,23 +904,5 @@
     <category term="model_added"/>
     <category term="provider:nex-agi"/>
     <summary>New model on OpenRouter. Initial prompt price: $0.1200/Mtok, context: 262144.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-10:model_added:baidu%2Fernie-5.5-flash-preview</id>
-    <title>Added: baidu/ernie-5.5-flash-preview</title>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/baidu%2Fernie-5.5-flash-preview"/>
-    <category term="model_added"/>
-    <category term="provider:baidu"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.2800/Mtok, context: 1024000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-10:model_added:baidu%2Fernie-light-dt-1.0-intl</id>
-    <title>Added: baidu/ernie-light-dt-1.0-intl</title>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/baidu%2Fernie-light-dt-1.0-intl"/>
-    <category term="model_added"/>
-    <category term="provider:baidu"/>
-    <summary>New model on OpenRouter. Initial prompt price: $1.1300/Mtok, context: 1024000.</summary>
   </entry>
 </feed>

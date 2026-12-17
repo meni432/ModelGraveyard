@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "morph/morph-v3-fast:batch",
+      "name": "Morph: Morph V3 Fast (batch)",
+      "provider": "morph",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000004",
+        "completion": "0.0000006",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 81920,
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-12-17",
+      "buried_at": "2026-12-17",
+      "suggested_replacement": "morph/morph-v3-large"
+    },
+    {
       "id": "qwen/qwen3.8-flash-next",
       "name": "Qwen: Qwen3.8 Flash Next",
       "provider": "qwen",
