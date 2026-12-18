@@ -4,7 +4,43 @@
   <id>https://modelgraveyard.com/feeds/by-provider/meta.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/meta.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-18:model_removed:meta%2Fmuse-spark-1.2-contributor</id>
+    <title>Removed: meta/muse-spark-1.2-contributor</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/meta%2Fmuse-spark-1.2-contributor"/>
+    <category term="model_removed"/>
+    <category term="provider:meta"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.1000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-18:model_removed:meta%2Fmuse-spark-1.3-contributor</id>
+    <title>Removed: meta/muse-spark-1.3-contributor</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/meta%2Fmuse-spark-1.3-contributor"/>
+    <category term="model_removed"/>
+    <category term="provider:meta"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.1000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-18:disagreement_detected:meta%2Fmuse-spark-1.2-contributor</id>
+    <title>Catalog disagreement: meta/muse-spark-1.2-contributor</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/meta%2Fmuse-spark-1.2-contributor"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:meta"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as meta/muse-spark-1.2-contributor.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-18:disagreement_detected:meta%2Fmuse-spark-1.3-contributor</id>
+    <title>Catalog disagreement: meta/muse-spark-1.3-contributor</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/meta%2Fmuse-spark-1.3-contributor"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:meta"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as meta/muse-spark-1.3-contributor.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-16:deprecation_announced:meta%2Fmuse-ember-1.1%3Afree</id>
     <title>Deprecation announced: meta/muse-ember-1.1:free (sunset 2026-12-16)</title>

@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-18:deprecation_announced:z-ai%2Fglm-4.7</id>
+    <title>Deprecation announced: z-ai/glm-4.7 (sunset 2026-12-31)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-4.7"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:z-ai"/>
+    <summary>Provider announced retirement on 2026-12-31.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-17:deprecation_announced:thinkingmachines%2Finkling-small</id>
     <title>Deprecation announced: thinkingmachines/inkling-small (sunset 2026-12-24)</title>
@@ -895,14 +904,5 @@
     <category term="deprecation_announced"/>
     <category term="provider:poolside"/>
     <summary>Provider announced retirement on 2026-10-31.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-01:deprecation_announced:stealth%2Fspace-bunny-alpha</id>
-    <title>Deprecation announced: stealth/space-bunny-alpha (sunset 2026-10-05)</title>
-    <updated>2026-10-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/stealth%2Fspace-bunny-alpha"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:stealth"/>
-    <summary>Provider announced retirement on 2026-10-05.</summary>
   </entry>
 </feed>
