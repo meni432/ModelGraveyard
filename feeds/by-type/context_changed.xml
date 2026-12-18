@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/context_changed.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/context_changed.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-18:context_changed:nvidia%2Fnemotron-3.5-lightning</id>
+    <title>Context window changed: nvidia/nemotron-3.5-lightning</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3.5-lightning"/>
+    <category term="context_changed"/>
+    <category term="provider:nvidia"/>
+    <summary>1048576 → 262144 tokens</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-17:context_changed:minimax%2Fminimax-m4</id>
     <title>Context window changed: minimax/minimax-m4</title>
@@ -895,14 +904,5 @@
     <category term="context_changed"/>
     <category term="provider:qwen"/>
     <summary>262144 → 1000000 tokens</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-08-20:context_changed:nvidia%2Fnemotron-3.5-lightning</id>
-    <title>Context window changed: nvidia/nemotron-3.5-lightning</title>
-    <updated>2026-08-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3.5-lightning"/>
-    <category term="context_changed"/>
-    <category term="provider:nvidia"/>
-    <summary>1000000 → 262144 tokens</summary>
   </entry>
 </feed>

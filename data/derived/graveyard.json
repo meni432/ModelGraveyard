@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "~google/gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "provider": "~google",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "request": null
+      },
+      "final_context_length": 1048576,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-18",
+      "buried_at": "2026-12-18",
+      "suggested_replacement": "~google/gemini-helium-latest"
+    },
+    {
       "id": "meta/muse-spark-1.2-contributor",
       "name": "Meta: Muse Spark 1.2 Contributor",
       "provider": "meta",
