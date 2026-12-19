@@ -285,6 +285,33 @@
     <summary>prompt: $0.0490/Mtok → $0.0350/Mtok (-28.57%); completion: $0.0720/Mtok → $0.0510/Mtok (-29.17%)</summary>
   </entry>
   <entry>
+    <id>tag:modelgraveyard,2026-12-19:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214</id>
+    <title>Price changed: deepseek/deepseek-v4.1-flash-1214</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4.1-flash-1214"/>
+    <category term="price_changed"/>
+    <category term="provider:deepseek"/>
+    <summary>prompt: $0.1500/Mtok → $0.0340/Mtok (-77.33%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-19:price_changed:~deepseek%2Fdeepseek-flash-latest</id>
+    <title>Price changed: ~deepseek/deepseek-flash-latest</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~deepseek%2Fdeepseek-flash-latest"/>
+    <category term="price_changed"/>
+    <category term="provider:~deepseek"/>
+    <summary>prompt: $0.1500/Mtok → $0.0340/Mtok (-77.33%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-19:price_changed:qwen%2Fqwen3.5-9b</id>
+    <title>Price changed: qwen/qwen3.5-9b</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/qwen%2Fqwen3.5-9b"/>
+    <category term="price_changed"/>
+    <category term="provider:qwen"/>
+    <summary>prompt: $0.0350/Mtok → $0.0600/Mtok (+71.43%); completion: $0.0510/Mtok → $0.0880/Mtok (+72.55%)</summary>
+  </entry>
+  <entry>
     <id>tag:modelgraveyard,2026-12-18:price_changed:mistralai%2Fmistral-5-flash</id>
     <title>Price changed: mistralai/mistral-5-flash</title>
     <updated>2026-12-18T00:00:00Z</updated>
@@ -877,32 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:google"/>
     <summary>prompt: $0.0765/Mtok → $0.0900/Mtok (+17.65%); completion: $0.2295/Mtok → $0.2700/Mtok (+17.65%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-17:price_changed:qwen%2Fqwen3.5-9b</id>
-    <title>Price changed: qwen/qwen3.5-9b</title>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/qwen%2Fqwen3.5-9b"/>
-    <category term="price_changed"/>
-    <category term="provider:qwen"/>
-    <summary>prompt: $0.0850/Mtok → $0.0740/Mtok (-12.94%); completion: $0.1250/Mtok → $0.1080/Mtok (-13.6%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-17:price_changed:deepseek%2Fdeepseek-v3.2</id>
-    <title>Price changed: deepseek/deepseek-v3.2</title>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v3.2"/>
-    <category term="price_changed"/>
-    <category term="provider:deepseek"/>
-    <summary>prompt: $0.2800/Mtok → $0.2600/Mtok (-7.14%); completion: $0.4200/Mtok → $0.3800/Mtok (-9.52%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-17:model_removed:qwen%2Fqwen3.8-flash-next</id>
-    <title>Removed: qwen/qwen3.8-flash-next</title>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/qwen%2Fqwen3.8-flash-next"/>
-    <category term="model_removed"/>
-    <category term="provider:qwen"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.1500/Mtok.</summary>
   </entry>
 </feed>

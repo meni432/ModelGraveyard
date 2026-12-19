@@ -74,13 +74,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.00000015",
+        "prompt": "0.000000034",
         "completion": "0.0000006",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1789399150,
       "first_seen": "2026-09-14",
@@ -1774,13 +1774,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000015",
+        "prompt": "0.000000034",
         "completion": "0.0000006",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -6483,8 +6483,8 @@
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.000000051",
+        "prompt": "0.00000006",
+        "completion": "0.000000088",
         "image": null,
         "request": null
       },

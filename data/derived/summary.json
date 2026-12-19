@@ -12,6 +12,54 @@
       "changes": [
         {
           "field": "prompt",
+          "prev": "0.000000035",
+          "next": "0.00000006",
+          "pct_change": 71.43
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000051",
+          "next": "0.000000088",
+          "pct_change": 72.55
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-19",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000034",
+          "pct_change": -77.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-19",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000034",
+          "pct_change": -77.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-19",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-9b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
           "prev": "0.000000049",
           "next": "0.000000035",
           "pct_change": -28.57
@@ -332,54 +380,6 @@
           "prev": "0.0000032",
           "next": "0.00000192",
           "pct_change": -40
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19",
-      "type": "price_changed",
-      "id": "qwen/qwen3.5-9b",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000085",
-          "next": "0.00000006",
-          "pct_change": -29.41
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000125",
-          "next": "0.000000088",
-          "pct_change": -29.6
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19",
-      "type": "context_changed",
-      "id": "google/gemma-4-31b-it:tee",
-      "provider": "google",
-      "prev_context": 131072,
-      "next_context": 262144
-    },
-    {
-      "ts": "2026-12-19",
-      "type": "price_changed",
-      "id": "google/gemma-4-31b-it:tee",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000012",
-          "next": "0.000000096",
-          "pct_change": -20
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000037",
-          "next": "0.000000296",
-          "pct_change": -20
         }
       ]
     }
