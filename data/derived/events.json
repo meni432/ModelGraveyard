@@ -103062,6 +103062,46 @@
           "pct_change": -64.44
         }
       ]
+    },
+    {
+      "ts": "2026-12-19",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-19",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-9b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000049",
+          "next": "0.000000035",
+          "pct_change": -28.57
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000072",
+          "next": "0.000000051",
+          "pct_change": -29.17
+        }
+      ]
     }
   ]
 }
