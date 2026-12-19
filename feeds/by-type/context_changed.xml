@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/context_changed.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/context_changed.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-19:context_changed:google%2Fgemma-4-31b-it%3Atee</id>
+    <title>Context window changed: google/gemma-4-31b-it:tee</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-31b-it%3Atee"/>
+    <category term="context_changed"/>
+    <category term="provider:google"/>
+    <summary>131072 → 262144 tokens</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-18:context_changed:nvidia%2Fnemotron-3.5-lightning</id>
     <title>Context window changed: nvidia/nemotron-3.5-lightning</title>
@@ -895,14 +904,5 @@
     <category term="context_changed"/>
     <category term="provider:liquid"/>
     <summary>128000 → 65536 tokens</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-08-20:context_changed:qwen%2Fqwen3.8-27b</id>
-    <title>Context window changed: qwen/qwen3.8-27b</title>
-    <updated>2026-08-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/qwen%2Fqwen3.8-27b"/>
-    <category term="context_changed"/>
-    <category term="provider:qwen"/>
-    <summary>262144 → 1000000 tokens</summary>
   </entry>
 </feed>
