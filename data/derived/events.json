@@ -103264,6 +103264,66 @@
           "pct_change": 181.25
         }
       ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000078",
+          "next": "0.000001",
+          "pct_change": 28.21
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000234",
+          "next": "0.000003",
+          "pct_change": 28.21
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000065",
+          "pct_change": -56.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001",
+          "next": "0.00000075",
+          "pct_change": -25
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "moonshotai/kimi-k2.5",
+      "provider": "moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000006",
+          "next": "0.0000005",
+          "pct_change": -16.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.000003",
+          "next": "0.0000025",
+          "pct_change": -16.67
+        }
+      ]
     }
   ]
 }

@@ -584,8 +584,8 @@
       "name": "Amazon Ergo",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.00000078",
-        "completion": "0.00000234",
+        "prompt": "0.000001",
+        "completion": "0.000003",
         "image": null,
         "request": null
       },
@@ -3814,13 +3814,13 @@
       "name": "MoonshotAI: Kimi K2.5",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.000003",
+        "prompt": "0.0000005",
+        "completion": "0.0000025",
         "image": null,
         "request": null
       },
       "context_length": 262144,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 235929,
       "expiration_date": null,
       "created": 1769487076,
       "first_seen": "2026-05-27",
@@ -6449,13 +6449,13 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001",
+        "prompt": "0.000000065",
+        "completion": "0.00000075",
         "image": null,
         "request": null
       },
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 131072,
       "expiration_date": null,
       "created": 1772053822,
       "first_seen": "2026-05-27",
