@@ -103150,6 +103150,120 @@
           "pct_change": 72.55
         }
       ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000001",
+          "next": "0.000000098",
+          "pct_change": -2
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000004",
+          "next": "0.000000294",
+          "pct_change": -26.5
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-9b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006",
+          "next": "0.000000085",
+          "pct_change": 41.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000088",
+          "next": "0.000000125",
+          "pct_change": 42.05
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000065",
+          "next": "0.00000015",
+          "pct_change": 130.77
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000075",
+          "next": "0.000001",
+          "pct_change": 33.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "moonshotai/kimi-k2.5",
+      "provider": "moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000005",
+          "next": "0.0000006",
+          "pct_change": 20
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000025",
+          "next": "0.000003",
+          "pct_change": 20
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "google/gemma-3-27b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.00000016",
+          "next": "0.00000045",
+          "pct_change": 181.25
+        }
+      ]
     }
   ]
 }
