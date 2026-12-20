@@ -1791,13 +1791,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000015",
+        "prompt": "0.000000045",
+        "completion": "0.0000002",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 384000,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -2641,13 +2641,13 @@
       "name": "Google: Gemma 3 4B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000001",
+        "prompt": "0.00000004",
+        "completion": "0.00000005",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "expiration_date": null,
       "created": 1741905510,
       "first_seen": "2026-05-27",
@@ -3423,8 +3423,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -6585,8 +6585,8 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
         "image": null,
         "request": null
       },
@@ -7911,13 +7911,13 @@
       "name": "Z.ai: GLM 5.1",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.00000094",
-        "completion": "0.00000295",
+        "prompt": "0.000000966",
+        "completion": "0.000003036",
         "image": null,
         "request": null
       },
       "context_length": 204800,
-      "max_completion_tokens": 65535,
+      "max_completion_tokens": 128000,
       "expiration_date": null,
       "created": 1775578025,
       "first_seen": "2026-05-27",
@@ -7928,8 +7928,8 @@
       "name": "Z.ai: GLM 5.1 (TEE)",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.00000094",
-        "completion": "0.00000295",
+        "prompt": "0.00000125",
+        "completion": "0.000004",
         "image": null,
         "request": null
       },
