@@ -7,6 +7,60 @@
     {
       "ts": "2026-12-20",
       "type": "price_changed",
+      "id": "qwen/qwen3.5-9b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000085",
+          "next": "0.000000075",
+          "pct_change": -11.76
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000125",
+          "next": "0.00000011",
+          "pct_change": -12
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000117",
+          "next": "0.000000111",
+          "pct_change": -5.13
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000878",
+          "next": "0.000000835",
+          "pct_change": -4.9
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.0000002",
+          "next": "0.0000001",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
       "id": "google/gemma-3-4b-it",
       "provider": "google",
       "changes": [
@@ -329,60 +383,6 @@
           "prev": "0.00000015",
           "next": "0.000000034",
           "pct_change": -77.33
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000015",
-          "next": "0.000000034",
-          "pct_change": -77.33
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19",
-      "type": "price_changed",
-      "id": "qwen/qwen3.5-9b",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000049",
-          "next": "0.000000035",
-          "pct_change": -28.57
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000072",
-          "next": "0.000000051",
-          "pct_change": -29.17
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19",
-      "type": "price_changed",
-      "id": "minimax/minimax-m3.1-flash",
-      "provider": "minimax",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000015",
-          "next": "0.000000075",
-          "pct_change": -50
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000006",
-          "next": "0.0000003",
-          "pct_change": -50
         }
       ]
     }

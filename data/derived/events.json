@@ -103444,6 +103444,60 @@
           "pct_change": -50
         }
       ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.0000002",
+          "next": "0.0000001",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000117",
+          "next": "0.000000111",
+          "pct_change": -5.13
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000878",
+          "next": "0.000000835",
+          "pct_change": -4.9
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-20",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-9b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000085",
+          "next": "0.000000075",
+          "pct_change": -11.76
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000125",
+          "next": "0.00000011",
+          "pct_change": -12
+        }
+      ]
     }
   ]
 }
