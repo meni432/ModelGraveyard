@@ -74,8 +74,8 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.000000032",
-        "completion": "0.00000035",
+        "prompt": "0.000000034",
+        "completion": "0.0000006",
         "image": null,
         "request": null
       },
@@ -261,13 +261,13 @@
       "name": "MoonshotAI: Kimi Pro Latest",
       "provider": "~moonshotai",
       "pricing": {
-        "prompt": "0.000000207",
-        "completion": "0.0000081",
+        "prompt": "0.0000002298",
+        "completion": "0.000008991",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 693000,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1796047803,
       "first_seen": "2026-12-01",
@@ -475,6 +475,23 @@
       "expiration_date": null,
       "created": 1787151053,
       "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "provider": "~z-ai",
+      "pricing": {
+        "prompt": "0.0000018",
+        "completion": "0.00000575",
+        "image": null,
+        "request": null
+      },
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "expiration_date": null,
+      "created": 1787151053,
+      "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
     },
     {
@@ -1774,8 +1791,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000032",
-        "completion": "0.00000035",
+        "prompt": "0.000000034",
+        "completion": "0.0000006",
         "image": null,
         "request": null
       },
@@ -1792,7 +1809,7 @@
       "provider": "deepseek",
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000191",
+        "completion": "0.000000196",
         "image": null,
         "request": null
       },
@@ -2658,8 +2675,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000005625",
-        "completion": "0.00000016875",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "image": null,
         "request": null
       },
@@ -3916,13 +3933,13 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.000000207",
-        "completion": "0.0000081",
+        "prompt": "0.0000002298",
+        "completion": "0.000008991",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 693000,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1792778188,
       "first_seen": "2026-10-23",
@@ -6585,8 +6602,8 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
         "image": null,
         "request": null
       },
@@ -7979,8 +7996,8 @@
       "name": "Z.ai: GLM 5.3",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.0000000697",
-        "completion": "0.0000014",
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
         "image": null,
         "request": null
       },
@@ -8125,6 +8142,23 @@
       "expiration_date": null,
       "created": 1787086655,
       "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "provider": "z-ai",
+      "pricing": {
+        "prompt": "0.0000018",
+        "completion": "0.00000575",
+        "image": null,
+        "request": null
+      },
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "expiration_date": null,
+      "created": 1787086655,
+      "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
     },
     {
