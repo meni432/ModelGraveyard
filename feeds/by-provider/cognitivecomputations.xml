@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/cognitivecomputations.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/cognitivecomputations.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-07-19T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-22:price_changed:cognitivecomputations%2Fdolphin-mistral-24b-venice-edition</id>
+    <title>Price changed: cognitivecomputations/dolphin-mistral-24b-venice-edition</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/cognitivecomputations%2Fdolphin-mistral-24b-venice-edition"/>
+    <category term="price_changed"/>
+    <category term="provider:cognitivecomputations"/>
+    <summary>prompt: $0.2000/Mtok → $0.1000/Mtok (-50%); completion: $0.9000/Mtok → $0.4500/Mtok (-50%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-07-19:model_removed:cognitivecomputations%2Fdolphin-mistral-24b-venice-edition%3Afree</id>
     <title>Removed: cognitivecomputations/dolphin-mistral-24b-venice-edition:free</title>

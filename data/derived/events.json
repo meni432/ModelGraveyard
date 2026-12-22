@@ -103991,6 +103991,312 @@
           "pct_change": 33.33
         }
       ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "model_added",
+      "id": "openai/gpt-6.2-cyber",
+      "provider": "openai",
+      "snapshot": {
+        "id": "openai/gpt-6.2-cyber",
+        "name": "OpenAI: GPT-6.2 Cyber",
+        "provider": "openai",
+        "pricing": {
+          "prompt": "0.00004",
+          "completion": "0.0002",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "expiration_date": null,
+        "created": 1797888342,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "model_added",
+      "id": "anthropic/claude-opus-5.6",
+      "provider": "anthropic",
+      "snapshot": {
+        "id": "anthropic/claude-opus-5.6",
+        "name": "Anthropic: Claude Opus 5.6",
+        "provider": "anthropic",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "expiration_date": null,
+        "created": 1797877359,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "model_added",
+      "id": "anthropic/claude-sonnet-5.6",
+      "provider": "anthropic",
+      "snapshot": {
+        "id": "anthropic/claude-sonnet-5.6",
+        "name": "Anthropic: Claude Sonnet 5.6",
+        "provider": "anthropic",
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "expiration_date": null,
+        "created": 1797877358,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "model_added",
+      "id": "subquadratic/subq-savant-1.5",
+      "provider": "subquadratic",
+      "snapshot": {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "Subquadratic: SubQ Savant 1.5",
+        "provider": "subquadratic",
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.00000025",
+          "image": null,
+          "request": null
+        },
+        "context_length": 4194304,
+        "max_completion_tokens": 32768,
+        "expiration_date": null,
+        "created": 1797869677,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.00000046",
+          "pct_change": -23.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "model_added",
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "provider": "~moonshotai",
+      "snapshot": {
+        "id": "~moonshotai/kimi-pro-latest:tee",
+        "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+        "provider": "~moonshotai",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "expiration_date": null,
+        "created": 1796047803,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "model_added",
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "provider": "moonshotai",
+      "snapshot": {
+        "id": "moonshotai/kimi-k3.1-pro:tee",
+        "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+        "provider": "moonshotai",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "expiration_date": null,
+        "created": 1792778188,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.00000046",
+          "pct_change": -23.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "~z-ai/glm-flash-latest",
+      "provider": "~z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000042",
+          "next": "0.00000011",
+          "pct_change": 161.9
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000184",
+          "next": "0.0000006",
+          "pct_change": 226.09
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.3-flash",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000042",
+          "next": "0.00000011",
+          "pct_change": 161.9
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000184",
+          "next": "0.0000006",
+          "pct_change": 226.09
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000888188",
+          "next": "0.00000067445",
+          "pct_change": -24.06
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015082",
+          "next": "0.0000015522",
+          "pct_change": 2.92
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000006375",
+          "pct_change": -15
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000225",
+          "next": "0.00000019125",
+          "pct_change": -15
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "openai/gpt-oss-120b",
+      "provider": "openai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000037",
+          "next": "0.00000009",
+          "pct_change": 143.24
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000017",
+          "next": "0.00000036",
+          "pct_change": 111.76
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-22",
+      "type": "price_changed",
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "provider": "cognitivecomputations",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002",
+          "next": "0.0000001",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000009",
+          "next": "0.00000045",
+          "pct_change": -50
+        }
+      ]
     }
   ]
 }
