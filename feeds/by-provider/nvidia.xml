@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/nvidia.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/nvidia.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-22:model_removed:nvidia%2Fnemotron-3-nano-30b-a3b</id>
+    <title>Removed: nvidia/nemotron-3-nano-30b-a3b</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3-nano-30b-a3b"/>
+    <category term="model_removed"/>
+    <category term="provider:nvidia"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0600/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-21:price_changed:nvidia%2Fnemotron-3.5-lightning</id>
     <title>Price changed: nvidia/nemotron-3.5-lightning</title>
@@ -895,14 +904,5 @@
     <category term="model_added"/>
     <category term="provider:nvidia"/>
     <summary>New model on OpenRouter. Initial prompt price: $0.0000/Mtok, context: 1000000.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-08-11:model_added:nvidia%2Fnemotron-3.5-lightning</id>
-    <title>Added: nvidia/nemotron-3.5-lightning</title>
-    <updated>2026-08-11T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3.5-lightning"/>
-    <category term="model_added"/>
-    <category term="provider:nvidia"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.1000/Mtok, context: 262144.</summary>
   </entry>
 </feed>

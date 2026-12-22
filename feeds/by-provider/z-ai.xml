@@ -15,6 +15,24 @@
     <summary>prompt: $0.0420/Mtok → $0.1100/Mtok (+161.9%); completion: $0.1840/Mtok → $0.6000/Mtok (+226.09%)</summary>
   </entry>
   <entry>
+    <id>tag:modelgraveyard,2026-12-22:deprecation_announced:z-ai%2Fglm-5.3%3Afree</id>
+    <title>Deprecation announced: z-ai/glm-5.3:free (sunset 2027-01-07)</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-5.3%3Afree"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:z-ai"/>
+    <summary>Provider announced retirement on 2027-01-07.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-22:price_changed:z-ai%2Fglm-5.1</id>
+    <title>Price changed: z-ai/glm-5.1</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-5.1"/>
+    <category term="price_changed"/>
+    <category term="provider:z-ai"/>
+    <summary>prompt: $0.9660/Mtok → $1.2500/Mtok (+29.4%); completion: $3.0360/Mtok → $4.0000/Mtok (+31.75%)</summary>
+  </entry>
+  <entry>
     <id>tag:modelgraveyard,2026-12-21:price_changed:z-ai%2Fglm-5.3</id>
     <title>Price changed: z-ai/glm-5.3</title>
     <updated>2026-12-21T00:00:00Z</updated>
@@ -886,23 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:z-ai"/>
     <summary>prompt: $0.0300/Mtok → $0.0420/Mtok (+40%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-09:price_changed:z-ai%2Fglm-5.3%3Abatch</id>
-    <title>Price changed: z-ai/glm-5.3:batch</title>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-5.3%3Abatch"/>
-    <category term="price_changed"/>
-    <category term="provider:z-ai"/>
-    <summary>prompt: $0.3490/Mtok → $0.4500/Mtok (+28.94%); completion: $1.2710/Mtok → $2.0000/Mtok (+57.36%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-09:price_changed:z-ai%2Fglm-5.2</id>
-    <title>Price changed: z-ai/glm-5.2</title>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-5.2"/>
-    <category term="price_changed"/>
-    <category term="provider:z-ai"/>
-    <summary>prompt: $0.0060/Mtok → $0.0075/Mtok (+25%)</summary>
   </entry>
 </feed>

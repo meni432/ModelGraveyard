@@ -1,6 +1,74 @@
 {
   "buried": [
     {
+      "id": "inclusionai/ling-3.0-flash",
+      "name": "inclusionAI: Ling 3.0 Flash",
+      "provider": "inclusionai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000000021",
+        "completion": "0.000000063",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 262144,
+      "first_seen": "2026-08-06",
+      "last_seen": "2026-12-22",
+      "buried_at": "2026-12-22",
+      "suggested_replacement": "inclusionai/ling-3.2-air"
+    },
+    {
+      "id": "nousresearch/hermes-4-405b",
+      "name": "Nous: Hermes 4 405B",
+      "provider": "nousresearch",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000003",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 131072,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-22",
+      "buried_at": "2026-12-22",
+      "suggested_replacement": null
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-30b-a3b",
+      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "provider": "nvidia",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00000006",
+        "completion": "0.00000024",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 262144,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-22",
+      "buried_at": "2026-12-22",
+      "suggested_replacement": "nvidia/nemotron-3.5-lightning"
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "provider": "scaledown",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 100000,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "buried_at": "2026-12-22",
+      "suggested_replacement": "scaledown/toolcall-fast"
+    },
+    {
       "id": "z-ai/glm-4.5",
       "name": "Z.ai: GLM 4.5",
       "provider": "z-ai",

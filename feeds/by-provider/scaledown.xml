@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-provider/scaledown.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/scaledown.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-22:model_added:scaledown%2Ftoolcall-fast</id>
+    <title>Added: scaledown/toolcall-fast</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/scaledown%2Ftoolcall-fast"/>
+    <category term="model_added"/>
+    <category term="provider:scaledown"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.0400/Mtok, context: 100000.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-22:model_removed:scaledown%2Ftoolcall-fast%3Afree</id>
+    <title>Removed: scaledown/toolcall-fast:free</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/scaledown%2Ftoolcall-fast%3Afree"/>
+    <category term="model_removed"/>
+    <category term="provider:scaledown"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0000/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-16:model_added:scaledown%2Ftoolcall-fast%3Afree</id>
     <title>Added: scaledown/toolcall-fast:free</title>
