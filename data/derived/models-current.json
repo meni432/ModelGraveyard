@@ -635,8 +635,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.0000015",
+        "prompt": "0.000000403",
+        "completion": "0.000001225",
         "image": null,
         "request": null
       },
@@ -1740,8 +1740,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000067445",
-        "completion": "0.0000015522",
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
         "image": null,
         "request": null
       },
@@ -1860,7 +1860,7 @@
       "provider": "deepseek",
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000196",
+        "completion": "0.000000194",
         "image": null,
         "request": null
       },
@@ -2709,13 +2709,13 @@
       "name": "Google: Gemma 3 4B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000001",
+        "prompt": "0.00000004",
+        "completion": "0.00000005",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "expiration_date": null,
       "created": 1741905510,
       "first_seen": "2026-05-27",
@@ -2726,8 +2726,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "image": null,
         "request": null
       },
@@ -3491,8 +3491,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
         "image": null,
         "request": null
       },
@@ -6017,6 +6017,23 @@
       "expiration_date": null,
       "created": 1793207893,
       "first_seen": "2026-10-28",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "particle-ai",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "image": null,
+        "request": null
+      },
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "expiration_date": null,
+      "created": 1793207893,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
     },
     {
