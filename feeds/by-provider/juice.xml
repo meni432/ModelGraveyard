@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/juice.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/juice.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-23:price_changed:juice%2Fjuice-1</id>
+    <title>Price changed: juice/juice-1</title>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/juice%2Fjuice-1"/>
+    <category term="price_changed"/>
+    <category term="provider:juice"/>
+    <summary>prompt: $3.2000/Mtok → $4.0000/Mtok (+25%); completion: $17.6000/Mtok → $22.0000/Mtok (+25%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-16:model_added:juice%2Fjuice-1</id>
     <title>Added: juice/juice-1</title>

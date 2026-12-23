@@ -105289,6 +105289,283 @@
           "pct_change": 100
         }
       ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "juice/juice-1",
+      "provider": "juice",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000032",
+          "next": "0.000004",
+          "pct_change": 25
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000176",
+          "next": "0.000022",
+          "pct_change": 25
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "model_added",
+      "id": "scaledown/toolcall-fast",
+      "provider": "scaledown",
+      "snapshot": {
+        "id": "scaledown/toolcall-fast",
+        "name": "ScaleDown: Toolcall Fast",
+        "provider": "scaledown",
+        "pricing": {
+          "prompt": "0.00000004",
+          "completion": "0",
+          "image": null,
+          "request": null
+        },
+        "context_length": 100000,
+        "max_completion_tokens": 90000,
+        "expiration_date": null,
+        "created": 1797356898,
+        "first_seen": "2026-12-23",
+        "last_seen": "2026-12-23"
+      }
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.00000001",
+          "pct_change": -93.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.00000012",
+          "pct_change": -80
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "completion",
+          "prev": "0.000000093",
+          "next": "0.000000088",
+          "pct_change": -5.38
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000055",
+          "next": "0.00000021",
+          "pct_change": -61.82
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000014",
+          "next": "0.0000011",
+          "pct_change": -21.43
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000448",
+          "next": "0.000000485",
+          "pct_change": 8.26
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001357",
+          "next": "0.000001466",
+          "pct_change": 8.03
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "thinkingmachines/inkling-2-mini",
+      "provider": "thinkingmachines",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006",
+          "next": "0.00000002475",
+          "pct_change": -58.75
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000024",
+          "next": "0.000000099",
+          "pct_change": -58.75
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000003",
+          "next": "0.00000021",
+          "pct_change": -30
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000012",
+          "next": "0.0000011",
+          "pct_change": -8.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.00000001",
+          "pct_change": -93.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.00000012",
+          "pct_change": -80
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000055",
+          "next": "0.00000021",
+          "pct_change": -61.82
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000014",
+          "next": "0.0000011",
+          "pct_change": -21.43
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000888188",
+          "next": "0.00000066431",
+          "pct_change": -25.21
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015082",
+          "next": "0.000001551",
+          "pct_change": 2.84
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.1",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000966",
+          "next": "0.00000125",
+          "pct_change": 29.4
+        },
+        {
+          "field": "completion",
+          "prev": "0.000003036",
+          "next": "0.000004",
+          "pct_change": 31.75
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000006375",
+          "pct_change": -15
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000225",
+          "next": "0.00000019125",
+          "pct_change": -15
+        }
+      ]
     }
   ]
 }

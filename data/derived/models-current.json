@@ -74,13 +74,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.00000001",
+        "completion": "0.00000012",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 4096,
       "expiration_date": null,
       "created": 1789399150,
       "first_seen": "2026-09-14",
@@ -91,13 +91,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.0000014",
+        "prompt": "0.00000021",
+        "completion": "0.0000011",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1789399150,
       "first_seen": "2026-12-03",
@@ -489,7 +489,7 @@
       },
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "expiration_date": "2027-01-07",
+      "expiration_date": null,
       "created": 1787151053,
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-23"
@@ -635,8 +635,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.000000448",
-        "completion": "0.000001357",
+        "prompt": "0.000000485",
+        "completion": "0.000001466",
         "image": null,
         "request": null
       },
@@ -1774,8 +1774,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
+        "prompt": "0.00000066431",
+        "completion": "0.000001551",
         "image": null,
         "request": null
       },
@@ -1859,13 +1859,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
+        "prompt": "0.00000021",
+        "completion": "0.0000011",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1792225624,
       "first_seen": "2026-12-03",
@@ -1876,13 +1876,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.00000001",
+        "completion": "0.00000012",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 4096,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -1894,7 +1894,7 @@
       "provider": "deepseek",
       "pricing": {
         "prompt": "0.000000024",
-        "completion": "0.000000093",
+        "completion": "0.000000088",
         "image": null,
         "request": null
       },
@@ -1910,13 +1910,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.0000014",
+        "prompt": "0.00000021",
+        "completion": "0.0000011",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-18",
@@ -2777,8 +2777,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
         "image": null,
         "request": null
       },
@@ -3066,8 +3066,8 @@
       "name": "MagicPath: Juice 1",
       "provider": "juice",
       "pricing": {
-        "prompt": "0.0000032",
-        "completion": "0.0000176",
+        "prompt": "0.000004",
+        "completion": "0.000022",
         "image": null,
         "request": null
       },
@@ -3525,8 +3525,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -7295,6 +7295,23 @@
       "last_seen": "2026-12-23"
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "provider": "scaledown",
+      "pricing": {
+        "prompt": "0.00000004",
+        "completion": "0",
+        "image": null,
+        "request": null
+      },
+      "context_length": 100000,
+      "max_completion_tokens": 90000,
+      "expiration_date": null,
+      "created": 1797356898,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "provider": "scaledown",
@@ -7520,8 +7537,8 @@
       "name": "Thinking Machines: Inkling 2 Mini",
       "provider": "thinkingmachines",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000024",
+        "prompt": "0.00000002475",
+        "completion": "0.000000099",
         "image": null,
         "request": null
       },
@@ -8047,13 +8064,13 @@
       "name": "Z.ai: GLM 5.1",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.000000966",
-        "completion": "0.000003036",
+        "prompt": "0.00000125",
+        "completion": "0.000004",
         "image": null,
         "request": null
       },
       "context_length": 204800,
-      "max_completion_tokens": 128000,
+      "max_completion_tokens": 65535,
       "expiration_date": null,
       "created": 1775578025,
       "first_seen": "2026-05-27",
@@ -8241,7 +8258,7 @@
       },
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "expiration_date": "2027-01-07",
+      "expiration_date": null,
       "created": 1787086655,
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-23"
