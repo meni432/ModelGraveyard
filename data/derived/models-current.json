@@ -74,13 +74,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.000000034",
-        "completion": "0.00000046",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "expiration_date": null,
       "created": 1789399150,
       "first_seen": "2026-09-14",
@@ -261,8 +261,8 @@
       "name": "MoonshotAI: Kimi Pro Latest",
       "provider": "~moonshotai",
       "pricing": {
-        "prompt": "0.00000141",
-        "completion": "0.000007087",
+        "prompt": "0.0000003",
+        "completion": "0.000008",
         "image": null,
         "request": null
       },
@@ -1876,13 +1876,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000034",
-        "completion": "0.00000046",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -1893,8 +1893,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000037",
-        "completion": "0.000000144",
+        "prompt": "0.000000024",
+        "completion": "0.000000093",
         "image": null,
         "request": null
       },
@@ -2760,13 +2760,13 @@
       "name": "Google: Gemma 3 4B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000005",
+        "prompt": "0.00000005",
+        "completion": "0.0000001",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "expiration_date": null,
       "created": 1741905510,
       "first_seen": "2026-05-27",
@@ -2777,8 +2777,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "image": null,
         "request": null
       },
@@ -4018,8 +4018,8 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.00000141",
-        "completion": "0.000007087",
+        "prompt": "0.0000003",
+        "completion": "0.000008",
         "image": null,
         "request": null
       },

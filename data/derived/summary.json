@@ -6,6 +6,146 @@
   "recent_events": [
     {
       "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "google/gemma-3-4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000004",
+          "next": "0.00000005",
+          "pct_change": 25
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000005",
+          "next": "0.0000001",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006375",
+          "next": "0.000000075",
+          "pct_change": 17.65
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000019125",
+          "next": "0.000000225",
+          "pct_change": 17.65
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000034",
+          "next": "0.00000015",
+          "pct_change": 341.18
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000046",
+          "next": "0.0000006",
+          "pct_change": 30.43
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "moonshotai/kimi-k3.1-pro",
+      "provider": "moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000141",
+          "next": "0.0000003",
+          "pct_change": -78.72
+        },
+        {
+          "field": "completion",
+          "prev": "0.000007087",
+          "next": "0.000008",
+          "pct_change": 12.88
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "~moonshotai/kimi-pro-latest",
+      "provider": "~moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000141",
+          "next": "0.0000003",
+          "pct_change": -78.72
+        },
+        {
+          "field": "completion",
+          "prev": "0.000007087",
+          "next": "0.000008",
+          "pct_change": 12.88
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000037",
+          "next": "0.000000024",
+          "pct_change": -35.14
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000144",
+          "next": "0.000000093",
+          "pct_change": -35.42
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000034",
+          "next": "0.00000015",
+          "pct_change": 341.18
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000046",
+          "next": "0.0000006",
+          "pct_change": 30.43
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-23",
       "type": "model_removed",
       "id": "scaledown/toolcall-fast",
       "provider": "scaledown",
@@ -228,149 +368,6 @@
           "prev": "0.0000003",
           "next": "0.0000006",
           "pct_change": 100
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "price_changed",
-      "id": "moonshotai/kimi-k3.1-pro",
-      "provider": "moonshotai",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000002298",
-          "next": "0.00000141",
-          "pct_change": 513.58
-        },
-        {
-          "field": "completion",
-          "prev": "0.000008991",
-          "next": "0.000007087",
-          "pct_change": -21.18
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "price_changed",
-      "id": "thinkingmachines/inkling-2-mini",
-      "provider": "thinkingmachines",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000002475",
-          "next": "0.00000006",
-          "pct_change": 142.42
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000099",
-          "next": "0.00000024",
-          "pct_change": 142.42
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "price_changed",
-      "id": "~moonshotai/kimi-pro-latest",
-      "provider": "~moonshotai",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000002298",
-          "next": "0.00000141",
-          "pct_change": 513.58
-        },
-        {
-          "field": "completion",
-          "prev": "0.000008991",
-          "next": "0.000007087",
-          "pct_change": -21.18
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "price_changed",
-      "id": "amazon/ergo-1.0:batch",
-      "provider": "amazon",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000485",
-          "next": "0.000000448",
-          "pct_change": -7.63
-        },
-        {
-          "field": "completion",
-          "prev": "0.000001466",
-          "next": "0.000001357",
-          "pct_change": -7.44
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "model_added",
-      "id": "google/gemini-nano-banana-3:batch",
-      "provider": "google",
-      "snapshot": {
-        "id": "google/gemini-nano-banana-3:batch",
-        "name": "Google: Nano Banana 3 (batch)",
-        "provider": "google",
-        "pricing": {
-          "prompt": "0.00000075",
-          "completion": "0.00000375",
-          "image": null,
-          "request": null
-        },
-        "context_length": 131072,
-        "max_completion_tokens": 65536,
-        "expiration_date": null,
-        "created": 1796749366,
-        "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23"
-      }
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000045",
-          "next": "0.000000037",
-          "pct_change": -17.78
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000174",
-          "next": "0.000000144",
-          "pct_change": -17.24
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-23",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000015",
-          "next": "0.000000034",
-          "pct_change": -77.33
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000006",
-          "next": "0.00000046",
-          "pct_change": -23.33
         }
       ]
     }
