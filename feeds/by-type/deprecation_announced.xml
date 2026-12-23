@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/deprecation_announced.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-23:deprecation_announced:fireworks%2Fember-1</id>
+    <title>Deprecation announced: fireworks/ember-1 (sunset 2027-01-19)</title>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/fireworks%2Fember-1"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:fireworks"/>
+    <summary>Provider announced retirement on 2027-01-19.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-23:deprecation_announced:qwen%2Fqwen3.8-2.4t-a95b</id>
+    <title>Deprecation announced: qwen/qwen3.8-2.4t-a95b (sunset 2027-01-19)</title>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/qwen%2Fqwen3.8-2.4t-a95b"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:qwen"/>
+    <summary>Provider announced retirement on 2027-01-19.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-22:deprecation_announced:~z-ai%2Fglm-latest%3Afree</id>
     <title>Deprecation announced: ~z-ai/glm-latest:free (sunset 2027-01-07)</title>
@@ -886,23 +904,5 @@
     <category term="deprecation_announced"/>
     <category term="provider:z-ai"/>
     <summary>Provider announced retirement on 2026-12-31.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-02:deprecation_announced:z-ai%2Fglm-4.5</id>
-    <title>Deprecation announced: z-ai/glm-4.5 (sunset 2026-12-31)</title>
-    <updated>2026-10-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-4.5"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:z-ai"/>
-    <summary>Provider announced retirement on 2026-12-31.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-02:deprecation_announced:poolside%2Flaguna-s-2.1</id>
-    <title>Deprecation announced: poolside/laguna-s-2.1 (sunset 2026-10-31)</title>
-    <updated>2026-10-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/poolside%2Flaguna-s-2.1"/>
-    <category term="deprecation_announced"/>
-    <category term="provider:poolside"/>
-    <summary>Provider announced retirement on 2026-10-31.</summary>
   </entry>
 </feed>

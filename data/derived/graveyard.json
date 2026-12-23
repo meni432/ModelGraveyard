@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "provider": "scaledown",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00000004",
+        "completion": "0",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 100000,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "buried_at": "2026-12-23",
+      "suggested_replacement": "scaledown/toolcall:free"
+    },
+    {
       "id": "inclusionai/ling-3.0-flash",
       "name": "inclusionAI: Ling 3.0 Flash",
       "provider": "inclusionai",
