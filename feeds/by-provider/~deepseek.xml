@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/~deepseek.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/~deepseek.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:~deepseek%2Fdeepseek-flash-latest</id>
+    <title>Price changed: ~deepseek/deepseek-flash-latest</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~deepseek%2Fdeepseek-flash-latest"/>
+    <category term="price_changed"/>
+    <category term="provider:~deepseek"/>
+    <summary>prompt: $0.0100/Mtok → $0.0200/Mtok (+100%); completion: $0.1200/Mtok → $0.1000/Mtok (-16.67%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-23:price_changed:~deepseek%2Fdeepseek-flash-latest</id>
     <title>Price changed: ~deepseek/deepseek-flash-latest</title>
@@ -895,14 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:~deepseek"/>
     <summary>prompt: $0.0304/Mtok → $0.0496/Mtok (+63.16%); completion: $0.3000/Mtok → $0.1951/Mtok (-34.97%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-29:price_changed:~deepseek%2Fdeepseek-flash-latest</id>
-    <title>Price changed: ~deepseek/deepseek-flash-latest</title>
-    <updated>2026-10-29T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~deepseek%2Fdeepseek-flash-latest"/>
-    <category term="price_changed"/>
-    <category term="provider:~deepseek"/>
-    <summary>prompt: $0.0138/Mtok → $0.0160/Mtok (+15.94%); completion: $1.8000/Mtok → $1.4400/Mtok (-20%)</summary>
   </entry>
 </feed>
