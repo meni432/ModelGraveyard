@@ -244,8 +244,8 @@
       "name": "MoonshotAI: Kimi Latest (TEE)",
       "provider": "~moonshotai",
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
+        "prompt": "0.0000023",
+        "completion": "0.000012",
         "image": null,
         "request": null
       },
@@ -1774,8 +1774,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015016",
+        "prompt": "0.00000087894",
+        "completion": "0.0000015146",
         "image": null,
         "request": null
       },
@@ -1893,8 +1893,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.000000115",
+        "prompt": "0.000000025",
+        "completion": "0.00000015",
         "image": null,
         "request": null
       },
@@ -2777,8 +2777,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
         "image": null,
         "request": null
       },
@@ -3525,8 +3525,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -3548,7 +3548,7 @@
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 524288,
       "expiration_date": null,
       "created": 1796311489,
       "first_seen": "2026-12-04",
@@ -4001,8 +4001,8 @@
       "name": "MoonshotAI: Kimi K3 (TEE)",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
+        "prompt": "0.0000023",
+        "completion": "0.000012",
         "image": null,
         "request": null
       },
@@ -8115,8 +8115,8 @@
       "name": "Z.ai: GLM 5.3",
       "provider": "z-ai",
       "pricing": {
-        "prompt": "0.0000000774",
-        "completion": "0.000001554",
+        "prompt": "0.00000045",
+        "completion": "0.000002",
         "image": null,
         "request": null
       },

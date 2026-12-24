@@ -141,6 +141,69 @@
     <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.4500/Mtok.</summary>
   </entry>
   <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch</id>
+    <title>Price changed: deepseek/deepseek-v4.1-flash-1214:batch</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch"/>
+    <category term="price_changed"/>
+    <category term="provider:deepseek"/>
+    <summary>prompt: $0.0300/Mtok → $0.0250/Mtok (-16.67%); completion: $0.1150/Mtok → $0.1500/Mtok (+30.43%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:minimax%2Fminimax-m3.1-flash</id>
+    <title>Price changed: minimax/minimax-m3.1-flash</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m3.1-flash"/>
+    <category term="price_changed"/>
+    <category term="provider:minimax"/>
+    <summary>prompt: $0.1500/Mtok → $0.0750/Mtok (-50%); completion: $0.6000/Mtok → $0.3000/Mtok (-50%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:z-ai%2Fglm-5.3</id>
+    <title>Price changed: z-ai/glm-5.3</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-5.3"/>
+    <category term="price_changed"/>
+    <category term="provider:z-ai"/>
+    <summary>prompt: $0.0774/Mtok → $0.4500/Mtok (+481.4%); completion: $1.5540/Mtok → $2.0000/Mtok (+28.7%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:moonshotai%2Fkimi-k3%3Atee</id>
+    <title>Price changed: moonshotai/kimi-k3:tee</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/moonshotai%2Fkimi-k3%3Atee"/>
+    <category term="price_changed"/>
+    <category term="provider:moonshotai"/>
+    <summary>prompt: $1.8500/Mtok → $2.3000/Mtok (+24.32%); completion: $9.5000/Mtok → $12.0000/Mtok (+26.32%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:~moonshotai%2Fkimi-latest%3Atee</id>
+    <title>Price changed: ~moonshotai/kimi-latest:tee</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-latest%3Atee"/>
+    <category term="price_changed"/>
+    <category term="provider:~moonshotai"/>
+    <summary>prompt: $1.8500/Mtok → $2.3000/Mtok (+24.32%); completion: $9.5000/Mtok → $12.0000/Mtok (+26.32%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:deepseek%2Fdeepseek-v4-pro</id>
+    <title>Price changed: deepseek/deepseek-v4-pro</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4-pro"/>
+    <category term="price_changed"/>
+    <category term="provider:deepseek"/>
+    <summary>prompt: $0.8900/Mtok → $0.8789/Mtok (-1.24%); completion: $1.5016/Mtok → $1.5146/Mtok (+0.87%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-24:price_changed:google%2Fgemma-4-26b-a4b-it</id>
+    <title>Price changed: google/gemma-4-26b-a4b-it</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-26b-a4b-it"/>
+    <category term="price_changed"/>
+    <category term="provider:google"/>
+    <summary>prompt: $0.0750/Mtok → $0.0638/Mtok (-15%); completion: $0.2250/Mtok → $0.1913/Mtok (-15%)</summary>
+  </entry>
+  <entry>
     <id>tag:modelgraveyard,2026-12-23:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214</id>
     <title>Price changed: deepseek/deepseek-v4.1-flash-1214</title>
     <updated>2026-12-23T00:00:00Z</updated>
@@ -841,68 +904,5 @@
     <category term="model_removed"/>
     <category term="provider:inclusionai"/>
     <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0210/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-22:model_removed:nousresearch%2Fhermes-4-405b</id>
-    <title>Removed: nousresearch/hermes-4-405b</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nousresearch%2Fhermes-4-405b"/>
-    <category term="model_removed"/>
-    <category term="provider:nousresearch"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $1.0000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-22:model_removed:nvidia%2Fnemotron-3-nano-30b-a3b</id>
-    <title>Removed: nvidia/nemotron-3-nano-30b-a3b</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/nvidia%2Fnemotron-3-nano-30b-a3b"/>
-    <category term="model_removed"/>
-    <category term="provider:nvidia"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0600/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-22:model_removed:scaledown%2Ftoolcall-fast%3Afree</id>
-    <title>Removed: scaledown/toolcall-fast:free</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/scaledown%2Ftoolcall-fast%3Afree"/>
-    <category term="model_removed"/>
-    <category term="provider:scaledown"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-21:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214</id>
-    <title>Price changed: deepseek/deepseek-v4.1-flash-1214</title>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4.1-flash-1214"/>
-    <category term="price_changed"/>
-    <category term="provider:deepseek"/>
-    <summary>prompt: $0.0340/Mtok → $0.0320/Mtok (-5.88%); completion: $0.6000/Mtok → $0.3500/Mtok (-41.67%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-21:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch</id>
-    <title>Price changed: deepseek/deepseek-v4.1-flash-1214:batch</title>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch"/>
-    <category term="price_changed"/>
-    <category term="provider:deepseek"/>
-    <summary>completion: $0.1000/Mtok → $0.1910/Mtok (+91%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-21:model_added:thinkingmachines%2Finkling-2-small%3Atee</id>
-    <title>Added: thinkingmachines/inkling-2-small:tee</title>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/thinkingmachines%2Finkling-2-small%3Atee"/>
-    <category term="model_added"/>
-    <category term="provider:thinkingmachines"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.3000/Mtok, context: 524288.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-21:price_changed:minimax%2Fminimax-m3.1-flash</id>
-    <title>Price changed: minimax/minimax-m3.1-flash</title>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m3.1-flash"/>
-    <category term="price_changed"/>
-    <category term="provider:minimax"/>
-    <summary>prompt: $0.0750/Mtok → $0.1500/Mtok (+100%); completion: $0.3000/Mtok → $0.6000/Mtok (+100%)</summary>
   </entry>
 </feed>
