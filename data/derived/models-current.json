@@ -635,8 +635,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.00000133",
+        "prompt": "0.000000485",
+        "completion": "0.000001466",
         "image": null,
         "request": null
       },
@@ -1893,8 +1893,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.000000133",
+        "prompt": "0.00000003",
+        "completion": "0.000000115",
         "image": null,
         "request": null
       },
@@ -2777,8 +2777,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "image": null,
         "request": null
       },
@@ -3168,13 +3168,13 @@
       "name": "Meta: Llama 3.1 8B Instruct",
       "provider": "meta-llama",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000008",
+        "prompt": "0.00000002",
+        "completion": "0.00000004",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "expiration_date": null,
       "created": 1721692800,
       "first_seen": "2026-05-27",
@@ -7615,23 +7615,6 @@
       "expiration_date": null,
       "created": 1794261847,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "thinkingmachines/inkling-small",
-      "name": "Thinking Machines: Inkling Small",
-      "provider": "thinkingmachines",
-      "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.0000012",
-        "image": null,
-        "request": null
-      },
-      "context_length": 524288,
-      "max_completion_tokens": 262144,
-      "expiration_date": "2026-12-24",
-      "created": 1785443117,
-      "first_seen": "2026-07-31",
       "last_seen": "2026-12-24"
     },
     {

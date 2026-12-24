@@ -1,6 +1,23 @@
 {
   "buried": [
     {
+      "id": "thinkingmachines/inkling-small",
+      "name": "Thinking Machines: Inkling Small",
+      "provider": "thinkingmachines",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.00000045",
+        "completion": "0.0000012",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 524288,
+      "first_seen": "2026-07-31",
+      "last_seen": "2026-12-24",
+      "buried_at": "2026-12-24",
+      "suggested_replacement": "thinkingmachines/inkling-2-small:tee"
+    },
+    {
       "id": "scaledown/toolcall-fast",
       "name": "ScaleDown: Toolcall Fast",
       "provider": "scaledown",
