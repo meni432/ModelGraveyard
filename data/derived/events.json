@@ -106006,6 +106006,166 @@
           "pct_change": -15
         }
       ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000002",
+          "next": "0.000000013",
+          "pct_change": -35
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000001",
+          "next": "0.00000021",
+          "pct_change": 110
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000485",
+          "next": "0.0000005",
+          "pct_change": 3.09
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001466",
+          "next": "0.000001366",
+          "pct_change": -6.82
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-pro-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000066",
+          "next": "0.00000132",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000198",
+          "next": "0.00000396",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000002",
+          "next": "0.000000013",
+          "pct_change": -35
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000001",
+          "next": "0.00000021",
+          "pct_change": 110
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000066",
+          "next": "0.00000132",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000198",
+          "next": "0.00000396",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000087894",
+          "next": "0.00000089",
+          "pct_change": 1.26
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015146",
+          "next": "0.0000015069",
+          "pct_change": -0.51
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002",
+          "next": "0.000000069",
+          "pct_change": -65.5
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000004",
+          "next": "0.000000115",
+          "pct_change": -71.25
+        }
+      ]
     }
   ]
 }
