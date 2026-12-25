@@ -78,6 +78,24 @@
     <summary>prompt: $0.2000/Mtok → $0.0690/Mtok (-65.5%); completion: $0.4000/Mtok → $0.1150/Mtok (-71.25%)</summary>
   </entry>
   <entry>
+    <id>tag:modelgraveyard,2026-12-25:price_changed:amazon%2Fergo-1.0%3Abatch</id>
+    <title>Price changed: amazon/ergo-1.0:batch</title>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/amazon%2Fergo-1.0%3Abatch"/>
+    <category term="price_changed"/>
+    <category term="provider:amazon"/>
+    <summary>prompt: $0.5000/Mtok → $0.4850/Mtok (-3%); completion: $1.3660/Mtok → $1.4660/Mtok (+7.32%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-25:price_changed:google%2Fgemma-4-26b-a4b-it</id>
+    <title>Price changed: google/gemma-4-26b-a4b-it</title>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-26b-a4b-it"/>
+    <category term="price_changed"/>
+    <category term="provider:google"/>
+    <summary>prompt: $0.0638/Mtok → $0.0750/Mtok (+17.65%); completion: $0.1913/Mtok → $0.2250/Mtok (+17.65%)</summary>
+  </entry>
+  <entry>
     <id>tag:modelgraveyard,2026-12-24:model_added:tencent%2Fhy4.1-flash</id>
     <title>Added: tencent/hy4.1-flash</title>
     <updated>2026-12-24T00:00:00Z</updated>
@@ -886,23 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:deepseek"/>
     <summary>completion: $0.1940/Mtok → $0.1740/Mtok (-10.31%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-22:price_changed:amazon%2Fergo-1.0%3Abatch</id>
-    <title>Price changed: amazon/ergo-1.0:batch</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/amazon%2Fergo-1.0%3Abatch"/>
-    <category term="price_changed"/>
-    <category term="provider:amazon"/>
-    <summary>prompt: $0.4030/Mtok → $0.4850/Mtok (+20.35%); completion: $1.2250/Mtok → $1.4660/Mtok (+19.67%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-22:price_changed:minimax%2Fminimax-m3.1-flash</id>
-    <title>Price changed: minimax/minimax-m3.1-flash</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m3.1-flash"/>
-    <category term="price_changed"/>
-    <category term="provider:minimax"/>
-    <summary>prompt: $0.1500/Mtok → $0.0750/Mtok (-50%); completion: $0.6000/Mtok → $0.3000/Mtok (-50%)</summary>
   </entry>
 </feed>

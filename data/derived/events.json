@@ -106166,6 +106166,46 @@
           "pct_change": -71.25
         }
       ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000005",
+          "next": "0.000000485",
+          "pct_change": -3
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001366",
+          "next": "0.000001466",
+          "pct_change": 7.32
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-25",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006375",
+          "next": "0.000000075",
+          "pct_change": 17.65
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000019125",
+          "next": "0.000000225",
+          "pct_change": 17.65
+        }
+      ]
     }
   ]
 }

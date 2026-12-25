@@ -635,8 +635,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000001366",
+        "prompt": "0.000000485",
+        "completion": "0.000001466",
         "image": null,
         "request": null
       },
@@ -2777,8 +2777,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "image": null,
         "request": null
       },
@@ -6761,7 +6761,7 @@
         "request": null
       },
       "context_length": 1000000,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 131072,
       "expiration_date": null,
       "created": 1785190561,
       "first_seen": "2026-07-28",
