@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_added.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_added.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-25:model_added:moonshotai%2Fkimi-k3.2-flash</id>
+    <title>Added: moonshotai/kimi-k3.2-flash</title>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/moonshotai%2Fkimi-k3.2-flash"/>
+    <category term="model_added"/>
+    <category term="provider:moonshotai"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.3000/Mtok, context: 1048576.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-24:model_added:tencent%2Fhy4.1-flash</id>
     <title>Added: tencent/hy4.1-flash</title>
@@ -895,14 +904,5 @@
     <category term="model_added"/>
     <category term="provider:google"/>
     <summary>New model on OpenRouter. Initial prompt price: $1.5000/Mtok, context: 1048576.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-18:model_added:openai%2Fgpt-6.2-astra-pro</id>
-    <title>Added: openai/gpt-6.2-astra-pro</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/openai%2Fgpt-6.2-astra-pro"/>
-    <category term="model_added"/>
-    <category term="provider:openai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $8.0000/Mtok, context: 1050000.</summary>
   </entry>
 </feed>

@@ -74,13 +74,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.000000013",
-        "completion": "0.00000021",
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 262144,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1789399150,
       "first_seen": "2026-09-14",
@@ -1808,8 +1808,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000059",
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
         "image": null,
         "request": null
       },
@@ -1825,13 +1825,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000098",
-        "completion": "0.000000294",
+        "prompt": "0.00000004",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1792225624,
       "first_seen": "2026-10-17",
@@ -1876,13 +1876,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000013",
-        "completion": "0.00000021",
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 262144,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -1893,8 +1893,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.00000015",
+        "prompt": "0.00000003",
+        "completion": "0.000000176",
         "image": null,
         "request": null
       },
@@ -2777,8 +2777,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
+        "prompt": "0.00000005625",
+        "completion": "0.00000016875",
         "image": null,
         "request": null
       },
@@ -2828,8 +2828,8 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000069",
-        "completion": "0.000000115",
+        "prompt": "0.000000089",
+        "completion": "0.000000148",
         "image": null,
         "request": null
       },
@@ -3412,7 +3412,7 @@
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 262144,
       "expiration_date": null,
       "created": 1792087069,
       "first_seen": "2026-10-15",
@@ -3525,8 +3525,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -4062,6 +4062,23 @@
       "expiration_date": null,
       "created": 1792778188,
       "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "moonshotai",
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "image": null,
+        "request": null
+      },
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "expiration_date": null,
+      "created": 1798207066,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25"
     },
     {
