@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_added.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_added.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-26:model_added:tencent%2Fhy4.1-flash%3Atee</id>
+    <title>Added: tencent/hy4.1-flash:tee</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/tencent%2Fhy4.1-flash%3Atee"/>
+    <category term="model_added"/>
+    <category term="provider:tencent"/>
+    <summary>New model on OpenRouter. Initial prompt price: $0.1500/Mtok, context: 1048576.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-25:model_added:moonshotai%2Fkimi-k3.2-flash</id>
     <title>Added: moonshotai/kimi-k3.2-flash</title>
@@ -895,14 +904,5 @@
     <category term="model_added"/>
     <category term="provider:google"/>
     <summary>New model on OpenRouter. Initial prompt price: $3.0000/Mtok, context: 1048576.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-19:model_added:google%2Fgemini-4-neon%3Abatch</id>
-    <title>Added: google/gemini-4-neon:batch</title>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-4-neon%3Abatch"/>
-    <category term="model_added"/>
-    <category term="provider:google"/>
-    <summary>New model on OpenRouter. Initial prompt price: $1.5000/Mtok, context: 1048576.</summary>
   </entry>
 </feed>

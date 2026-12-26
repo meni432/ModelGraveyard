@@ -106389,6 +106389,129 @@
           "pct_change": 28.7
         }
       ]
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "model_added",
+      "id": "tencent/hy4.1-flash:tee",
+      "provider": "tencent",
+      "snapshot": {
+        "id": "tencent/hy4.1-flash:tee",
+        "name": "Tencent: Hy4.1 flash (TEE)",
+        "provider": "tencent",
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "image": null,
+          "request": null
+        },
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "created": 1798084902,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26"
+      }
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000003",
+          "next": "0.000000026",
+          "pct_change": -13.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000176",
+          "next": "0.000000151",
+          "pct_change": -14.2
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000004",
+          "next": "0.000000045",
+          "pct_change": 12.5
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.00000025",
+          "pct_change": -16.67
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000089",
+          "next": "0.000000069",
+          "pct_change": -22.47
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000148",
+          "next": "0.000000116",
+          "pct_change": -21.62
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-397b-a17b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000045",
+          "next": "0.0000005",
+          "pct_change": 11.11
+        },
+        {
+          "field": "completion",
+          "prev": "0.000003",
+          "next": "0.0000036",
+          "pct_change": 20
+        }
+      ]
     }
   ]
 }
