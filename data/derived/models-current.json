@@ -240,23 +240,6 @@
       "last_seen": "2026-12-26"
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "provider": "~moonshotai",
-      "pricing": {
-        "prompt": "0.0000023",
-        "completion": "0.000012",
-        "image": null,
-        "request": null
-      },
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "expiration_date": null,
-      "created": 1777318428,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26"
-    },
-    {
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "provider": "~moonshotai",
@@ -278,13 +261,13 @@
       "name": "MoonshotAI: Kimi Pro Latest (TEE)",
       "provider": "~moonshotai",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000002",
+        "completion": "0.00001",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65535,
       "expiration_date": null,
       "created": 1796047803,
       "first_seen": "2026-12-22",
@@ -635,8 +618,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.000000485",
-        "completion": "0.000001466",
+        "prompt": "0.0000005",
+        "completion": "0.000001286",
         "image": null,
         "request": null
       },
@@ -3525,8 +3508,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -3793,6 +3776,23 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "provider": "mistralai",
+      "pricing": {
+        "prompt": "0.00000003",
+        "completion": "0.00000003",
+        "image": null,
+        "request": null
+      },
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "expiration_date": null,
+      "created": 1721347200,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "provider": "mistralai",
@@ -3997,23 +3997,6 @@
       "last_seen": "2026-12-26"
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "provider": "moonshotai",
-      "pricing": {
-        "prompt": "0.0000023",
-        "completion": "0.000012",
-        "image": null,
-        "request": null
-      },
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "expiration_date": null,
-      "created": 1784215858,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26"
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "moonshotai",
@@ -4052,13 +4035,13 @@
       "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
       "provider": "moonshotai",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000002",
+        "completion": "0.00001",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65535,
       "expiration_date": null,
       "created": 1792778188,
       "first_seen": "2026-12-22",
@@ -6377,6 +6360,23 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "provider": "qwen",
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.00000032",
+        "image": null,
+        "request": null
+      },
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "expiration_date": null,
+      "created": 1753806965,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "qwen/qwen3-32b",
       "name": "Qwen: Qwen3 32B",
       "provider": "qwen",
@@ -6462,6 +6462,23 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "provider": "qwen",
+      "pricing": {
+        "prompt": "0.00000011",
+        "completion": "0.0000008",
+        "image": null,
+        "request": null
+      },
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "expiration_date": null,
+      "created": 1770164101,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "provider": "qwen",
@@ -6510,6 +6527,23 @@
       "expiration_date": null,
       "created": 1759794476,
       "first_seen": "2026-05-27",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "provider": "qwen",
+      "pricing": {
+        "prompt": "0.00000017",
+        "completion": "0.00000065",
+        "image": null,
+        "request": null
+      },
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "expiration_date": null,
+      "created": 1759794476,
+      "first_seen": "2026-12-26",
       "last_seen": "2026-12-26"
     },
     {

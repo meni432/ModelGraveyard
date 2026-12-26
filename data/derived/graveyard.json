@@ -1,6 +1,40 @@
 {
   "buried": [
     {
+      "id": "~moonshotai/kimi-latest:tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "provider": "~moonshotai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000023",
+        "completion": "0.000012",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1048576,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "buried_at": "2026-12-26",
+      "suggested_replacement": "~moonshotai/kimi-pro-latest"
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "provider": "moonshotai",
+      "cause": "removed",
+      "final_pricing": {
+        "prompt": "0.0000023",
+        "completion": "0.000012",
+        "image": null,
+        "request": null
+      },
+      "final_context_length": 1048576,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "buried_at": "2026-12-26",
+      "suggested_replacement": "moonshotai/kimi-k3.2-flash"
+    },
+    {
       "id": "thinkingmachines/inkling-small",
       "name": "Thinking Machines: Inkling Small",
       "provider": "thinkingmachines",

@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-provider/~moonshotai.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/~moonshotai.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-26:price_changed:~moonshotai%2Fkimi-pro-latest%3Atee</id>
+    <title>Price changed: ~moonshotai/kimi-pro-latest:tee</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-pro-latest%3Atee"/>
+    <category term="price_changed"/>
+    <category term="provider:~moonshotai"/>
+    <summary>prompt: $4.0000/Mtok → $2.0000/Mtok (-50%); completion: $20.0000/Mtok → $10.0000/Mtok (-50%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-26:model_removed:~moonshotai%2Fkimi-latest%3Atee</id>
+    <title>Removed: ~moonshotai/kimi-latest:tee</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-latest%3Atee"/>
+    <category term="model_removed"/>
+    <category term="provider:~moonshotai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $2.3000/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-24:price_changed:~moonshotai%2Fkimi-latest%3Atee</id>
     <title>Price changed: ~moonshotai/kimi-latest:tee</title>
@@ -886,23 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:~moonshotai"/>
     <summary>prompt: $0.3120/Mtok → $0.2890/Mtok (-7.37%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-09:price_changed:~moonshotai%2Fkimi-latest</id>
-    <title>Price changed: ~moonshotai/kimi-latest</title>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-latest"/>
-    <category term="price_changed"/>
-    <category term="provider:~moonshotai"/>
-    <summary>prompt: $0.8100/Mtok → $0.1000/Mtok (-87.65%); completion: $13.0000/Mtok → $4.0000/Mtok (-69.23%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-09:price_changed:~moonshotai%2Fkimi-latest</id>
-    <title>Price changed: ~moonshotai/kimi-latest</title>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-latest"/>
-    <category term="price_changed"/>
-    <category term="provider:~moonshotai"/>
-    <summary>prompt: $0.1000/Mtok → $0.4900/Mtok (+390%); completion: $4.0000/Mtok → $13.0000/Mtok (+225%)</summary>
   </entry>
 </feed>

@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-type/model_removed.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/model_removed.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-26:model_removed:~moonshotai%2Fkimi-latest%3Atee</id>
+    <title>Removed: ~moonshotai/kimi-latest:tee</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-latest%3Atee"/>
+    <category term="model_removed"/>
+    <category term="provider:~moonshotai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $2.3000/Mtok.</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-26:model_removed:moonshotai%2Fkimi-k3%3Atee</id>
+    <title>Removed: moonshotai/kimi-k3:tee</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/moonshotai%2Fkimi-k3%3Atee"/>
+    <category term="model_removed"/>
+    <category term="provider:moonshotai"/>
+    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $2.3000/Mtok.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-24:model_removed:thinkingmachines%2Finkling-small</id>
     <title>Removed: thinkingmachines/inkling-small</title>
@@ -886,23 +904,5 @@
     <category term="model_removed"/>
     <category term="provider:qwen"/>
     <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.1000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-11:model_removed:xingchen-agi%2Fxing4.0-29b-a4b%3Afree</id>
-    <title>Removed: xingchen-agi/xing4.0-29b-a4b:free</title>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/xingchen-agi%2Fxing4.0-29b-a4b%3Afree"/>
-    <category term="model_removed"/>
-    <category term="provider:xingchen-agi"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.0000/Mtok.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-11-11:model_removed:baidu%2Fernie-5.5-flash-preview</id>
-    <title>Removed: baidu/ernie-5.5-flash-preview</title>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/baidu%2Fernie-5.5-flash-preview"/>
-    <category term="model_removed"/>
-    <category term="provider:baidu"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.2800/Mtok.</summary>
   </entry>
 </feed>
