@@ -7,6 +7,20 @@
     {
       "ts": "2026-12-26",
       "type": "price_changed",
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000001",
+          "next": "0.00000009",
+          "pct_change": -10
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-26",
+      "type": "price_changed",
       "id": "qwen/qwen3.5-397b-a17b",
       "provider": "qwen",
       "changes": [
@@ -387,26 +401,6 @@
           "prev": "0.0000015146",
           "next": "0.0000015069",
           "pct_change": -0.51
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-25",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000066",
-          "next": "0.00000132",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000198",
-          "next": "0.00000396",
-          "pct_change": 100
         }
       ]
     }
