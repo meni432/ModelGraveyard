@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/moonshotai.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/moonshotai.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-27:price_changed:moonshotai%2Fkimi-k3.1-pro%3Atee</id>
+    <title>Price changed: moonshotai/kimi-k3.1-pro:tee</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/moonshotai%2Fkimi-k3.1-pro%3Atee"/>
+    <category term="price_changed"/>
+    <category term="provider:moonshotai"/>
+    <summary>prompt: $2.0000/Mtok → $2.7000/Mtok (+35%); completion: $10.0000/Mtok → $13.5000/Mtok (+35%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-26:price_changed:moonshotai%2Fkimi-k3.1-pro%3Atee</id>
     <title>Price changed: moonshotai/kimi-k3.1-pro:tee</title>
@@ -895,14 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:moonshotai"/>
     <summary>prompt: $0.4500/Mtok → $0.5000/Mtok (+11.11%); completion: $2.2500/Mtok → $2.5000/Mtok (+11.11%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-10:price_changed:moonshotai%2Fkimi-k3</id>
-    <title>Price changed: moonshotai/kimi-k3</title>
-    <updated>2026-10-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/moonshotai%2Fkimi-k3"/>
-    <category term="price_changed"/>
-    <category term="provider:moonshotai"/>
-    <summary>prompt: $0.6400/Mtok → $0.8000/Mtok (+25%); completion: $13.5000/Mtok → $15.0000/Mtok (+11.11%)</summary>
   </entry>
 </feed>
