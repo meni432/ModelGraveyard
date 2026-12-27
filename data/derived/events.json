@@ -107161,6 +107161,66 @@
           "pct_change": -2.03
         }
       ]
+    },
+    {
+      "ts": "2026-12-27",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000002",
+          "next": "0.000000023",
+          "pct_change": 15
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000115",
+          "next": "0.000000135",
+          "pct_change": 17.39
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-27",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000485",
+          "next": "0.0000005",
+          "pct_change": 3.09
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001466",
+          "next": "0.000001337",
+          "pct_change": -8.8
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-27",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
     }
   ]
 }
