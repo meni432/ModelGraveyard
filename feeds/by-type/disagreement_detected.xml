@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-type/disagreement_detected.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-type/disagreement_detected.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-28:disagreement_detected:google%2Fgemini-2.5-pro</id>
+    <title>Catalog disagreement: google/gemini-2.5-pro</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-pro"/>
+    <category term="disagreement_detected"/>
+    <category term="provider:google"/>
+    <summary>OpenRouter says removed; LiteLLM still lists it as gemini/gemini-2.5-pro.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-18:disagreement_detected:meta%2Fmuse-spark-1.2-contributor</id>
     <title>Catalog disagreement: meta/muse-spark-1.2-contributor</title>
