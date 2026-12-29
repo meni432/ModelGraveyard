@@ -74,13 +74,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
+        "prompt": "0.000000015",
+        "completion": "0.00000006",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "expiration_date": null,
       "created": 1789399150,
       "first_seen": "2026-09-14",
@@ -1859,13 +1859,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
+        "prompt": "0.000000015",
+        "completion": "0.00000006",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "expiration_date": null,
       "created": 1797250980,
       "first_seen": "2026-12-15",
@@ -1876,7 +1876,7 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.000000023",
+        "prompt": "0.000000038",
         "completion": "0.000000135",
         "image": null,
         "request": null
@@ -2692,8 +2692,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "image": null,
         "request": null
       },
@@ -2743,8 +2743,8 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000008",
-        "completion": "0.000000133",
+        "prompt": "0.000000083",
+        "completion": "0.000000139",
         "image": null,
         "request": null
       },
@@ -7622,13 +7622,13 @@
       "name": "Thinking Machines: Inkling 2 Small",
       "provider": "thinkingmachines",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
+        "prompt": "0.00000019",
+        "completion": "0.0000015",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 40960,
       "expiration_date": null,
       "created": 1794261847,
       "first_seen": "2026-11-12",
