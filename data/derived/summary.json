@@ -1,9 +1,161 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "active_count": 491,
   "dead_count": 347,
-  "last_event_ts": "2026-12-28",
+  "last_event_ts": "2026-12-29",
   "recent_events": [
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "provider": "cognitivecomputations",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000002",
+          "next": "0.0000001",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000009",
+          "next": "0.00000045",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000014",
+          "next": "0.00000009",
+          "pct_change": -35.71
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000008",
+          "next": "0.00000055",
+          "pct_change": -31.25
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.00000007",
+          "pct_change": -53.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.00000028",
+          "pct_change": -53.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006",
+          "next": "0.00000008",
+          "pct_change": 33.33
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000001",
+          "next": "0.000000133",
+          "pct_change": 33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000006375",
+          "pct_change": -15
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000225",
+          "next": "0.00000019125",
+          "pct_change": -15
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "moonshotai/kimi-k2.7-code",
+      "provider": "moonshotai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000008892",
+          "next": "0.00000063",
+          "pct_change": -29.15
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000043",
+          "next": "0.0000035",
+          "pct_change": -18.6
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-29",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-28",
+      "type": "disagreement_detected",
+      "id": "google/gemini-2.5-pro",
+      "provider": "google",
+      "disagreement": {
+        "slug": "google:gemini-2-5-pro",
+        "openrouter_status": "removed",
+        "litellm_status": "active",
+        "litellm_id": "gemini/gemini-2.5-pro"
+      }
+    },
     {
       "ts": "2026-12-28",
       "type": "model_removed",
@@ -246,160 +398,6 @@
       "provider": "inclusionai",
       "prev_expiration": null,
       "next_expiration": "2027-01-04"
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "qwen/qwen4-35b-a3b",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000006",
-          "next": "0.00000002",
-          "pct_change": -66.67
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000036",
-          "next": "0.00000015",
-          "pct_change": -58.33
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "meta/muse-glimmer-1.5",
-      "provider": "meta",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000029",
-          "next": "0.0000003",
-          "pct_change": 3.45
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      "provider": "cognitivecomputations",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000001",
-          "next": "0.0000002",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000045",
-          "next": "0.0000009",
-          "pct_change": 100
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "google/gemma-4-31b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000069",
-          "next": "0.000000066",
-          "pct_change": -4.35
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000116",
-          "next": "0.000000111",
-          "pct_change": -4.31
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "nvidia/nemotron-3.5-lightning",
-      "provider": "nvidia",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000025",
-          "next": "0.00000005",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000001",
-          "next": "0.00000016",
-          "pct_change": 60
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "qwen/qwen3.8-27b",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000004",
-          "next": "0.00000006",
-          "pct_change": 50
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000023",
-          "next": "0.00000196",
-          "pct_change": -14.78
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000004",
-          "next": "0.000000098",
-          "pct_change": 145
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.000000294",
-          "pct_change": -2
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-28",
-      "type": "price_changed",
-      "id": "minimax/minimax-m3.1-flash",
-      "provider": "minimax",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000075",
-          "next": "0.00000015",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000003",
-          "next": "0.0000006",
-          "pct_change": 100
-        }
-      ]
     }
   ],
   "scheduled_funerals": [
