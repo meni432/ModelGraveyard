@@ -123,6 +123,60 @@
     <summary>prompt: $0.0800/Mtok → $0.0830/Mtok (+3.75%); completion: $0.1330/Mtok → $0.1390/Mtok (+4.51%)</summary>
   </entry>
   <entry>
+    <id>tag:modelgraveyard,2026-12-29:price_changed:amazon%2Fergo-1.0%3Abatch</id>
+    <title>Price changed: amazon/ergo-1.0:batch</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/amazon%2Fergo-1.0%3Abatch"/>
+    <category term="price_changed"/>
+    <category term="provider:amazon"/>
+    <summary>prompt: $0.5000/Mtok → $0.4890/Mtok (-2.2%); completion: $1.3370/Mtok → $1.4670/Mtok (+9.72%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-29:price_changed:minimax%2Fminimax-m3.1-flash</id>
+    <title>Price changed: minimax/minimax-m3.1-flash</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/minimax%2Fminimax-m3.1-flash"/>
+    <category term="price_changed"/>
+    <category term="provider:minimax"/>
+    <summary>prompt: $0.1500/Mtok → $0.0750/Mtok (-50%); completion: $0.6000/Mtok → $0.3000/Mtok (-50%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-29:price_changed:z-ai%2Fglm-5.2</id>
+    <title>Price changed: z-ai/glm-5.2</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/z-ai%2Fglm-5.2"/>
+    <category term="price_changed"/>
+    <category term="provider:z-ai"/>
+    <summary>prompt: $0.6200/Mtok → $0.0650/Mtok (-89.52%); completion: $2.4200/Mtok → $5.2000/Mtok (+114.88%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-29:price_changed:deepseek%2Fdeepseek-v4-pro</id>
+    <title>Price changed: deepseek/deepseek-v4-pro</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4-pro"/>
+    <category term="price_changed"/>
+    <category term="provider:deepseek"/>
+    <summary>prompt: $0.8900/Mtok → $0.8789/Mtok (-1.24%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-29:price_changed:google%2Fgemma-4-26b-a4b-it</id>
+    <title>Price changed: google/gemma-4-26b-a4b-it</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-26b-a4b-it"/>
+    <category term="price_changed"/>
+    <category term="provider:google"/>
+    <summary>prompt: $0.0750/Mtok → $0.0638/Mtok (-15%); completion: $0.2250/Mtok → $0.1913/Mtok (-15%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-29:price_changed:google%2Fgemma-4-31b-it</id>
+    <title>Price changed: google/gemma-4-31b-it</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-31b-it"/>
+    <category term="price_changed"/>
+    <category term="provider:google"/>
+    <summary>prompt: $0.0830/Mtok → $0.1030/Mtok (+24.1%); completion: $0.1390/Mtok → $0.1730/Mtok (+24.46%)</summary>
+  </entry>
+  <entry>
     <id>tag:modelgraveyard,2026-12-28:price_changed:qwen%2Fqwen4-35b-a3b</id>
     <title>Price changed: qwen/qwen4-35b-a3b</title>
     <updated>2026-12-28T00:00:00Z</updated>
@@ -850,59 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:moonshotai"/>
     <summary>prompt: $1.8500/Mtok → $2.3000/Mtok (+24.32%); completion: $9.5000/Mtok → $12.0000/Mtok (+26.32%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-24:price_changed:~moonshotai%2Fkimi-latest%3Atee</id>
-    <title>Price changed: ~moonshotai/kimi-latest:tee</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~moonshotai%2Fkimi-latest%3Atee"/>
-    <category term="price_changed"/>
-    <category term="provider:~moonshotai"/>
-    <summary>prompt: $1.8500/Mtok → $2.3000/Mtok (+24.32%); completion: $9.5000/Mtok → $12.0000/Mtok (+26.32%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-24:price_changed:deepseek%2Fdeepseek-v4-pro</id>
-    <title>Price changed: deepseek/deepseek-v4-pro</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4-pro"/>
-    <category term="price_changed"/>
-    <category term="provider:deepseek"/>
-    <summary>prompt: $0.8900/Mtok → $0.8789/Mtok (-1.24%); completion: $1.5016/Mtok → $1.5146/Mtok (+0.87%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-24:price_changed:google%2Fgemma-4-26b-a4b-it</id>
-    <title>Price changed: google/gemma-4-26b-a4b-it</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-26b-a4b-it"/>
-    <category term="price_changed"/>
-    <category term="provider:google"/>
-    <summary>prompt: $0.0750/Mtok → $0.0638/Mtok (-15%); completion: $0.2250/Mtok → $0.1913/Mtok (-15%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-23:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214</id>
-    <title>Price changed: deepseek/deepseek-v4.1-flash-1214</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4.1-flash-1214"/>
-    <category term="price_changed"/>
-    <category term="provider:deepseek"/>
-    <summary>prompt: $0.1500/Mtok → $0.0340/Mtok (-77.33%); completion: $0.6000/Mtok → $0.4600/Mtok (-23.33%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-23:price_changed:deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch</id>
-    <title>Price changed: deepseek/deepseek-v4.1-flash-1214:batch</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/deepseek%2Fdeepseek-v4.1-flash-1214%3Abatch"/>
-    <category term="price_changed"/>
-    <category term="provider:deepseek"/>
-    <summary>prompt: $0.0450/Mtok → $0.0370/Mtok (-17.78%); completion: $0.1740/Mtok → $0.1440/Mtok (-17.24%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-23:price_changed:amazon%2Fergo-1.0%3Abatch</id>
-    <title>Price changed: amazon/ergo-1.0:batch</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/amazon%2Fergo-1.0%3Abatch"/>
-    <category term="price_changed"/>
-    <category term="provider:amazon"/>
-    <summary>prompt: $0.4850/Mtok → $0.4480/Mtok (-7.63%); completion: $1.4660/Mtok → $1.3570/Mtok (-7.44%)</summary>
   </entry>
 </feed>
