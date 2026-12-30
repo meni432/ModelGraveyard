@@ -108220,6 +108220,106 @@
       "provider": "anthropic",
       "prev_expiration": null,
       "next_expiration": "2027-03-30"
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000467",
+          "next": "0.000000496",
+          "pct_change": 6.21
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001366",
+          "next": "0.000001451",
+          "pct_change": 6.22
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000089",
+          "next": "0.0000009",
+          "pct_change": 1.12
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000015069",
+          "next": "0.0000017",
+          "pct_change": 12.81
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006375",
+          "next": "0.0000000455",
+          "pct_change": -28.63
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000019125",
+          "next": "0.000000221",
+          "pct_change": 15.56
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000079",
+          "next": "0.000000061",
+          "pct_change": -22.78
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000132",
+          "next": "0.000000103",
+          "pct_change": -21.97
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000009",
+          "next": "0.0000001",
+          "pct_change": 11.11
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.00000032",
+          "pct_change": 6.67
+        }
+      ]
     }
   ]
 }

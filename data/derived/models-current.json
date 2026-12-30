@@ -618,8 +618,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.000000467",
-        "completion": "0.000001366",
+        "prompt": "0.000000496",
+        "completion": "0.000001451",
         "image": null,
         "request": null
       },
@@ -1757,8 +1757,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
+        "prompt": "0.0000009",
+        "completion": "0.0000017",
         "image": null,
         "request": null
       },
@@ -2692,8 +2692,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
+        "prompt": "0.0000000455",
+        "completion": "0.000000221",
         "image": null,
         "request": null
       },
@@ -2743,8 +2743,8 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000079",
-        "completion": "0.000000132",
+        "prompt": "0.000000061",
+        "completion": "0.000000103",
         "image": null,
         "request": null
       },
@@ -6313,13 +6313,13 @@
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.0000003",
+        "prompt": "0.0000001",
+        "completion": "0.00000032",
         "image": null,
         "request": null
       },
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 65536,
       "expiration_date": null,
       "created": 1753806965,
       "first_seen": "2026-05-27",

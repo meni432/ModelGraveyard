@@ -15,6 +15,24 @@
     <summary>prompt: $0.1030/Mtok → $0.0790/Mtok (-23.3%); completion: $0.1730/Mtok → $0.1320/Mtok (-23.7%)</summary>
   </entry>
   <entry>
+    <id>tag:modelgraveyard,2026-12-30:price_changed:google%2Fgemma-4-26b-a4b-it</id>
+    <title>Price changed: google/gemma-4-26b-a4b-it</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-26b-a4b-it"/>
+    <category term="price_changed"/>
+    <category term="provider:google"/>
+    <summary>prompt: $0.0638/Mtok → $0.0455/Mtok (-28.63%); completion: $0.1913/Mtok → $0.2210/Mtok (+15.56%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-30:price_changed:google%2Fgemma-4-31b-it</id>
+    <title>Price changed: google/gemma-4-31b-it</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-4-31b-it"/>
+    <category term="price_changed"/>
+    <category term="provider:google"/>
+    <summary>prompt: $0.0790/Mtok → $0.0610/Mtok (-22.78%); completion: $0.1320/Mtok → $0.1030/Mtok (-21.97%)</summary>
+  </entry>
+  <entry>
     <id>tag:modelgraveyard,2026-12-29:price_changed:google%2Fgemma-4-26b-a4b-it</id>
     <title>Price changed: google/gemma-4-26b-a4b-it</title>
     <updated>2026-12-29T00:00:00Z</updated>
@@ -886,23 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:google"/>
     <summary>prompt: $1.0000/Mtok → $2.0000/Mtok (+100%); completion: $5.0000/Mtok → $10.0000/Mtok (+100%); image: $1.0000/Mtok → $2.0000/Mtok (+100%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-02:price_changed:google%2Fgemma-3-4b-it</id>
-    <title>Price changed: google/gemma-3-4b-it</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemma-3-4b-it"/>
-    <category term="price_changed"/>
-    <category term="provider:google"/>
-    <summary>prompt: $0.0400/Mtok → $0.0500/Mtok (+25%); completion: $0.0500/Mtok → $0.1000/Mtok (+100%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-12-02:model_removed:google%2Fgemini-2.5-flash</id>
-    <title>Removed: google/gemini-2.5-flash</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/google%2Fgemini-2.5-flash"/>
-    <category term="model_removed"/>
-    <category term="provider:google"/>
-    <summary>Model no longer present in OpenRouter catalog. Final prompt price: $0.3000/Mtok.</summary>
   </entry>
 </feed>
