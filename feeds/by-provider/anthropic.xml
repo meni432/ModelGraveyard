@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/anthropic.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/anthropic.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-30:deprecation_announced:anthropic%2Fclaude-sonnet-4.5</id>
+    <title>Deprecation announced: anthropic/claude-sonnet-4.5 (sunset 2027-03-30)</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/anthropic%2Fclaude-sonnet-4.5"/>
+    <category term="deprecation_announced"/>
+    <category term="provider:anthropic"/>
+    <summary>Provider announced retirement on 2027-03-30.</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-28:model_removed:anthropic%2Fclaude-opus-4.1%3Abatch</id>
     <title>Removed: anthropic/claude-opus-4.1:batch</title>
