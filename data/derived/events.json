@@ -108320,6 +108320,106 @@
           "pct_change": 6.67
         }
       ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000496",
+          "next": "0.000000458",
+          "pct_change": -7.66
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001451",
+          "next": "0.000001338",
+          "pct_change": -7.79
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000013",
+          "pct_change": 160
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000024",
+          "next": "0.00000059",
+          "pct_change": 145.83
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000009",
+          "next": "0.00000089908",
+          "pct_change": -0.1
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000017",
+          "next": "0.00000179816",
+          "pct_change": 5.77
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-30",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000061",
+          "next": "0.000000087",
+          "pct_change": 42.62
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000103",
+          "next": "0.000000146",
+          "pct_change": 41.75
+        }
+      ]
     }
   ]
 }
