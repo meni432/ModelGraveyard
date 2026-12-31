@@ -618,8 +618,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "pricing": {
-        "prompt": "0.000000486",
-        "completion": "0.000001421",
+        "prompt": "0.000000468",
+        "completion": "0.000001403",
         "image": null,
         "request": null
       },
@@ -2692,8 +2692,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000032878",
-        "completion": "0.000000120553",
+        "prompt": "0.0000000455",
+        "completion": "0.000000221",
         "image": null,
         "request": null
       },
@@ -2743,8 +2743,8 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000076",
-        "completion": "0.000000127",
+        "prompt": "0.000000059",
+        "completion": "0.000000098",
         "image": null,
         "request": null
       },
@@ -3368,23 +3368,6 @@
       "last_seen": "2026-12-31"
     },
     {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "provider": "microsoft",
-      "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000014",
-        "image": null,
-        "request": null
-      },
-      "context_length": 16384,
-      "max_completion_tokens": 14745,
-      "expiration_date": "2026-12-31",
-      "created": 1736489872,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-31"
-    },
-    {
       "id": "minimax/minimax-m2.5",
       "name": "MiniMax: MiniMax M2.5",
       "provider": "minimax",
@@ -3484,40 +3467,6 @@
       "expiration_date": null,
       "created": 1796311489,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000009",
-        "image": null,
-        "request": null
-      },
-      "context_length": 256000,
-      "max_completion_tokens": 204800,
-      "expiration_date": "2026-12-31",
-      "created": 1754079630,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "provider": "mistralai",
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000045",
-        "image": null,
-        "request": null
-      },
-      "context_length": 256000,
-      "max_completion_tokens": 204800,
-      "expiration_date": "2026-12-31",
-      "created": 1754079630,
-      "first_seen": "2026-11-25",
       "last_seen": "2026-12-31"
     },
     {
@@ -6993,8 +6942,8 @@
       "name": "Qwen: Qwen4 35B A3B",
       "provider": "qwen",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000036",
+        "prompt": "0.00000002",
+        "completion": "0.00000015",
         "image": null,
         "request": null
       },
@@ -7095,13 +7044,13 @@
       "name": "Reflection: Beam 1.0 501B A23B",
       "provider": "reflection",
       "pricing": {
-        "prompt": "0.000000125",
-        "completion": "0.0000004",
+        "prompt": "0.00000026",
+        "completion": "0.000001",
         "image": null,
         "request": null
       },
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "expiration_date": null,
       "created": 1792160499,
       "first_seen": "2026-10-16",

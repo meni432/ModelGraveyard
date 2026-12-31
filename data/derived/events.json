@@ -108580,6 +108580,175 @@
           "pct_change": -50
         }
       ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "qwen/qwen4-35b-a3b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000006",
+          "next": "0.00000002",
+          "pct_change": -66.67
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000036",
+          "next": "0.00000015",
+          "pct_change": -58.33
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000486",
+          "next": "0.000000468",
+          "pct_change": -3.7
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001421",
+          "next": "0.000001403",
+          "pct_change": -1.27
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "reflection/beam-1.0-501b-a23b",
+      "provider": "reflection",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000125",
+          "next": "0.00000026",
+          "pct_change": 108
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000004",
+          "next": "0.000001",
+          "pct_change": 150
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000032878",
+          "next": "0.0000000455",
+          "pct_change": 38.39
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000120553",
+          "next": "0.000000221",
+          "pct_change": 83.32
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000076",
+          "next": "0.000000059",
+          "pct_change": -22.37
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000127",
+          "next": "0.000000098",
+          "pct_change": -22.83
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "model_removed",
+      "id": "microsoft/phi-4",
+      "provider": "microsoft",
+      "snapshot": {
+        "id": "microsoft/phi-4",
+        "name": "Microsoft: Phi 4",
+        "provider": "microsoft",
+        "pricing": {
+          "prompt": "0.00000007",
+          "completion": "0.00000014",
+          "image": null,
+          "request": null
+        },
+        "context_length": 16384,
+        "max_completion_tokens": 14745,
+        "expiration_date": "2026-12-31",
+        "created": 1736489872,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-31"
+      }
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "model_removed",
+      "id": "mistralai/codestral-2508",
+      "provider": "mistralai",
+      "snapshot": {
+        "id": "mistralai/codestral-2508",
+        "name": "Mistral: Codestral 2508",
+        "provider": "mistralai",
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000009",
+          "image": null,
+          "request": null
+        },
+        "context_length": 256000,
+        "max_completion_tokens": 204800,
+        "expiration_date": "2026-12-31",
+        "created": 1754079630,
+        "first_seen": "2026-05-27",
+        "last_seen": "2026-12-31"
+      }
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "model_removed",
+      "id": "mistralai/codestral-2508:batch",
+      "provider": "mistralai",
+      "snapshot": {
+        "id": "mistralai/codestral-2508:batch",
+        "name": "Mistral: Codestral 2508 (batch)",
+        "provider": "mistralai",
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.00000045",
+          "image": null,
+          "request": null
+        },
+        "context_length": 256000,
+        "max_completion_tokens": 204800,
+        "expiration_date": "2026-12-31",
+        "created": 1754079630,
+        "first_seen": "2026-11-25",
+        "last_seen": "2026-12-31"
+      }
     }
   ]
 }
