@@ -108749,6 +108749,117 @@
         "first_seen": "2026-11-25",
         "last_seen": "2026-12-31"
       }
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "model_added",
+      "id": "z-ai/glm-5.4:tee",
+      "provider": "z-ai",
+      "snapshot": {
+        "id": "z-ai/glm-5.4:tee",
+        "name": "Z.ai: GLM 5.4 (TEE)",
+        "provider": "z-ai",
+        "pricing": {
+          "prompt": "0.0000014",
+          "completion": "0.0000044",
+          "image": null,
+          "request": null
+        },
+        "context_length": 262144,
+        "max_completion_tokens": 131072,
+        "expiration_date": null,
+        "created": 1796186836,
+        "first_seen": "2026-12-31",
+        "last_seen": "2026-12-31"
+      }
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000468",
+          "next": "0.00000044",
+          "pct_change": -5.98
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001403",
+          "next": "0.000001317",
+          "pct_change": -6.13
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000015",
+          "next": "0.000000075",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000006",
+          "next": "0.0000003",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "~z-ai/glm-latest:tee",
+      "provider": "~z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000018",
+          "next": "0.0000014",
+          "pct_change": -22.22
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000575",
+          "next": "0.0000044",
+          "pct_change": -23.48
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "context_changed",
+      "id": "~z-ai/glm-latest:tee",
+      "provider": "~z-ai",
+      "prev_context": 1048576,
+      "next_context": 262144
+    },
+    {
+      "ts": "2026-12-31",
+      "type": "price_changed",
+      "id": "google/gemma-3-4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000004",
+          "next": "0.00000005",
+          "pct_change": 25
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000005",
+          "next": "0.0000001",
+          "pct_change": 100
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-provider/~z-ai.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/~z-ai.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-31:price_changed:~z-ai%2Fglm-latest%3Atee</id>
+    <title>Price changed: ~z-ai/glm-latest:tee</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~z-ai%2Fglm-latest%3Atee"/>
+    <category term="price_changed"/>
+    <category term="provider:~z-ai"/>
+    <summary>prompt: $1.8000/Mtok → $1.4000/Mtok (-22.22%); completion: $5.7500/Mtok → $4.4000/Mtok (-23.48%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2026-12-31:context_changed:~z-ai%2Fglm-latest%3Atee</id>
+    <title>Context window changed: ~z-ai/glm-latest:tee</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/~z-ai%2Fglm-latest%3Atee"/>
+    <category term="context_changed"/>
+    <category term="provider:~z-ai"/>
+    <summary>1048576 → 262144 tokens</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-23:price_changed:~z-ai%2Fglm-flash-latest</id>
     <title>Price changed: ~z-ai/glm-flash-latest</title>
@@ -886,23 +904,5 @@
     <category term="price_changed"/>
     <category term="provider:~z-ai"/>
     <summary>completion: $2.7984/Mtok → $1.9596/Mtok (-29.97%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-09:price_changed:~z-ai%2Fglm-latest</id>
-    <title>Price changed: ~z-ai/glm-latest</title>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~z-ai%2Fglm-latest"/>
-    <category term="price_changed"/>
-    <category term="provider:~z-ai"/>
-    <summary>prompt: $0.0392/Mtok → $0.0312/Mtok (-20.41%)</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-10-09:price_changed:~z-ai%2Fglm-flash-latest</id>
-    <title>Price changed: ~z-ai/glm-flash-latest</title>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/~z-ai%2Fglm-flash-latest"/>
-    <category term="price_changed"/>
-    <category term="provider:~z-ai"/>
-    <summary>completion: $1.9596/Mtok → $0.4483/Mtok (-77.12%)</summary>
   </entry>
 </feed>
