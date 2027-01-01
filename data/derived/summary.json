@@ -1,9 +1,203 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "active_count": 489,
   "dead_count": 349,
-  "last_event_ts": "2026-12-31",
+  "last_event_ts": "2027-01-01",
   "recent_events": [
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "provider": "meta-llama",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000002",
+          "next": "0.00000005",
+          "pct_change": 150
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000004",
+          "next": "0.00000008",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "google/gemma-3-4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000004",
+          "pct_change": -20
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000001",
+          "next": "0.00000005",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "deprecation_announced",
+      "id": "openai/gpt-5.1:batch",
+      "provider": "openai",
+      "prev_expiration": null,
+      "next_expiration": "2027-04-01"
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "deprecation_announced",
+      "id": "openai/gpt-5.1",
+      "provider": "openai",
+      "prev_expiration": null,
+      "next_expiration": "2027-04-01"
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "deprecation_announced",
+      "id": "openai/gpt-5.3-codex",
+      "provider": "openai",
+      "prev_expiration": null,
+      "next_expiration": "2027-04-01"
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "qwen/qwen3.5-27b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000026",
+          "next": "0.000000195",
+          "pct_change": -25
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000026",
+          "next": "0.00000156",
+          "pct_change": -40
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "deprecation_announced",
+      "id": "openai/gpt-5.4-nano:batch",
+      "provider": "openai",
+      "prev_expiration": null,
+      "next_expiration": "2027-04-01"
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "deprecation_announced",
+      "id": "openai/gpt-5.4-nano",
+      "provider": "openai",
+      "prev_expiration": null,
+      "next_expiration": "2027-04-01"
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000059",
+          "next": "0.000000079",
+          "pct_change": 33.9
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000098",
+          "next": "0.000000132",
+          "pct_change": 34.69
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "qwen/qwen3.6-27b",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000045",
+          "next": "0.00000032",
+          "pct_change": -28.89
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000013",
+          "pct_change": 160
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000024",
+          "next": "0.00000059",
+          "pct_change": 145.83
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-01",
+      "type": "price_changed",
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "amazon",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000044",
+          "next": "0.000000409",
+          "pct_change": -7.05
+        },
+        {
+          "field": "completion",
+          "prev": "0.000001317",
+          "next": "0.000001226",
+          "pct_change": -6.91
+        }
+      ]
+    },
     {
       "ts": "2026-12-31",
       "type": "price_changed",
@@ -137,272 +331,6 @@
         "first_seen": "2026-11-25",
         "last_seen": "2026-12-31"
       }
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "model_removed",
-      "id": "mistralai/codestral-2508",
-      "provider": "mistralai",
-      "snapshot": {
-        "id": "mistralai/codestral-2508",
-        "name": "Mistral: Codestral 2508",
-        "provider": "mistralai",
-        "pricing": {
-          "prompt": "0.0000003",
-          "completion": "0.0000009",
-          "image": null,
-          "request": null
-        },
-        "context_length": 256000,
-        "max_completion_tokens": 204800,
-        "expiration_date": "2026-12-31",
-        "created": 1754079630,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-31"
-      }
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "model_removed",
-      "id": "microsoft/phi-4",
-      "provider": "microsoft",
-      "snapshot": {
-        "id": "microsoft/phi-4",
-        "name": "Microsoft: Phi 4",
-        "provider": "microsoft",
-        "pricing": {
-          "prompt": "0.00000007",
-          "completion": "0.00000014",
-          "image": null,
-          "request": null
-        },
-        "context_length": 16384,
-        "max_completion_tokens": 14745,
-        "expiration_date": "2026-12-31",
-        "created": 1736489872,
-        "first_seen": "2026-05-27",
-        "last_seen": "2026-12-31"
-      }
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "google/gemma-4-31b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000076",
-          "next": "0.000000059",
-          "pct_change": -22.37
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000127",
-          "next": "0.000000098",
-          "pct_change": -22.83
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "google/gemma-4-26b-a4b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000032878",
-          "next": "0.0000000455",
-          "pct_change": 38.39
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000120553",
-          "next": "0.000000221",
-          "pct_change": 83.32
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "reflection/beam-1.0-501b-a23b",
-      "provider": "reflection",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000125",
-          "next": "0.00000026",
-          "pct_change": 108
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000004",
-          "next": "0.000001",
-          "pct_change": 150
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "amazon/ergo-1.0:batch",
-      "provider": "amazon",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000486",
-          "next": "0.000000468",
-          "pct_change": -3.7
-        },
-        {
-          "field": "completion",
-          "prev": "0.000001421",
-          "next": "0.000001403",
-          "pct_change": -1.27
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "qwen/qwen4-35b-a3b",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000006",
-          "next": "0.00000002",
-          "pct_change": -66.67
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000036",
-          "next": "0.00000015",
-          "pct_change": -58.33
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "google/gemma-3-4b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000005",
-          "next": "0.00000004",
-          "pct_change": -20
-        },
-        {
-          "field": "completion",
-          "prev": "0.0000001",
-          "next": "0.00000005",
-          "pct_change": -50
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "google/gemma-4-31b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000087",
-          "next": "0.000000076",
-          "pct_change": -12.64
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000146",
-          "next": "0.000000127",
-          "pct_change": -13.01
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "google/gemma-4-26b-a4b-it",
-      "provider": "google",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.0000000455",
-          "next": "0.000000032878",
-          "pct_change": -27.74
-        },
-        {
-          "field": "completion",
-          "prev": "0.000000221",
-          "next": "0.000000120553",
-          "pct_change": -45.45
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4-pro",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000089908",
-          "next": "0.0000013",
-          "pct_change": 44.59
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000179816",
-          "next": "0.0000026",
-          "pct_change": 44.59
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "qwen/qwen3.8-27b:batch",
-      "provider": "qwen",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000016",
-          "next": "0.00000012",
-          "pct_change": -25
-        },
-        {
-          "field": "completion",
-          "prev": "0.000002",
-          "next": "0.0000015",
-          "pct_change": -25
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-31",
-      "type": "price_changed",
-      "id": "deepseek/deepseek-v4.1-flash",
-      "provider": "deepseek",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.00000013",
-          "next": "0.00000005",
-          "pct_change": -61.54
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000059",
-          "next": "0.00000024",
-          "pct_change": -59.32
-        }
-      ]
     }
   ],
   "scheduled_funerals": [
@@ -500,6 +428,31 @@
       "id": "anthropic/claude-sonnet-4.5",
       "provider": "anthropic",
       "expiration_date": "2027-03-30"
+    },
+    {
+      "id": "openai/gpt-5.1",
+      "provider": "openai",
+      "expiration_date": "2027-04-01"
+    },
+    {
+      "id": "openai/gpt-5.1:batch",
+      "provider": "openai",
+      "expiration_date": "2027-04-01"
+    },
+    {
+      "id": "openai/gpt-5.3-codex",
+      "provider": "openai",
+      "expiration_date": "2027-04-01"
+    },
+    {
+      "id": "openai/gpt-5.4-nano",
+      "provider": "openai",
+      "expiration_date": "2027-04-01"
+    },
+    {
+      "id": "openai/gpt-5.4-nano:batch",
+      "provider": "openai",
+      "expiration_date": "2027-04-01"
     }
   ]
 }
