@@ -2250,9 +2250,9 @@
       "name": "Google: Gemini 3.6 Flash",
       "provider": "google",
       "pricing": {
-        "prompt": "0.00000075",
-        "completion": "0.00000375",
-        "image": "0.00000075",
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
         "request": null
       },
       "context_length": 1048576,
@@ -2267,9 +2267,9 @@
       "name": "Google: Gemini 3.6 Flash (batch)",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000375",
-        "completion": "0.000001875",
-        "image": "0.000000375",
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image": "0.00000075",
         "request": null
       },
       "context_length": 1048576,
@@ -2282,6 +2282,23 @@
     {
       "id": "google/gemini-3.7-flash",
       "name": "Google: Gemini 3.7 Flash",
+      "provider": "google",
+      "pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "request": null
+      },
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "expiration_date": "2027-01-28",
+      "created": 1786640581,
+      "first_seen": "2026-08-13",
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "google/gemini-3.7-flash:batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
       "provider": "google",
       "pricing": {
         "prompt": "0.00000075",
@@ -2297,30 +2314,13 @@
       "last_seen": "2027-01-01"
     },
     {
-      "id": "google/gemini-3.7-flash:batch",
-      "name": "Google: Gemini 3.7 Flash (batch)",
-      "provider": "google",
-      "pricing": {
-        "prompt": "0.000000375",
-        "completion": "0.000001875",
-        "image": "0.000000375",
-        "request": null
-      },
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "expiration_date": "2027-01-28",
-      "created": 1786640581,
-      "first_seen": "2026-08-13",
-      "last_seen": "2027-01-01"
-    },
-    {
       "id": "google/gemini-3.8-flash",
       "name": "Google: Gemini 3.8 Flash",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000825",
-        "completion": "0.000004125",
-        "image": "0.000000825",
+        "prompt": "0.00000165",
+        "completion": "0.00000825",
+        "image": "0.00000165",
         "request": null
       },
       "context_length": 1048576,
@@ -2335,9 +2335,9 @@
       "name": "Google: Gemini 3.8 Flash (batch)",
       "provider": "google",
       "pricing": {
-        "prompt": "0.000000375",
-        "completion": "0.000001875",
-        "image": "0.000000375",
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image": "0.00000075",
         "request": null
       },
       "context_length": 1048576,
@@ -3083,13 +3083,13 @@
       "name": "Meta: Llama 3.1 8B Instruct",
       "provider": "meta-llama",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000008",
+        "prompt": "0.00000002",
+        "completion": "0.00000004",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "expiration_date": null,
       "created": 1721692800,
       "first_seen": "2026-05-27",
@@ -3440,8 +3440,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "image": null,
         "request": null
       },
@@ -3542,8 +3542,8 @@
       "name": "Mistral: Mistral 5 Flash",
       "provider": "mistralai",
       "pricing": {
-        "prompt": "0.000000084",
-        "completion": "0.00000024",
+        "prompt": "0.000000168",
+        "completion": "0.00000048",
         "image": null,
         "request": null
       },
@@ -3559,8 +3559,8 @@
       "name": "Mistral: Mistral 5 Nano",
       "provider": "mistralai",
       "pricing": {
-        "prompt": "0.000000042",
-        "completion": "0.00000012",
+        "prompt": "0.000000084",
+        "completion": "0.00000024",
         "image": null,
         "request": null
       },
@@ -5786,13 +5786,13 @@
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "provider": "openai",
       "pricing": {
-        "prompt": "0.00000017",
-        "completion": "0.00000036",
+        "prompt": "0.00000007",
+        "completion": "0.0000002",
         "image": null,
         "request": null
       },
       "context_length": 131072,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 117964,
       "expiration_date": null,
       "created": 1761752836,
       "first_seen": "2026-05-27",
@@ -7139,6 +7139,23 @@
       "expiration_date": null,
       "created": 1793818990,
       "first_seen": "2026-11-04",
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "provider": "river",
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000005",
+        "image": null,
+        "request": null
+      },
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "expiration_date": null,
+      "created": 1798811598,
+      "first_seen": "2027-01-01",
       "last_seen": "2027-01-01"
     },
     {

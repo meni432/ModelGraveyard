@@ -4,7 +4,25 @@
   <id>https://modelgraveyard.com/feeds/by-provider/mistralai.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/mistralai.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2027-01-01:price_changed:mistralai%2Fmistral-5-flash</id>
+    <title>Price changed: mistralai/mistral-5-flash</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/mistralai%2Fmistral-5-flash"/>
+    <category term="price_changed"/>
+    <category term="provider:mistralai"/>
+    <summary>prompt: $0.0840/Mtok → $0.1680/Mtok (+100%); completion: $0.2400/Mtok → $0.4800/Mtok (+100%)</summary>
+  </entry>
+  <entry>
+    <id>tag:modelgraveyard,2027-01-01:price_changed:mistralai%2Fmistral-5-nano</id>
+    <title>Price changed: mistralai/mistral-5-nano</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/mistralai%2Fmistral-5-nano"/>
+    <category term="price_changed"/>
+    <category term="provider:mistralai"/>
+    <summary>prompt: $0.0420/Mtok → $0.0840/Mtok (+100%); completion: $0.1200/Mtok → $0.2400/Mtok (+100%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2026-12-31:model_removed:mistralai%2Fcodestral-2508</id>
     <title>Removed: mistralai/codestral-2508</title>
@@ -886,23 +904,5 @@
     <category term="model_added"/>
     <category term="provider:mistralai"/>
     <summary>New model on OpenRouter. Initial prompt price: $0.4000/Mtok, context: 131072.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-05-27:model_added:mistralai%2Fdevstral-small</id>
-    <title>Added: mistralai/devstral-small</title>
-    <updated>2026-05-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/mistralai%2Fdevstral-small"/>
-    <category term="model_added"/>
-    <category term="provider:mistralai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.1000/Mtok, context: 131072.</summary>
-  </entry>
-  <entry>
-    <id>tag:modelgraveyard,2026-05-27:model_added:mistralai%2Fmistral-small-3.2-24b-instruct</id>
-    <title>Added: mistralai/mistral-small-3.2-24b-instruct</title>
-    <updated>2026-05-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://modelgraveyard.com/model/mistralai%2Fmistral-small-3.2-24b-instruct"/>
-    <category term="model_added"/>
-    <category term="provider:mistralai"/>
-    <summary>New model on OpenRouter. Initial prompt price: $0.0750/Mtok, context: 128000.</summary>
   </entry>
 </feed>
