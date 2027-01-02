@@ -109333,6 +109333,189 @@
           "pct_change": -50
         }
       ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "river/river-1-base",
+      "provider": "river",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000001",
+          "next": "0.0000005",
+          "pct_change": -50
+        },
+        {
+          "field": "completion",
+          "prev": "0.000005",
+          "next": "0.0000025",
+          "pct_change": -50
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "minimax",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000075",
+          "next": "0.00000015",
+          "pct_change": 100
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000003",
+          "next": "0.0000006",
+          "pct_change": 100
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "model_added",
+      "id": "upstage/solar-mini4",
+      "provider": "upstage",
+      "snapshot": {
+        "id": "upstage/solar-mini4",
+        "name": "Upstage: Solar Mini 4",
+        "provider": "upstage",
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.0000002",
+          "image": null,
+          "request": null
+        },
+        "context_length": 524288,
+        "max_completion_tokens": 131072,
+        "expiration_date": null,
+        "created": 1790160358,
+        "first_seen": "2027-01-02",
+        "last_seen": "2027-01-02"
+      }
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000013",
+          "next": "0.00000005",
+          "pct_change": -61.54
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000059",
+          "next": "0.00000024",
+          "pct_change": -59.32
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "z-ai/glm-5.1",
+      "provider": "z-ai",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000195",
+          "next": "0.00000119",
+          "pct_change": -38.97
+        },
+        {
+          "field": "completion",
+          "prev": "0.0000062",
+          "next": "0.00000374",
+          "pct_change": -39.68
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.0000000455",
+          "next": "0.000000032878",
+          "pct_change": -27.74
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000221",
+          "next": "0.000000120553",
+          "pct_change": -45.45
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000079",
+          "next": "0.000000059",
+          "pct_change": -25.32
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000132",
+          "next": "0.000000098",
+          "pct_change": -25.76
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "provider": "qwen",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000007",
+          "next": "0.00000015",
+          "pct_change": 114.29
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000028",
+          "next": "0.0000006",
+          "pct_change": 114.29
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "provider": "meta-llama",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000002",
+          "next": "0.00000005",
+          "pct_change": 150
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000004",
+          "next": "0.00000008",
+          "pct_change": 100
+        }
+      ]
     }
   ]
 }

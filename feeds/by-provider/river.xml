@@ -4,7 +4,16 @@
   <id>https://modelgraveyard.com/feeds/by-provider/river.xml</id>
   <link rel="self" href="https://modelgraveyard.com/feeds/by-provider/river.xml"/>
   <link rel="alternate" href="https://modelgraveyard.com"/>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <entry>
+    <id>tag:modelgraveyard,2027-01-02:price_changed:river%2Friver-1-base</id>
+    <title>Price changed: river/river-1-base</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://modelgraveyard.com/model/river%2Friver-1-base"/>
+    <category term="price_changed"/>
+    <category term="provider:river"/>
+    <summary>prompt: $1.0000/Mtok → $0.5000/Mtok (-50%); completion: $5.0000/Mtok → $2.5000/Mtok (-50%)</summary>
+  </entry>
   <entry>
     <id>tag:modelgraveyard,2027-01-01:model_added:river%2Friver-1-base</id>
     <title>Added: river/river-1-base</title>
