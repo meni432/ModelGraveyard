@@ -109516,6 +109516,46 @@
           "pct_change": 100
         }
       ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000013",
+          "pct_change": 160
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000024",
+          "next": "0.00000059",
+          "pct_change": 145.83
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000059",
+          "next": "0.000000083",
+          "pct_change": 40.68
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000098",
+          "next": "0.00000014",
+          "pct_change": 42.86
+        }
+      ]
     }
   ]
 }

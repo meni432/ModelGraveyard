@@ -7,6 +7,46 @@
     {
       "ts": "2027-01-02",
       "type": "price_changed",
+      "id": "google/gemma-4-31b-it",
+      "provider": "google",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.000000059",
+          "next": "0.000000083",
+          "pct_change": 40.68
+        },
+        {
+          "field": "completion",
+          "prev": "0.000000098",
+          "next": "0.00000014",
+          "pct_change": 42.86
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "changes": [
+        {
+          "field": "prompt",
+          "prev": "0.00000005",
+          "next": "0.00000013",
+          "pct_change": 160
+        },
+        {
+          "field": "completion",
+          "prev": "0.00000024",
+          "next": "0.00000059",
+          "pct_change": 145.83
+        }
+      ]
+    },
+    {
+      "ts": "2027-01-02",
+      "type": "price_changed",
       "id": "meta-llama/llama-3.1-8b-instruct",
       "provider": "meta-llama",
       "changes": [
@@ -400,46 +440,6 @@
           "prev": "0.0000006",
           "next": "0.0000003",
           "pct_change": -50
-        }
-      ]
-    },
-    {
-      "ts": "2027-01-01",
-      "type": "price_changed",
-      "id": "mistralai/mistral-5-nano",
-      "provider": "mistralai",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000042",
-          "next": "0.000000084",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000012",
-          "next": "0.00000024",
-          "pct_change": 100
-        }
-      ]
-    },
-    {
-      "ts": "2027-01-01",
-      "type": "price_changed",
-      "id": "mistralai/mistral-5-flash",
-      "provider": "mistralai",
-      "changes": [
-        {
-          "field": "prompt",
-          "prev": "0.000000084",
-          "next": "0.000000168",
-          "pct_change": 100
-        },
-        {
-          "field": "completion",
-          "prev": "0.00000024",
-          "next": "0.00000048",
-          "pct_change": 100
         }
       ]
     }
